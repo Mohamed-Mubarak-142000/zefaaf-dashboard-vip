@@ -1,0 +1,35 @@
+{
+  "title": "首页",
+  "stats": {
+    "totalVip": {
+      "title": "VIP 客户总数",
+      "subtitle": "全部服务客户"
+    },
+    "activeService": {
+      "title": "服务进行中",
+      "subtitle": "跟进中的请求"
+    },
+    "pendingIdentity": {
+      "title": "等待身份验证",
+      "subtitle": "验证未完成"
+    },
+    "pendingNominations": {
+      "title": "待处理推荐",
+      "subtitle": "等待审核"
+    },
+    "pendingIntroductions": {
+      "title": "待处理相识请求",
+      "subtitle": "等待回复"
+    }
+  },
+  "awaitingReview": {
+    "title": "等待推荐审核的客户",
+    "bestMatch": "最佳匹配：{match}",
+    "empty": "暂无等待审核的客户。"
+  },
+  "pendingIntroductions": {
+    "title": "等待审核的相识请求",
+    "meta": "{candidate} · {time}",
+    "empty": "暂无待处理的相识请求。"
+  }
+}

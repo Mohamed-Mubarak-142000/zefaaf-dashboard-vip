@@ -1,0 +1,30 @@
+{
+  "title": "Indicações pendentes",
+  "stats": {
+    "clientsAwaiting": {
+      "title": "Clientes VIP aguardando análise",
+      "subtitle": "Todos os clientes do serviço"
+    },
+    "totalPending": {
+      "title": "Total de candidatos pendentes",
+      "subtitle": "Todos os clientes do serviço"
+    },
+    "averagePerClient": {
+      "title": "Média por cliente",
+      "subtitle": "Todos os clientes do serviço"
+    }
+  },
+  "sort": {
+    "label": "Ordenar por",
+    "count": "Número de candidatos pendentes",
+    "oldest": "Indicação pendente mais antiga",
+    "match": "Melhor compatibilidade"
+  },
+  "empty": "Nenhuma indicação pendente.",
+  "card": {
+    "pendingCount": "{count, plural, one {{countLabel} candidato pendente} other {{countLabel} candidatos pendentes}}",
+    "oldestPending": "Indicação pendente mais antiga: {time}",
+    "bestMatch": "Melhor compatibilidade: {match}",
+    "review": "Analisar indicações de {name}"
+  }
+}

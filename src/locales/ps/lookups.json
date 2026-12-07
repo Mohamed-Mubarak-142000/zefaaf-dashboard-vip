@@ -1,0 +1,50 @@
+{
+  "gender": {
+    "female": "ښځه",
+    "male": "نارینه"
+  },
+  "governorate": {
+    "cairo": "قاهره",
+    "giza": "جیزه",
+    "alex": "اسکندریه",
+    "riyadh": "ریاض",
+    "jeddah": "جده"
+  },
+  "reviewStatus": {
+    "accepted": "منل شوی",
+    "pending": "پاتې",
+    "rejected": "رد شوی"
+  },
+  "requestSource": {
+    "smart": "هوښیار واده",
+    "web": "د واده غوښتنه (وېب)",
+    "app": "د اپلیکېشن کاروونکی"
+  },
+  "dateRange": {
+    "all": "ټول",
+    "today": "نن",
+    "week": "تېرې 7 ورځې",
+    "month": "تېرې 30 ورځې"
+  },
+  "identityStatus": {
+    "verified": "تصدیق شوی",
+    "in_review": "د کتنې لاندې",
+    "unverified": "نا تصدیق شوی"
+  },
+  "serviceStatus": {
+    "active": "فعال",
+    "awaiting_nomination": "د وړاندیز په تمه",
+    "not_started": "خدمت لا نه دی پیل شوی"
+  },
+  "identitySlot": {
+    "id_front": "د پېژندپاڼې انځور (مخ)",
+    "id_back": "د پېژندپاڼې انځور (شا)",
+    "photo_1": "شخصي انځور 1",
+    "photo_2": "شخصي انځور 2"
+  },
+  "photoVisibility": {
+    "shown": "انځور ښکاري",
+    "hidden": "انځور پټ دی",
+    "unset": "د انځور ښودل نه دي ټاکل شوي"
+  }
+}

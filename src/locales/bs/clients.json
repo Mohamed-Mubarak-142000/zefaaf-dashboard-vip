@@ -1,0 +1,106 @@
+{
+  "list": {
+    "title": "VIP klijenti",
+    "stats": {
+      "total": {
+        "title": "Ukupno VIP klijenata",
+        "subtitle": "Svi klijenti usluge"
+      },
+      "active": {
+        "title": "Aktivna usluga",
+        "subtitle": "Zahtjevi u obradi"
+      },
+      "pendingIdentity": {
+        "title": "Čekaju verifikaciju identiteta",
+        "subtitle": "Nepotpuna verifikacija"
+      },
+      "searching": {
+        "title": "Pretraga u toku",
+        "subtitle": "Pretraživanje"
+      }
+    },
+    "filters": {
+      "identity": {
+        "label": "Status identiteta",
+        "options": {
+          "all": "Svi statusi",
+          "verified": "Verifikovan",
+          "in_review": "U pregledu",
+          "unverified": "Nije verifikovan"
+        }
+      },
+      "service": {
+        "label": "Status usluge",
+        "options": {
+          "all": "Svi statusi",
+          "active": "Aktivna",
+          "awaiting_nomination": "Čeka prijedlog",
+          "not_started": "Još nije počela"
+        }
+      },
+      "range": {
+        "label": "Najnovije"
+      }
+    },
+    "addClient": "Dodaj klijenta ručno",
+    "columns": {
+      "name": "Ime korisnika",
+      "contact": "Kontakt",
+      "country": "Država",
+      "identity": "Identitet",
+      "service": "Usluga",
+      "createdAt": "Kreirano",
+      "actions": "Radnje"
+    },
+    "empty": {
+      "noResults": "Nema rezultata za \"{query}\".",
+      "noClients": "Još nema klijenata."
+    }
+  },
+  "search": {
+    "placeholder": "Ovdje pretražite klijente"
+  },
+  "addDialog": {
+    "title": "Ručno dodavanje VIP klijenta",
+    "notice": "Koristite ovo za dodavanje klijenta s kojim je ranije uspostavljen kontakt putem WhatsAppa i koji je već platio uslugu — kod lokalnog agenta nije potreban. Za klijenta će biti kreiran račun, a podaci za prijavu bit će poslani na njegovu e-poštu.",
+    "fields": {
+      "name": {
+        "label": "Puno ime",
+        "placeholder": "Unesite puno ime"
+      },
+      "email": {
+        "label": "E-pošta",
+        "placeholder": "Unesite adresu e-pošte"
+      },
+      "dialCode": {
+        "label": "Pozivni broj"
+      },
+      "phone": {
+        "label": "Telefon",
+        "placeholder": "Unesite broj telefona"
+      },
+      "gender": {
+        "label": "Spol"
+      },
+      "country": {
+        "label": "Država"
+      },
+      "nationality": {
+        "label": "Državljanstvo"
+      },
+      "serviceStartAt": {
+        "label": "Datum početka usluge",
+        "hint": "Stvarni datum uplate putem WhatsAppa — usluga traje tri mjeseca od ovog datuma.",
+        "placeholder": "Unesite datum početka usluge"
+      }
+    },
+    "submit": "Kreiraj račun i pošalji podatke za prijavu"
+  },
+  "toasts": {
+    "clientCreated": "Račun je kreiran i podaci za prijavu su poslani",
+    "profileSaved": "Profil je sačuvan",
+    "documentsUploaded": "Fotografije su učitane i identitet je verifikovan",
+    "preferencesSaved": "Podaci i preferencije su sačuvani",
+    "matchesReviewed": "{decision, select, accepted {Prihvaćeni} other {Odbijeni}} kandidati: {count, plural, =1 {1} one {{countLabel}} few {{countLabel}} other {{countLabel}}}"
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "title": "고객 상세 정보",
+  "viewAsClient": "고객 계정으로 보기",
+  "notFound": "해당 고객을 찾을 수 없습니다.",
+  "tabs": {
+    "profile": "프로필 및 신원",
+    "preferences": "정보 및 선호 조건",
+    "search": "후보자 검색",
+    "matches": "매칭 결과",
+    "sent": "보낸 추천"
+  },
+  "header": {
+    "showPassword": "비밀번호 표시",
+    "copyEmail": "이메일 복사",
+    "emailCopied": "이메일이 복사되었습니다",
+    "documents": {
+      "submitted": "제출됨",
+      "notSubmitted": "미제출"
+    }
+  },
+  "credentials": {
+    "title": "로그인 정보",
+    "email": "이메일",
+    "password": "비밀번호"
+  },
+  "identity": {
+    "title": "신원 인증",
+    "description": "고객이 WhatsApp으로 사진을 보낸 경우 여기에서 대신 업로드할 수 있습니다. 업로드 직후 신원이 인증된 것으로 처리됩니다.",
+    "formats": "지원 형식: JPG, PNG, WEBP(이미지당 최대 {max}MB).",
+    "submit": "업로드 및 신원 인증"
+  },
+  "profile": {
+    "title": "프로필",
+    "sections": {
+      "contact": "연락처 정보",
+      "location": "위치 및 성별",
+      "service": "서비스 기간"
+    },
+    "fields": {
+      "name": "이름",
+      "email": "이메일",
+      "dialCode": "국가 번호",
+      "phone": "전화번호",
+      "gender": "성별",
+      "country": "국가",
+      "nationality": "국적",
+      "governorate": "주/도",
+      "serviceStartAt": "서비스 시작일",
+      "serviceEndAt": "서비스 종료일"
+    },
+    "submit": "프로필 저장"
+  },
+  "preferences": {
+    "account": {
+      "title": "계정 소유자 정보",
+      "description": "VIP 계정 소유자 본인에 대한 정보입니다({gender})."
+    },
+    "partner": {
+      "title": "배우자 선호 조건",
+      "description": "계정 소유자가 인생의 동반자에게 바라는 조건입니다. 항목을 비워 두면 해당 필터를 건너뜁니다."
+    },
+    "submit": "정보 및 선호 조건 저장"
+  },
+  "search": {
+    "title": "후보자 찾기",
+    "description": "위에 저장된 배우자 선호 조건을 기준으로 플랫폼에서 새 후보자를 검색합니다. 이미 검토한 후보자는 다시 표시되지 않습니다. 검색은 백그라운드에서 20명씩 진행되며, 완료되면 결과가 자동으로 표시됩니다.",
+    "lastRunLabel": "최근 검색",
+    "lastRun": "최근 검색({engine})",
+    "scanned": "{count, plural, other {후보자 {countLabel}명 검사}}",
+    "found": "{count, plural, other {일치 {countLabel}건 발견}}",
+    "engines": {
+      "ai": "AI",
+      "system": "시스템 알고리즘"
+    },
+    "systemHint": "AI 서비스에 연결할 수 없는 경우(예: 인터넷 없이 로컬에서 작업할 때) 시스템 알고리즘을 사용하세요. 외부 서비스 없이 저장된 선호 조건을 데이터베이스와 직접 비교합니다.",
+    "runAi": "AI로 검색",
+    "runSystem": "시스템 알고리즘으로 검색",
+    "progress": {
+      "title": "검색 중",
+      "doneTitle": "검색 완료",
+      "starting": "검색 시작 중",
+      "doneSummary": "{found, plural, other {검색 완료 — 일치 {foundLabel}건 발견}}",
+      "runningSummary": "{scanned, plural, other {후보자 {scannedLabel}명 검사}} — {found, plural, other {일치 {foundLabel}건 발견}}",
+      "showResults": "결과 보기",
+      "stopAndShow": "검색 중지 및 현재 결과 보기"
+    }
+  },
+  "matches": {
+    "title": "매칭 결과",
+    "summary": "{count, plural, other {후보자 {countLabel}명, 일치도순 정렬 — 페이지당 상위 20명.}}",
+    "cannotSend": {
+      "title": "아직 이 고객에게 추천 이메일을 보낼 수 없습니다",
+      "description": "고객이 사진 공개 여부를 선택해야 발송이 활성화됩니다."
+    },
+    "statusFilter": "상태별 필터",
+    "status": {
+      "all": "전체",
+      "pending": "검토 중",
+      "accepted": "수락됨",
+      "rejected": "거절됨"
+    },
+    "searchPlaceholder": "후보자 이름으로 검색",
+    "source": "출처",
+    "allSources": "모든 출처",
+    "submitSearch": "검색",
+    "selectAll": "전체 선택",
+    "bulk": {
+      "label": "일괄 작업",
+      "clear": "선택 해제",
+      "reject": "선택 항목 거절({count})",
+      "accept": "선택 항목 수락({count})"
+    },
+    "empty": "이 범주에 매칭 결과가 없습니다.",
+    "columns": {
+      "name": "이름",
+      "score": "일치도",
+      "source": "요청 유형",
+      "date": "날짜",
+      "status": "상태",
+      "actions": "작업"
+    },
+    "selectRow": "{name} 선택",
+    "viewProfile": "프로필 보기",
+    "reject": "거절",
+    "accept": "수락",
+    "profileDialog": {
+      "title": "후보자 프로필"
+    }
+  },
+  "sent": {
+    "columns": {
+      "candidateName": "후보자 이름",
+      "userType": "사용자 유형",
+      "sentAt": "발송일",
+      "method": "발송 방법",
+      "membership": "회원 유형",
+      "role": "사용자 역할",
+      "actions": "작업"
+    },
+    "method": {
+      "vipSearch": "VIP 검색"
+    },
+    "membership": {
+      "vipMember": "VIP 회원"
+    },
+    "role": {
+      "candidate": "후보자"
+    },
+    "empty": "아직 이 고객에게 보낸 추천이 없습니다."
+  }
+}

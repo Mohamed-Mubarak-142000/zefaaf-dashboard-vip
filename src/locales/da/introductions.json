@@ -1,0 +1,39 @@
+{
+  "title": "Introduktionsanmodninger",
+  "stats": {
+    "pending": {
+      "title": "Afventende anmodninger",
+      "subtitle": "Alle afventende anmodninger"
+    },
+    "accepted": {
+      "title": "Accepterede anmodninger",
+      "subtitle": "Alle accepterede anmodninger"
+    },
+    "rejected": {
+      "title": "Afviste anmodninger",
+      "subtitle": "Alle afviste anmodninger"
+    }
+  },
+  "filters": {
+    "status": "Anmodningens status",
+    "source": "Anmodningstype",
+    "date": "Anmodningsdato",
+    "allStatuses": "Alle statusser",
+    "allSources": "Alle"
+  },
+  "columns": {
+    "requester": "Anmoder",
+    "candidate": "Kandidat",
+    "source": "Anmodningstype",
+    "createdAt": "Anmodningsdato",
+    "status": "Anmodningens status",
+    "actions": "Handlinger"
+  },
+  "detailsSoon": "Detaljer om anmodningen bliver snart tilgængelige",
+  "empty": {
+    "all": "Ingen introduktionsanmodninger.",
+    "pending": "Ingen afventende introduktionsanmodninger.",
+    "accepted": "Ingen accepterede introduktionsanmodninger.",
+    "rejected": "Ingen afviste introduktionsanmodninger."
+  }
+}

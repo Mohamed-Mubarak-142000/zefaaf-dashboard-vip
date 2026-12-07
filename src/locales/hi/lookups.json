@@ -1,0 +1,50 @@
+{
+  "gender": {
+    "female": "महिला",
+    "male": "पुरुष"
+  },
+  "governorate": {
+    "cairo": "काहिरा",
+    "giza": "गीज़ा",
+    "alex": "अलेक्ज़ेंड्रिया",
+    "riyadh": "रियाद",
+    "jeddah": "जेद्दा"
+  },
+  "reviewStatus": {
+    "accepted": "स्वीकृत",
+    "pending": "लंबित",
+    "rejected": "अस्वीकृत"
+  },
+  "requestSource": {
+    "smart": "स्मार्ट विवाह",
+    "web": "विवाह अनुरोध (वेब)",
+    "app": "ऐप उपयोगकर्ता"
+  },
+  "dateRange": {
+    "all": "सभी",
+    "today": "आज",
+    "week": "पिछले 7 दिन",
+    "month": "पिछले 30 दिन"
+  },
+  "identityStatus": {
+    "verified": "सत्यापित",
+    "in_review": "समीक्षाधीन",
+    "unverified": "असत्यापित"
+  },
+  "serviceStatus": {
+    "active": "सक्रिय",
+    "awaiting_nomination": "नामांकन की प्रतीक्षा",
+    "not_started": "सेवा अभी शुरू नहीं हुई"
+  },
+  "identitySlot": {
+    "id_front": "पहचान पत्र (आगे का भाग)",
+    "id_back": "पहचान पत्र (पीछे का भाग)",
+    "photo_1": "व्यक्तिगत फ़ोटो 1",
+    "photo_2": "व्यक्तिगत फ़ोटो 2"
+  },
+  "photoVisibility": {
+    "shown": "फ़ोटो दिखाई दे रही है",
+    "hidden": "फ़ोटो छिपी हुई है",
+    "unset": "फ़ोटो दिखाने का विकल्प तय नहीं"
+  }
+}

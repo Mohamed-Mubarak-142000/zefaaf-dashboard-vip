@@ -1,0 +1,140 @@
+{
+  "fields": {
+    "age": "Dob",
+    "maritalStatus": "Bračni status",
+    "education": "Nivo obrazovanja",
+    "jobLevel": "Poslovni nivo",
+    "height": "Visina",
+    "weight": "Težina",
+    "health": "Zdravstveno stanje",
+    "religiosity": "Vjerska praksa",
+    "smoking": "Pušenje",
+    "alcohol": "Alkohol",
+    "alcoholConsumption": "Konzumiranje alkohola",
+    "skinColor": "Boja kože",
+    "marriageReadiness": "Spremnost za brak",
+    "relocation": "Planovi preseljenja na drugo mjesto",
+    "relocationPlans": "Planovi preseljenja i boravka",
+    "traits": "Osobine ličnosti",
+    "interests": "Lični interesi",
+    "housing": "Stambena situacija",
+    "income": "Mjesečni prihod",
+    "dowry": "Mehr",
+    "gold": "Zlato",
+    "jobStability": "Stabilnost posla",
+    "maxAge": "Najviša dob",
+    "minAge": "Najniža dob",
+    "countries": "Države",
+    "nationalities": "Državljanstva",
+    "excludedNationalities": "Isključena državljanstva",
+    "marriageType": "Vrsta braka",
+    "familyPlans": "Porodični planovi",
+    "minHeight": "Najmanja visina",
+    "maxHeight": "Najveća visina"
+  },
+  "units": {
+    "cm": "cm",
+    "kg": "kg"
+  },
+  "options": {
+    "maritalStatus": {
+      "single": "Neudata / Neoženjen",
+      "divorced": "Razvedena / Razveden",
+      "widowed": "Udovica / Udovac"
+    },
+    "education": {
+      "highSchool": "Srednja škola",
+      "diploma": "Viša škola",
+      "bachelor": "Bachelor diploma",
+      "master": "Magistarska diploma",
+      "doctorate": "Doktorat"
+    },
+    "jobLevel": {
+      "student": "Student",
+      "employee": "Zaposlenik",
+      "manager": "Menadžer",
+      "businessOwner": "Vlasnik firme",
+      "unemployed": "Ne radi"
+    },
+    "health": {
+      "healthy": "Zdrav",
+      "chronicIllness": "Hronična bolest",
+      "disability": "Invaliditet"
+    },
+    "religiosity": {
+      "veryCommitted": "Vrlo praktikant",
+      "committed": "Praktikant",
+      "moderate": "Umjereno praktikant"
+    },
+    "frequency": {
+      "yes": "Da",
+      "no": "Ne",
+      "sometimes": "Ponekad"
+    },
+    "skinColor": {
+      "fair": "Svijetla",
+      "wheatish": "Pšenična",
+      "tan": "Preplanula",
+      "dark": "Tamna"
+    },
+    "marriageReadiness": {
+      "immediately": "Odmah",
+      "withinSixMonths": "U roku od 6 mjeseci",
+      "withinYear": "U roku od godinu dana",
+      "undecided": "Neodlučeno"
+    },
+    "relocation": {
+      "willing": "Spreman na preseljenje",
+      "notWilling": "Nije spreman",
+      "depends": "Zavisi od okolnosti"
+    },
+    "traits": {
+      "calm": "Smiren",
+      "social": "Društven",
+      "ambitious": "Ambiciozan",
+      "cheerful": "Vedar"
+    },
+    "interests": {
+      "reading": "Čitanje",
+      "travel": "Putovanja",
+      "sports": "Sport",
+      "arts": "Umjetnost"
+    },
+    "housing": {
+      "owned": "Vlastiti stan",
+      "rented": "Iznajmljen stan",
+      "withFamily": "S porodicom"
+    },
+    "income": {
+      "under1000": "Manje od 1.000 $",
+      "from1000To3000": "1.000 $ – 3.000 $",
+      "from3000To6000": "3.000 $ – 6.000 $",
+      "over6000": "Više od 6.000 $"
+    },
+    "dowry": {
+      "symbolic": "Simboličan",
+      "moderate": "Umjeren",
+      "negotiable": "Po dogovoru"
+    },
+    "gold": {
+      "notRequired": "Nije uslov",
+      "symbolicSet": "Simboličan set nakita",
+      "negotiable": "Po dogovoru"
+    },
+    "jobStability": {
+      "stable": "Stabilan",
+      "unstable": "Nestabilan",
+      "freelance": "Slobodna profesija"
+    },
+    "marriageType": {
+      "traditional": "Tradicionalni brak",
+      "withResidence": "Brak sa zajedničkim boravkom",
+      "remote": "Brak na daljinu"
+    },
+    "familyPlans": {
+      "wantsChildren": "Želi djecu",
+      "noChildren": "Ne želi djecu",
+      "later": "Kasnije"
+    }
+  }
+}

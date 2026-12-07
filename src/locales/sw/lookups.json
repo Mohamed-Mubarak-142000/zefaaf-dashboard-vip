@@ -1,0 +1,50 @@
+{
+  "gender": {
+    "female": "Mwanamke",
+    "male": "Mwanamume"
+  },
+  "governorate": {
+    "cairo": "Kairo",
+    "giza": "Giza",
+    "alex": "Aleksandria",
+    "riyadh": "Riyadh",
+    "jeddah": "Jeddah"
+  },
+  "reviewStatus": {
+    "accepted": "Imekubaliwa",
+    "pending": "Inasubiri",
+    "rejected": "Imekataliwa"
+  },
+  "requestSource": {
+    "smart": "Ndoa janja",
+    "web": "Ombi la ndoa (wavuti)",
+    "app": "Mtumiaji wa programu"
+  },
+  "dateRange": {
+    "all": "Zote",
+    "today": "Leo",
+    "week": "Siku 7 zilizopita",
+    "month": "Siku 30 zilizopita"
+  },
+  "identityStatus": {
+    "verified": "Imethibitishwa",
+    "in_review": "Inakaguliwa",
+    "unverified": "Haijathibitishwa"
+  },
+  "serviceStatus": {
+    "active": "Inaendelea",
+    "awaiting_nomination": "Inasubiri pendekezo",
+    "not_started": "Huduma bado haijaanza"
+  },
+  "identitySlot": {
+    "id_front": "Kitambulisho (mbele)",
+    "id_back": "Kitambulisho (nyuma)",
+    "photo_1": "Picha binafsi 1",
+    "photo_2": "Picha binafsi 2"
+  },
+  "photoVisibility": {
+    "shown": "Picha inaonekana",
+    "hidden": "Picha imefichwa",
+    "unset": "Uonekanaji wa picha haujawekwa"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "title": "ہوم پیج",
+  "stats": {
+    "totalVip": {
+      "title": "کل VIP کلائنٹس",
+      "subtitle": "سروس کے تمام کلائنٹس"
+    },
+    "activeService": {
+      "title": "فعال سروس",
+      "subtitle": "زیرِ پیروی درخواستیں"
+    },
+    "pendingIdentity": {
+      "title": "شناخت کی تصدیق کے منتظر",
+      "subtitle": "نامکمل تصدیق"
+    },
+    "pendingNominations": {
+      "title": "زیرِ التوا نامزدگیاں",
+      "subtitle": "جائزے کی منتظر"
+    },
+    "pendingIntroductions": {
+      "title": "زیرِ التوا تعارف کی درخواستیں",
+      "subtitle": "جواب کی منتظر"
+    }
+  },
+  "awaitingReview": {
+    "title": "نامزدگیوں کے جائزے کے منتظر کلائنٹس",
+    "bestMatch": "بہترین مطابقت: {match}",
+    "empty": "کوئی کلائنٹ جائزے کا منتظر نہیں ہے۔"
+  },
+  "pendingIntroductions": {
+    "title": "جائزے کی منتظر تعارف کی درخواستیں",
+    "meta": "{candidate} · {time}",
+    "empty": "تعارف کی کوئی زیرِ التوا درخواست نہیں ہے۔"
+  }
+}

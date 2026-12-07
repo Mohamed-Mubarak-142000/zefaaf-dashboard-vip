@@ -1,0 +1,140 @@
+{
+  "fields": {
+    "age": "Age",
+    "maritalStatus": "Marital status",
+    "education": "Education level",
+    "jobLevel": "Job level",
+    "height": "Height",
+    "weight": "Weight",
+    "health": "Health status",
+    "religiosity": "Religious commitment",
+    "smoking": "Smoking",
+    "alcohol": "Alcohol",
+    "alcoholConsumption": "Alcohol consumption",
+    "skinColor": "Skin tone",
+    "marriageReadiness": "Readiness for marriage",
+    "relocation": "Plans to relocate elsewhere",
+    "relocationPlans": "Relocation & residence plans",
+    "traits": "Personality traits",
+    "interests": "Personal interests",
+    "housing": "Housing status",
+    "income": "Monthly income",
+    "dowry": "Dowry",
+    "gold": "Gold",
+    "jobStability": "Job stability",
+    "maxAge": "Maximum age",
+    "minAge": "Minimum age",
+    "countries": "Countries",
+    "nationalities": "Nationalities",
+    "excludedNationalities": "Excluded nationalities",
+    "marriageType": "Marriage type",
+    "familyPlans": "Family plans",
+    "minHeight": "Minimum height",
+    "maxHeight": "Maximum height"
+  },
+  "units": {
+    "cm": "cm",
+    "kg": "kg"
+  },
+  "options": {
+    "maritalStatus": {
+      "single": "Single",
+      "divorced": "Divorced",
+      "widowed": "Widowed"
+    },
+    "education": {
+      "highSchool": "High school",
+      "diploma": "Diploma",
+      "bachelor": "Bachelor's degree",
+      "master": "Master's degree",
+      "doctorate": "Doctorate"
+    },
+    "jobLevel": {
+      "student": "Student",
+      "employee": "Employee",
+      "manager": "Manager",
+      "businessOwner": "Business owner",
+      "unemployed": "Not working"
+    },
+    "health": {
+      "healthy": "Healthy",
+      "chronicIllness": "Chronic illness",
+      "disability": "Disability"
+    },
+    "religiosity": {
+      "veryCommitted": "Very committed",
+      "committed": "Committed",
+      "moderate": "Moderately committed"
+    },
+    "frequency": {
+      "yes": "Yes",
+      "no": "No",
+      "sometimes": "Sometimes"
+    },
+    "skinColor": {
+      "fair": "Fair",
+      "wheatish": "Wheatish",
+      "tan": "Tan",
+      "dark": "Dark"
+    },
+    "marriageReadiness": {
+      "immediately": "Immediately",
+      "withinSixMonths": "Within 6 months",
+      "withinYear": "Within a year",
+      "undecided": "Undecided"
+    },
+    "relocation": {
+      "willing": "Willing to relocate",
+      "notWilling": "Not willing",
+      "depends": "Depends on circumstances"
+    },
+    "traits": {
+      "calm": "Calm",
+      "social": "Sociable",
+      "ambitious": "Ambitious",
+      "cheerful": "Cheerful"
+    },
+    "interests": {
+      "reading": "Reading",
+      "travel": "Travel",
+      "sports": "Sports",
+      "arts": "Arts"
+    },
+    "housing": {
+      "owned": "Owned",
+      "rented": "Rented",
+      "withFamily": "With family"
+    },
+    "income": {
+      "under1000": "Under $1,000",
+      "from1000To3000": "$1,000 – $3,000",
+      "from3000To6000": "$3,000 – $6,000",
+      "over6000": "Over $6,000"
+    },
+    "dowry": {
+      "symbolic": "Symbolic",
+      "moderate": "Moderate",
+      "negotiable": "By agreement"
+    },
+    "gold": {
+      "notRequired": "Not required",
+      "symbolicSet": "Symbolic jewelry set",
+      "negotiable": "By agreement"
+    },
+    "jobStability": {
+      "stable": "Stable",
+      "unstable": "Unstable",
+      "freelance": "Freelance"
+    },
+    "marriageType": {
+      "traditional": "Traditional marriage",
+      "withResidence": "Marriage with residence",
+      "remote": "Long-distance marriage"
+    },
+    "familyPlans": {
+      "wantsChildren": "Wants children",
+      "noChildren": "Doesn't want children",
+      "later": "Later"
+    }
+  }
+}

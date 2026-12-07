@@ -1,0 +1,36 @@
+{
+  "comingSoon": {
+    "fallbackTitle": "Kommer snart",
+    "message": "Denne sektion er under udvikling og bliver snart tilgængelig."
+  },
+  "home": {
+    "welcome": "Velkommen tilbage",
+    "intro": "Dette er dit hovedpanel. Her kan du følge din konto og dine nomineringer.",
+    "verify": {
+      "title": "Et sidste trin, før du kan se dine nomineringer",
+      "body": "For at se de nomineringer, vores team har udvalgt til dig, skal du først verificere din identitet. Det er et hurtigt og fortroligt trin, der er med til at beskytte dig og alle platformens medlemmer.",
+      "documentsMissing": "Din identitet er endnu ikke verificeret. Send dine fotos nu, så vores team kan begynde at gennemgå dem.",
+      "action": "Verificér din identitet nu"
+    },
+    "tiles": {
+      "nominations": "Nomineringer i alt",
+      "identity": "Status for identitetsverificering",
+      "service": "Servicestatus",
+      "serviceNotStarted": "Ikke startet endnu"
+    }
+  },
+  "subscription": {
+    "notStarted": {
+      "title": "Din service er ikke startet endnu",
+      "body": "Din serviceperiode (tre hele måneder) starter, så snart du modtager din første nominering godkendt af supportteamet. Tiden til identitetsverificering og søgning efter de bedste kandidater tælles ikke med i din serviceperiode."
+    },
+    "serviceStatus": "Servicestatus: {status}"
+  },
+  "photoConsent": {
+    "question": "Accepterer du, at dit profilbillede vises for mandlige kandidater?",
+    "body": "Profiler med billede vækker mere tillid og interesse hos kandidaterne, hvilket øger chancen for at blive accepteret og få svar. Vælg det, der passer dig.",
+    "accept": "Ja, jeg accepterer at vise mit billede",
+    "decline": "Nej, jeg foretrækker at skjule mit billede",
+    "saved": "Dit valg er gemt"
+  }
+}

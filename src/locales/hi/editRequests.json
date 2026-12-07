@@ -1,0 +1,72 @@
+{
+  "title": "डेटा संपादन अनुरोध",
+  "empty": "इस श्रेणी में कोई अनुरोध नहीं है।",
+  "tabs": {
+    "label": "अनुरोधों की स्थिति",
+    "pending": "लंबित",
+    "accepted": "स्वीकृत",
+    "rejected": "अस्वीकृत"
+  },
+  "kind": {
+    "profile": "व्यक्तिगत विवरण में बदलाव",
+    "identity_photos": "पहचान फ़ोटो में बदलाव"
+  },
+  "status": {
+    "pending": "समीक्षाधीन"
+  },
+  "columns": {
+    "name": "नाम",
+    "email": "ईमेल",
+    "kind": "अनुरोध का प्रकार",
+    "createdAt": "अनुरोध की तिथि",
+    "status": "स्थिति",
+    "actions": "कार्रवाइयाँ"
+  },
+  "dialog": {
+    "title": "संपादन अनुरोध का विवरण",
+    "kindTitle": {
+      "profile": "प्रोफ़ाइल संपादन अनुरोध",
+      "identity_photos": "पहचान फ़ोटो संपादन अनुरोध"
+    },
+    "info": {
+      "status": "अनुरोध की स्थिति",
+      "createdAt": "अनुरोध की तिथि",
+      "decidedBy": "निर्णयकर्ता",
+      "decidedAt": "निर्णय की तिथि"
+    },
+    "changesTitle": "बदलाव",
+    "changes": {
+      "field": "फ़ील्ड",
+      "previous": "पिछला डेटा",
+      "next": "नया डेटा",
+      "actions": "कार्रवाइयाँ"
+    },
+    "identityPhoto": "पहचान फ़ोटो",
+    "previousIdentityPhoto": "पिछली पहचान फ़ोटो",
+    "newIdentityPhoto": "नई पहचान फ़ोटो",
+    "save": "सहेजें"
+  },
+  "fields": {
+    "age": "आयु",
+    "job": "व्यवसाय"
+  },
+  "decision": {
+    "accept": "स्वीकार करें",
+    "reject": "अस्वीकार करें",
+    "accepted": "स्वीकार किया गया",
+    "rejected": "अस्वीकार किया गया",
+    "acceptItem": "{label} स्वीकार करें",
+    "rejectItem": "{label} अस्वीकार करें",
+    "undoItem": "{label} पर निर्णय वापस लें"
+  },
+  "rejectDialog": {
+    "title": "संपादन अनुरोध अस्वीकार करें",
+    "description": "कृपया बताएँ कि बदलाव क्यों अस्वीकार किया गया। उपयोगकर्ता को इस कारण की सूचना दी जाएगी।",
+    "reasonLabel": "अस्वीकृति का कारण",
+    "reasonPlaceholder": "अस्वीकृति का कारण यहाँ लिखें...",
+    "submit": "भेजें"
+  },
+  "toast": {
+    "saved": "संपादन अनुरोध का निर्णय सहेजा गया"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "menu": "مینو",
+  "expand": "مینو کھولیں",
+  "collapse": "مینو بند کریں",
+  "signOut": "لاگ آؤٹ",
+  "lockedHint": "آپ کی شناخت کی تصدیق کے بعد دستیاب ہوگا",
+  "attention": "اقدام درکار ہے",
+  "support": {
+    "home": "ہوم",
+    "clients": "VIP کلائنٹس",
+    "nominations": "زیرِ التوا نامزدگیاں",
+    "introductions": "تعارف کی درخواستیں",
+    "editRequests": "معلومات میں ترمیم کی درخواستیں"
+  },
+  "member": {
+    "home": "ہوم",
+    "profile": "پروفائل",
+    "verification": "شناخت کی تصدیق",
+    "nominations": "آپ کی نامزدگیاں",
+    "requests": "درخواستیں",
+    "subscription": "رکنیت",
+    "support": "سپورٹ سے رابطہ کریں",
+    "password": "پاس ورڈ تبدیل کریں"
+  }
+}

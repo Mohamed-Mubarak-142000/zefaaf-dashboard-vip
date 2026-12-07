@@ -1,0 +1,35 @@
+{
+  "title": "ホーム",
+  "stats": {
+    "totalVip": {
+      "title": "VIP クライアント総数",
+      "subtitle": "サービスの全クライアント"
+    },
+    "activeService": {
+      "title": "サービス実施中",
+      "subtitle": "対応中のリクエスト"
+    },
+    "pendingIdentity": {
+      "title": "本人確認待ち",
+      "subtitle": "確認未完了"
+    },
+    "pendingNominations": {
+      "title": "保留中の推薦",
+      "subtitle": "確認待ち"
+    },
+    "pendingIntroductions": {
+      "title": "保留中の紹介リクエスト",
+      "subtitle": "返答待ち"
+    }
+  },
+  "awaitingReview": {
+    "title": "推薦の確認待ちクライアント",
+    "bestMatch": "最も高いマッチ度：{match}",
+    "empty": "確認待ちのクライアントはいません。"
+  },
+  "pendingIntroductions": {
+    "title": "確認待ちの紹介リクエスト",
+    "meta": "{candidate} · {time}",
+    "empty": "保留中の紹介リクエストはありません。"
+  }
+}

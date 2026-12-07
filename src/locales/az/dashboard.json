@@ -1,0 +1,35 @@
+{
+  "title": "Ana səhifə",
+  "stats": {
+    "totalVip": {
+      "title": "Ümumi VIP müştərilər",
+      "subtitle": "Xidmətin bütün müştəriləri"
+    },
+    "activeService": {
+      "title": "Aktiv xidmət",
+      "subtitle": "İcrada olan sorğular"
+    },
+    "pendingIdentity": {
+      "title": "Şəxsiyyət təsdiqini gözləyənlər",
+      "subtitle": "Təsdiq tamamlanmayıb"
+    },
+    "pendingNominations": {
+      "title": "Gözləyən təkliflər",
+      "subtitle": "Yoxlama gözləyir"
+    },
+    "pendingIntroductions": {
+      "title": "Gözləyən tanışlıq sorğuları",
+      "subtitle": "Cavab gözləyir"
+    }
+  },
+  "awaitingReview": {
+    "title": "Təkliflərin yoxlanmasını gözləyən müştərilər",
+    "bestMatch": "Ən yaxşı uyğunluq: {match}",
+    "empty": "Yoxlama gözləyən müştəri yoxdur."
+  },
+  "pendingIntroductions": {
+    "title": "Yoxlama gözləyən tanışlıq sorğuları",
+    "meta": "{candidate} · {time}",
+    "empty": "Gözləyən tanışlıq sorğusu yoxdur."
+  }
+}

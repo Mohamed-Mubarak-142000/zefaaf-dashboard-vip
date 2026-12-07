@@ -1,0 +1,13 @@
+{
+  "required": "Bu alan zorunludur",
+  "fullName": "Ad soyad girin",
+  "email": "Geçersiz e-posta adresi",
+  "phone": "Geçersiz telefon numarası",
+  "dialCode": "Ülke kodu seçin",
+  "gender": "Cinsiyet seçin",
+  "country": "Ülke seçin",
+  "nationality": "Uyruk seçin",
+  "serviceStartAt": "Hizmet başlangıç tarihini girin",
+  "rejectReason": "Lütfen ret nedenini yazın (en az 5 karakter)",
+  "tooLong": "Metin çok uzun"
+}

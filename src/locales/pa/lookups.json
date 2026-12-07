@@ -1,0 +1,50 @@
+{
+  "gender": {
+    "female": "ਔਰਤ",
+    "male": "ਮਰਦ"
+  },
+  "governorate": {
+    "cairo": "ਕਾਹਿਰਾ",
+    "giza": "ਗੀਜ਼ਾ",
+    "alex": "ਅਲੈਗਜ਼ੈਂਡਰੀਆ",
+    "riyadh": "ਰਿਆਦ",
+    "jeddah": "ਜੱਦਾ"
+  },
+  "reviewStatus": {
+    "accepted": "ਸਵੀਕਾਰ ਕੀਤਾ",
+    "pending": "ਬਕਾਇਆ",
+    "rejected": "ਰੱਦ ਕੀਤਾ"
+  },
+  "requestSource": {
+    "smart": "ਸਮਾਰਟ ਵਿਆਹ",
+    "web": "ਵਿਆਹ ਦੀ ਬੇਨਤੀ (ਵੈੱਬ)",
+    "app": "ਐਪ ਵਰਤੋਂਕਾਰ"
+  },
+  "dateRange": {
+    "all": "ਸਾਰੇ",
+    "today": "ਅੱਜ",
+    "week": "ਪਿਛਲੇ 7 ਦਿਨ",
+    "month": "ਪਿਛਲੇ 30 ਦਿਨ"
+  },
+  "identityStatus": {
+    "verified": "ਤਸਦੀਕਸ਼ੁਦਾ",
+    "in_review": "ਸਮੀਖਿਆ ਅਧੀਨ",
+    "unverified": "ਗੈਰ-ਤਸਦੀਕਸ਼ੁਦਾ"
+  },
+  "serviceStatus": {
+    "active": "ਸਰਗਰਮ",
+    "awaiting_nomination": "ਨਾਮਜ਼ਦਗੀ ਦੀ ਉਡੀਕ",
+    "not_started": "ਸੇਵਾ ਅਜੇ ਸ਼ੁਰੂ ਨਹੀਂ ਹੋਈ"
+  },
+  "identitySlot": {
+    "id_front": "ਪਛਾਣ ਪੱਤਰ ਦੀ ਤਸਵੀਰ (ਅਗਲਾ ਪਾਸਾ)",
+    "id_back": "ਪਛਾਣ ਪੱਤਰ ਦੀ ਤਸਵੀਰ (ਪਿਛਲਾ ਪਾਸਾ)",
+    "photo_1": "ਨਿੱਜੀ ਤਸਵੀਰ 1",
+    "photo_2": "ਨਿੱਜੀ ਤਸਵੀਰ 2"
+  },
+  "photoVisibility": {
+    "shown": "ਤਸਵੀਰ ਦਿਖਾਈ ਦਿੰਦੀ ਹੈ",
+    "hidden": "ਤਸਵੀਰ ਲੁਕੀ ਹੋਈ ਹੈ",
+    "unset": "ਤਸਵੀਰ ਦਿਖਾਉਣ ਬਾਰੇ ਤੈਅ ਨਹੀਂ ਕੀਤਾ"
+  }
+}

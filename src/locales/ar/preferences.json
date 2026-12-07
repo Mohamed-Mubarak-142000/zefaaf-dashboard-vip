@@ -1,0 +1,140 @@
+{
+  "fields": {
+    "age": "العمر",
+    "maritalStatus": "الحالة الاجتماعية",
+    "education": "المستوى التعليمي",
+    "jobLevel": "الدرجة الوظيفية",
+    "height": "الطول",
+    "weight": "الوزن",
+    "health": "الحالة الصحية",
+    "religiosity": "الحالة الدينية",
+    "smoking": "التدخين",
+    "alcohol": "الكحول",
+    "alcoholConsumption": "تناول الكحول",
+    "skinColor": "لون البشرة",
+    "marriageReadiness": "الاستعداد للزواج",
+    "relocation": "خطط الانتقال للإقامة في مكان آخر",
+    "relocationPlans": "خطط الانتقال والإقامة",
+    "traits": "السمات الشخصية",
+    "interests": "الاهتمامات الشخصية",
+    "housing": "حالة السكن",
+    "income": "الدخل الشهري",
+    "dowry": "المهر",
+    "gold": "الذهب",
+    "jobStability": "الاستقرار الوظيفي",
+    "maxAge": "الحد الأقصى للعمر",
+    "minAge": "الحد الأدنى للعمر",
+    "countries": "الدول",
+    "nationalities": "الجنسيات",
+    "excludedNationalities": "الجنسيات المستبعدة",
+    "marriageType": "نوع الزواج",
+    "familyPlans": "خطط تكوين الأسرة",
+    "minHeight": "الحد الأدنى للطول",
+    "maxHeight": "الحد الأقصى للطول"
+  },
+  "units": {
+    "cm": "سم",
+    "kg": "كجم"
+  },
+  "options": {
+    "maritalStatus": {
+      "single": "عزباء / أعزب",
+      "divorced": "مطلقة / مطلق",
+      "widowed": "أرملة / أرمل"
+    },
+    "education": {
+      "highSchool": "ثانوي",
+      "diploma": "دبلوم",
+      "bachelor": "بكالوريوس",
+      "master": "ماجستير",
+      "doctorate": "دكتوراه"
+    },
+    "jobLevel": {
+      "student": "طالب",
+      "employee": "موظف",
+      "manager": "مدير",
+      "businessOwner": "صاحب عمل",
+      "unemployed": "لا يعمل"
+    },
+    "health": {
+      "healthy": "سليم",
+      "chronicIllness": "مرض مزمن",
+      "disability": "إعاقة"
+    },
+    "religiosity": {
+      "veryCommitted": "ملتزم جداً",
+      "committed": "ملتزم",
+      "moderate": "متوسط الالتزام"
+    },
+    "frequency": {
+      "yes": "نعم",
+      "no": "لا",
+      "sometimes": "أحياناً"
+    },
+    "skinColor": {
+      "fair": "فاتح",
+      "wheatish": "حنطي",
+      "tan": "أسمر",
+      "dark": "داكن"
+    },
+    "marriageReadiness": {
+      "immediately": "فوراً",
+      "withinSixMonths": "خلال 6 أشهر",
+      "withinYear": "خلال سنة",
+      "undecided": "غير محدد"
+    },
+    "relocation": {
+      "willing": "مستعد للانتقال",
+      "notWilling": "غير مستعد",
+      "depends": "حسب الظروف"
+    },
+    "traits": {
+      "calm": "هادئ",
+      "social": "اجتماعي",
+      "ambitious": "طموح",
+      "cheerful": "مرح"
+    },
+    "interests": {
+      "reading": "القراءة",
+      "travel": "السفر",
+      "sports": "الرياضة",
+      "arts": "الفنون"
+    },
+    "housing": {
+      "owned": "ملك",
+      "rented": "إيجار",
+      "withFamily": "مع العائلة"
+    },
+    "income": {
+      "under1000": "أقل من 1000$",
+      "from1000To3000": "1000$ - 3000$",
+      "from3000To6000": "3000$ - 6000$",
+      "over6000": "أكثر من 6000$"
+    },
+    "dowry": {
+      "symbolic": "رمزي",
+      "moderate": "متوسط",
+      "negotiable": "حسب الاتفاق"
+    },
+    "gold": {
+      "notRequired": "لا يشترط",
+      "symbolicSet": "شبكة رمزية",
+      "negotiable": "حسب الاتفاق"
+    },
+    "jobStability": {
+      "stable": "مستقر",
+      "unstable": "غير مستقر",
+      "freelance": "عمل حر"
+    },
+    "marriageType": {
+      "traditional": "زواج تقليدي",
+      "withResidence": "زواج مع الإقامة",
+      "remote": "زواج عن بعد"
+    },
+    "familyPlans": {
+      "wantsChildren": "يرغب في الأطفال",
+      "noChildren": "لا يرغب",
+      "later": "لاحقاً"
+    }
+  }
+}

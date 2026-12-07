@@ -1,0 +1,72 @@
+{
+  "title": "Zahtjevi za izmjenu podataka",
+  "empty": "U ovoj kategoriji nema zahtjeva.",
+  "tabs": {
+    "label": "Status zahtjeva",
+    "pending": "Na čekanju",
+    "accepted": "Prihvaćeni",
+    "rejected": "Odbijeni"
+  },
+  "kind": {
+    "profile": "Izmjena ličnih podataka",
+    "identity_photos": "Izmjena fotografija identiteta"
+  },
+  "status": {
+    "pending": "U pregledu"
+  },
+  "columns": {
+    "name": "Ime",
+    "email": "E-pošta",
+    "kind": "Vrsta zahtjeva",
+    "createdAt": "Datum zahtjeva",
+    "status": "Status",
+    "actions": "Radnje"
+  },
+  "dialog": {
+    "title": "Detalji zahtjeva za izmjenu",
+    "kindTitle": {
+      "profile": "Zahtjev za izmjenu profila",
+      "identity_photos": "Zahtjev za izmjenu fotografija identiteta"
+    },
+    "info": {
+      "status": "Status zahtjeva",
+      "createdAt": "Datum zahtjeva",
+      "decidedBy": "Odluku donio",
+      "decidedAt": "Datum odluke"
+    },
+    "changesTitle": "Izmjene",
+    "changes": {
+      "field": "Polje",
+      "previous": "Prethodna vrijednost",
+      "next": "Nova vrijednost",
+      "actions": "Radnje"
+    },
+    "identityPhoto": "Fotografija identiteta",
+    "previousIdentityPhoto": "Prethodna fotografija identiteta",
+    "newIdentityPhoto": "Nova fotografija identiteta",
+    "save": "Sačuvaj"
+  },
+  "fields": {
+    "age": "Dob",
+    "job": "Zanimanje"
+  },
+  "decision": {
+    "accept": "Prihvati",
+    "reject": "Odbij",
+    "accepted": "Prihvaćeno",
+    "rejected": "Odbijeno",
+    "acceptItem": "Prihvati {label}",
+    "rejectItem": "Odbij {label}",
+    "undoItem": "Poništi odluku za {label}"
+  },
+  "rejectDialog": {
+    "title": "Odbij zahtjev za izmjenu",
+    "description": "Objasnite zašto je izmjena odbijena. Korisnik će biti obaviješten o razlogu.",
+    "reasonLabel": "Razlog odbijanja",
+    "reasonPlaceholder": "Ovdje napišite razlog odbijanja...",
+    "submit": "Pošalji"
+  },
+  "toast": {
+    "saved": "Odluka o zahtjevu za izmjenu je sačuvana"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "appTitle": "Supportpanel — Zefaaf",
+  "brand": "Zefaaf",
+  "supportPanel": "Supportpanel",
+  "actions": {
+    "view": "Vis",
+    "viewItem": "Vis {name}",
+    "close": "Luk",
+    "backHome": "Tilbage til forsiden",
+    "increase": "Øg",
+    "decrease": "Formindsk",
+    "replaceItem": "Erstat {label}",
+    "uploadItem": "Upload {label}"
+  },
+  "placeholders": {
+    "select": "Vælg",
+    "search": "Søg",
+    "date": "Vælg en dato"
+  },
+  "status": {
+    "loading": "Indlæser"
+  },
+  "pagination": {
+    "label": "Sideinddeling",
+    "previous": "Forrige side",
+    "next": "Næste side",
+    "zoomIn": "Zoom ind",
+    "zoomOut": "Zoom ud"
+  },
+  "errors": {
+    "unexpected": "Noget gik galt. Prøv igen.",
+    "notFound": "Siden blev ikke fundet.",
+    "pageLoad": "Noget gik galt under indlæsning af siden."
+  },
+  "upload": {
+    "unsupportedType": "Formatet understøttes ikke. Brug JPG, PNG eller WEBP.",
+    "tooLarge": "Billedet er større end {max} MB."
+  },
+  "language": {
+    "label": "Sprog",
+    "change": "Skift sprog"
+  }
+}

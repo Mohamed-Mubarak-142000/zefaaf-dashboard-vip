@@ -1,0 +1,106 @@
+{
+  "list": {
+    "title": "Pelanggan VIP",
+    "stats": {
+      "total": {
+        "title": "Jumlah pelanggan VIP",
+        "subtitle": "Semua pelanggan perkhidmatan"
+      },
+      "active": {
+        "title": "Perkhidmatan aktif",
+        "subtitle": "Permohonan sedang diuruskan"
+      },
+      "pendingIdentity": {
+        "title": "Menunggu pengesahan identiti",
+        "subtitle": "Pengesahan tidak lengkap"
+      },
+      "searching": {
+        "title": "Carian sedang berjalan",
+        "subtitle": "Sedang mencari"
+      }
+    },
+    "filters": {
+      "identity": {
+        "label": "Status identiti",
+        "options": {
+          "all": "Semua status",
+          "verified": "Disahkan",
+          "in_review": "Sedang disemak",
+          "unverified": "Belum disahkan"
+        }
+      },
+      "service": {
+        "label": "Status perkhidmatan",
+        "options": {
+          "all": "Semua status",
+          "active": "Aktif",
+          "awaiting_nomination": "Menunggu pencalonan",
+          "not_started": "Belum bermula"
+        }
+      },
+      "range": {
+        "label": "Terkini"
+      }
+    },
+    "addClient": "Tambah pelanggan secara manual",
+    "columns": {
+      "name": "Nama pengguna",
+      "contact": "Hubungan",
+      "country": "Negara",
+      "identity": "Identiti",
+      "service": "Perkhidmatan",
+      "createdAt": "Tarikh dicipta",
+      "actions": "Tindakan"
+    },
+    "empty": {
+      "noResults": "Tiada hasil untuk \"{query}\".",
+      "noClients": "Belum ada pelanggan."
+    }
+  },
+  "search": {
+    "placeholder": "Cari pelanggan di sini"
+  },
+  "addDialog": {
+    "title": "Tambah pelanggan VIP secara manual",
+    "notice": "Untuk menambah pelanggan yang sebelum ini dihubungi melalui WhatsApp dan telah membayar untuk perkhidmatan — kod ejen tempatan tidak diperlukan. Akaun akan dicipta untuknya dan butiran log masuk dihantar ke e-melnya.",
+    "fields": {
+      "name": {
+        "label": "Nama penuh",
+        "placeholder": "Masukkan nama penuh"
+      },
+      "email": {
+        "label": "E-mel",
+        "placeholder": "Masukkan alamat e-mel"
+      },
+      "dialCode": {
+        "label": "Kod dail"
+      },
+      "phone": {
+        "label": "Telefon",
+        "placeholder": "Masukkan nombor telefon"
+      },
+      "gender": {
+        "label": "Jantina"
+      },
+      "country": {
+        "label": "Negara"
+      },
+      "nationality": {
+        "label": "Kewarganegaraan"
+      },
+      "serviceStartAt": {
+        "label": "Tarikh mula perkhidmatan",
+        "hint": "Tarikh sebenar pembayaran melalui WhatsApp — tempoh perkhidmatan dikira tiga bulan dari tarikh ini.",
+        "placeholder": "Masukkan tarikh mula perkhidmatan"
+      }
+    },
+    "submit": "Cipta akaun dan hantar butiran log masuk"
+  },
+  "toasts": {
+    "clientCreated": "Akaun dicipta dan butiran log masuk dihantar",
+    "profileSaved": "Profil disimpan",
+    "documentsUploaded": "Foto dimuat naik dan identiti disahkan",
+    "preferencesSaved": "Butiran dan pilihan disimpan",
+    "matchesReviewed": "{count, plural, =1 {Calon} other {{countLabel} calon}} {decision, select, accepted {diterima} other {ditolak}}"
+  }
+}

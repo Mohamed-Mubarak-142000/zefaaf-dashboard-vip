@@ -1,0 +1,43 @@
+{
+  "appTitle": "Dəstək paneli — Zefaaf",
+  "brand": "Zefaaf",
+  "supportPanel": "Dəstək paneli",
+  "actions": {
+    "view": "Bax",
+    "viewItem": "{name} — bax",
+    "close": "Bağla",
+    "backHome": "Ana səhifəyə qayıt",
+    "increase": "Artır",
+    "decrease": "Azalt",
+    "replaceItem": "Əvəz et: {label}",
+    "uploadItem": "Yüklə: {label}"
+  },
+  "placeholders": {
+    "select": "Seçin",
+    "search": "Axtar",
+    "date": "Tarix seçin"
+  },
+  "status": {
+    "loading": "Yüklənir"
+  },
+  "pagination": {
+    "label": "Səhifələmə",
+    "previous": "Əvvəlki səhifə",
+    "next": "Növbəti səhifə",
+    "zoomIn": "Böyüt",
+    "zoomOut": "Kiçilt"
+  },
+  "errors": {
+    "unexpected": "Gözlənilməz xəta baş verdi. Yenidən cəhd edin.",
+    "notFound": "Səhifə tapılmadı.",
+    "pageLoad": "Səhifə yüklənərkən gözlənilməz xəta baş verdi."
+  },
+  "upload": {
+    "unsupportedType": "Format dəstəklənmir. JPG, PNG və ya WEBP istifadə edin.",
+    "tooLarge": "Şəklin ölçüsü {max} MB-ı keçir."
+  },
+  "language": {
+    "label": "Dil",
+    "change": "Dili dəyiş"
+  }
+}

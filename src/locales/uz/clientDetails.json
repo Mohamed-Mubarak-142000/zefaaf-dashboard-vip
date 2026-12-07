@@ -1,0 +1,151 @@
+{
+  "title": "Mijoz tafsilotlari",
+  "viewAsClient": "Mijoz hisobi sifatida koʻrish",
+  "notFound": "Bu mijoz topilmadi.",
+  "tabs": {
+    "profile": "Profil va shaxs",
+    "preferences": "Maʼlumotlar va afzalliklar",
+    "search": "Nomzodlarni qidirish",
+    "matches": "Moslik natijalari",
+    "sent": "Yuborilgan tavsiyalar"
+  },
+  "header": {
+    "showPassword": "Parolni koʻrsatish",
+    "copyEmail": "Elektron pochtani nusxalash",
+    "emailCopied": "Elektron pochta nusxalandi",
+    "documents": {
+      "submitted": "Hujjatlar topshirilgan",
+      "notSubmitted": "Hujjatlar topshirilmagan"
+    }
+  },
+  "credentials": {
+    "title": "Kirish maʼlumotlari",
+    "email": "Elektron pochta",
+    "password": "Parol"
+  },
+  "identity": {
+    "title": "Shaxsni tasdiqlash",
+    "description": "Agar mijoz suratlarini WhatsApp orqali yuborgan boʻlsa, ularni uning nomidan shu yerga yuklashingiz mumkin — yuklangandan soʻng shaxs darhol tasdiqlangan hisoblanadi.",
+    "formats": "Qoʻllab-quvvatlanadigan formatlar: JPG, PNG va WEBP, har bir rasm uchun koʻpi bilan {max} MB.",
+    "submit": "Yuklash va shaxsni tasdiqlash"
+  },
+  "profile": {
+    "title": "Profil",
+    "sections": {
+      "contact": "Aloqa maʼlumotlari",
+      "location": "Joylashuv va jins",
+      "service": "Xizmat muddati"
+    },
+    "fields": {
+      "name": "Toʻliq ism",
+      "email": "Elektron pochta",
+      "dialCode": "Mamlakat kodi",
+      "phone": "Telefon",
+      "gender": "Jins",
+      "country": "Mamlakat",
+      "nationality": "Fuqarolik",
+      "governorate": "Viloyat",
+      "serviceStartAt": "Xizmat boshlanish sanasi",
+      "serviceEndAt": "Xizmat tugash sanasi"
+    },
+    "submit": "Profilni saqlash"
+  },
+  "preferences": {
+    "account": {
+      "title": "Hisob egasining maʼlumotlari",
+      "description": "VIP hisob egasining oʻzini tavsiflaydi ({gender})."
+    },
+    "partner": {
+      "title": "Sherikka oid afzalliklar",
+      "description": "Hisob egasi hayot yoʻldoshida nimani izlaydi — filtrni qoʻllamaslik uchun maydonni boʻsh qoldiring."
+    },
+    "submit": "Maʼlumotlar va afzalliklarni saqlash"
+  },
+  "search": {
+    "title": "Nomzodlarni topish",
+    "description": "Yuqorida saqlangan sherikka oid afzalliklar asosida platformadan yangi nomzodlarni qidiring. Avval koʻrib chiqilgan nomzodlar qayta chiqmaydi. Qidiruv fonda 20 tadan nomzodlik guruhlarda ishlaydi — natijalar yakunlangach avtomatik paydo boʻladi.",
+    "lastRunLabel": "Soʻnggi qidiruv",
+    "lastRun": "Soʻnggi qidiruv ({engine})",
+    "scanned": "{count, plural, one {{countLabel} ta nomzod tekshirildi} other {{countLabel} ta nomzod tekshirildi}}",
+    "found": "{count, plural, one {{countLabel} ta moslik topildi} other {{countLabel} ta moslik topildi}}",
+    "engines": {
+      "ai": "Sunʼiy intellekt",
+      "system": "Tizim algoritmi"
+    },
+    "systemHint": "Sunʼiy intellekt xizmatiga ulanib boʻlmasa (masalan, internetsiz mahalliy ishlaganda), tizim algoritmidan foydalaning. U saqlangan afzalliklarni hech qanday tashqi xizmatsiz bevosita maʼlumotlar bazasi bilan solishtiradi.",
+    "runAi": "Sunʼiy intellekt bilan qidirish",
+    "runSystem": "Tizim algoritmi bilan qidirish",
+    "progress": {
+      "title": "Qidirilmoqda",
+      "doneTitle": "Qidiruv yakunlandi",
+      "starting": "Qidiruv boshlanmoqda",
+      "doneSummary": "{found, plural, one {Qidiruv yakunlandi — {foundLabel} ta moslik topildi} other {Qidiruv yakunlandi — {foundLabel} ta moslik topildi}}",
+      "runningSummary": "{scanned, plural, one {{scannedLabel} ta nomzod tekshirildi} other {{scannedLabel} ta nomzod tekshirildi}} — {found, plural, one {{foundLabel} ta moslik topildi} other {{foundLabel} ta moslik topildi}}",
+      "showResults": "Natijalarni koʻrish",
+      "stopAndShow": "Qidiruvni toʻxtatish va joriy natijalarni koʻrish"
+    }
+  },
+  "matches": {
+    "title": "Moslik natijalari",
+    "summary": "{count, plural, one {{countLabel} ta nomzod, moslik darajasi boʻyicha saralangan — har sahifada eng yaxshi 20 ta.} other {{countLabel} ta nomzod, moslik darajasi boʻyicha saralangan — har sahifada eng yaxshi 20 ta.}}",
+    "cannotSend": {
+      "title": "Bu mijozga hozircha tavsiya xatlarini yuborib boʻlmaydi",
+      "description": "Yuborishni yoqish uchun mijoz suratini koʻrsatish yoki koʻrsatmaslikni tanlashi kutilmoqda."
+    },
+    "statusFilter": "Holat boʻyicha filtrlash",
+    "status": {
+      "all": "Barchasi",
+      "pending": "Koʻrib chiqilmoqda",
+      "accepted": "Qabul qilingan",
+      "rejected": "Rad etilgan"
+    },
+    "searchPlaceholder": "Nomzod ismi boʻyicha qidirish",
+    "source": "Manba",
+    "allSources": "Barcha manbalar",
+    "submitSearch": "Qidirish",
+    "selectAll": "Barchasini tanlash",
+    "bulk": {
+      "label": "Ommaviy amallar",
+      "clear": "Tanlovni bekor qilish",
+      "reject": "Tanlanganlarni rad etish ({count})",
+      "accept": "Tanlanganlarni qabul qilish ({count})"
+    },
+    "empty": "Bu toifada moslik natijalari yoʻq.",
+    "columns": {
+      "name": "Ism",
+      "score": "Moslik darajasi",
+      "source": "Soʻrov turi",
+      "date": "Sana",
+      "status": "Holat",
+      "actions": "Amallar"
+    },
+    "selectRow": "Tanlash: {name}",
+    "viewProfile": "Profilni koʻrish",
+    "reject": "Rad etish",
+    "accept": "Qabul qilish",
+    "profileDialog": {
+      "title": "Nomzod profili"
+    }
+  },
+  "sent": {
+    "columns": {
+      "candidateName": "Nomzod ismi",
+      "userType": "Foydalanuvchi turi",
+      "sentAt": "Yuborilgan sana",
+      "method": "Yuborish usuli",
+      "membership": "Aʼzolik turi",
+      "role": "Foydalanuvchi roli",
+      "actions": "Amallar"
+    },
+    "method": {
+      "vipSearch": "VIP qidiruv"
+    },
+    "membership": {
+      "vipMember": "VIP aʼzo"
+    },
+    "role": {
+      "candidate": "Nomzod"
+    },
+    "empty": "Bu mijozga hali hech qanday tavsiya yuborilmagan."
+  }
+}

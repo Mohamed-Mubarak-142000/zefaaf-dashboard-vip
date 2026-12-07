@@ -1,0 +1,72 @@
+{
+  "title": "Anmodninger om ændring af oplysninger",
+  "empty": "Der er ingen anmodninger i denne kategori.",
+  "tabs": {
+    "label": "Anmodningernes status",
+    "pending": "Afventende",
+    "accepted": "Accepterede",
+    "rejected": "Afviste"
+  },
+  "kind": {
+    "profile": "Ændring af personoplysninger",
+    "identity_photos": "Ændring af ID-fotos"
+  },
+  "status": {
+    "pending": "Under gennemgang"
+  },
+  "columns": {
+    "name": "Navn",
+    "email": "E-mail",
+    "kind": "Anmodningstype",
+    "createdAt": "Anmodningsdato",
+    "status": "Status",
+    "actions": "Handlinger"
+  },
+  "dialog": {
+    "title": "Detaljer om ændringsanmodning",
+    "kindTitle": {
+      "profile": "Anmodning om profilændring",
+      "identity_photos": "Anmodning om ændring af ID-fotos"
+    },
+    "info": {
+      "status": "Anmodningens status",
+      "createdAt": "Anmodningsdato",
+      "decidedBy": "Besluttet af",
+      "decidedAt": "Beslutningsdato"
+    },
+    "changesTitle": "Ændringer",
+    "changes": {
+      "field": "Felt",
+      "previous": "Tidligere værdi",
+      "next": "Ny værdi",
+      "actions": "Handlinger"
+    },
+    "identityPhoto": "ID-foto",
+    "previousIdentityPhoto": "Tidligere ID-foto",
+    "newIdentityPhoto": "Nyt ID-foto",
+    "save": "Gem"
+  },
+  "fields": {
+    "age": "Alder",
+    "job": "Erhverv"
+  },
+  "decision": {
+    "accept": "Acceptér",
+    "reject": "Afvis",
+    "accepted": "Accepteret",
+    "rejected": "Afvist",
+    "acceptItem": "Acceptér {label}",
+    "rejectItem": "Afvis {label}",
+    "undoItem": "Fortryd beslutning om {label}"
+  },
+  "rejectDialog": {
+    "title": "Afvis ændringsanmodning",
+    "description": "Forklar, hvorfor ændringen blev afvist. Brugeren får besked om begrundelsen.",
+    "reasonLabel": "Begrundelse for afvisning",
+    "reasonPlaceholder": "Skriv begrundelsen for afvisningen her...",
+    "submit": "Send"
+  },
+  "toast": {
+    "saved": "Beslutningen om ændringsanmodningen er gemt"
+  }
+}

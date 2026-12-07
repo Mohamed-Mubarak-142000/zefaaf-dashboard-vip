@@ -1,0 +1,25 @@
+{
+  "menu": "Menü",
+  "expand": "Menüyü genişlet",
+  "collapse": "Menüyü daralt",
+  "signOut": "Çıkış yap",
+  "lockedHint": "Kimliğiniz doğrulandıktan sonra kullanılabilir",
+  "attention": "İşlem gerekli",
+  "support": {
+    "home": "Ana sayfa",
+    "clients": "VIP müşteriler",
+    "nominations": "Bekleyen öneriler",
+    "introductions": "Tanışma talepleri",
+    "editRequests": "Bilgi düzenleme talepleri"
+  },
+  "member": {
+    "home": "Ana sayfa",
+    "profile": "Profil",
+    "verification": "Kimlik doğrulama",
+    "nominations": "Önerileriniz",
+    "requests": "Talepler",
+    "subscription": "Abonelik",
+    "support": "Destekle iletişime geçin",
+    "password": "Şifreyi değiştir"
+  }
+}

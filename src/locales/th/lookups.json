@@ -1,0 +1,50 @@
+{
+  "gender": {
+    "female": "หญิง",
+    "male": "ชาย"
+  },
+  "governorate": {
+    "cairo": "ไคโร",
+    "giza": "กีซา",
+    "alex": "อเล็กซานเดรีย",
+    "riyadh": "ริยาด",
+    "jeddah": "เจดดาห์"
+  },
+  "reviewStatus": {
+    "accepted": "ยอมรับแล้ว",
+    "pending": "รอดำเนินการ",
+    "rejected": "ปฏิเสธแล้ว"
+  },
+  "requestSource": {
+    "smart": "การแต่งงานอัจฉริยะ",
+    "web": "คำขอแต่งงาน (เว็บ)",
+    "app": "ผู้ใช้แอป"
+  },
+  "dateRange": {
+    "all": "ทั้งหมด",
+    "today": "วันนี้",
+    "week": "7 วันล่าสุด",
+    "month": "30 วันล่าสุด"
+  },
+  "identityStatus": {
+    "verified": "ยืนยันแล้ว",
+    "in_review": "กำลังตรวจสอบ",
+    "unverified": "ยังไม่ยืนยัน"
+  },
+  "serviceStatus": {
+    "active": "ใช้งานอยู่",
+    "awaiting_nomination": "รอการเสนอชื่อ",
+    "not_started": "ยังไม่เริ่มบริการ"
+  },
+  "identitySlot": {
+    "id_front": "บัตรประจำตัว (ด้านหน้า)",
+    "id_back": "บัตรประจำตัว (ด้านหลัง)",
+    "photo_1": "รูปถ่ายส่วนตัว 1",
+    "photo_2": "รูปถ่ายส่วนตัว 2"
+  },
+  "photoVisibility": {
+    "shown": "แสดงรูปภาพ",
+    "hidden": "ซ่อนรูปภาพ",
+    "unset": "ยังไม่ได้กำหนดการแสดงรูปภาพ"
+  }
+}

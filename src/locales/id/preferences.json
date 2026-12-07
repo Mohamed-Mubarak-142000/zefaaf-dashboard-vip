@@ -1,0 +1,140 @@
+{
+  "fields": {
+    "age": "Usia",
+    "maritalStatus": "Status pernikahan",
+    "education": "Tingkat pendidikan",
+    "jobLevel": "Tingkat pekerjaan",
+    "height": "Tinggi badan",
+    "weight": "Berat badan",
+    "health": "Kondisi kesehatan",
+    "religiosity": "Komitmen beragama",
+    "smoking": "Merokok",
+    "alcohol": "Alkohol",
+    "alcoholConsumption": "Konsumsi alkohol",
+    "skinColor": "Warna kulit",
+    "marriageReadiness": "Kesiapan menikah",
+    "relocation": "Rencana pindah ke tempat lain",
+    "relocationPlans": "Rencana pindah & tempat tinggal",
+    "traits": "Sifat kepribadian",
+    "interests": "Minat pribadi",
+    "housing": "Status tempat tinggal",
+    "income": "Penghasilan bulanan",
+    "dowry": "Mahar",
+    "gold": "Emas",
+    "jobStability": "Stabilitas pekerjaan",
+    "maxAge": "Usia maksimum",
+    "minAge": "Usia minimum",
+    "countries": "Negara",
+    "nationalities": "Kewarganegaraan",
+    "excludedNationalities": "Kewarganegaraan yang dikecualikan",
+    "marriageType": "Jenis pernikahan",
+    "familyPlans": "Rencana berkeluarga",
+    "minHeight": "Tinggi minimum",
+    "maxHeight": "Tinggi maksimum"
+  },
+  "units": {
+    "cm": "cm",
+    "kg": "kg"
+  },
+  "options": {
+    "maritalStatus": {
+      "single": "Lajang",
+      "divorced": "Cerai",
+      "widowed": "Janda / Duda"
+    },
+    "education": {
+      "highSchool": "SMA",
+      "diploma": "Diploma",
+      "bachelor": "Sarjana (S1)",
+      "master": "Magister (S2)",
+      "doctorate": "Doktor (S3)"
+    },
+    "jobLevel": {
+      "student": "Pelajar",
+      "employee": "Karyawan",
+      "manager": "Manajer",
+      "businessOwner": "Pemilik usaha",
+      "unemployed": "Tidak bekerja"
+    },
+    "health": {
+      "healthy": "Sehat",
+      "chronicIllness": "Penyakit kronis",
+      "disability": "Disabilitas"
+    },
+    "religiosity": {
+      "veryCommitted": "Sangat taat",
+      "committed": "Taat",
+      "moderate": "Cukup taat"
+    },
+    "frequency": {
+      "yes": "Ya",
+      "no": "Tidak",
+      "sometimes": "Kadang-kadang"
+    },
+    "skinColor": {
+      "fair": "Putih",
+      "wheatish": "Kuning langsat",
+      "tan": "Sawo matang",
+      "dark": "Gelap"
+    },
+    "marriageReadiness": {
+      "immediately": "Segera",
+      "withinSixMonths": "Dalam 6 bulan",
+      "withinYear": "Dalam setahun",
+      "undecided": "Belum ditentukan"
+    },
+    "relocation": {
+      "willing": "Bersedia pindah",
+      "notWilling": "Tidak bersedia",
+      "depends": "Tergantung keadaan"
+    },
+    "traits": {
+      "calm": "Tenang",
+      "social": "Mudah bergaul",
+      "ambitious": "Ambisius",
+      "cheerful": "Ceria"
+    },
+    "interests": {
+      "reading": "Membaca",
+      "travel": "Bepergian",
+      "sports": "Olahraga",
+      "arts": "Seni"
+    },
+    "housing": {
+      "owned": "Milik sendiri",
+      "rented": "Sewa",
+      "withFamily": "Bersama keluarga"
+    },
+    "income": {
+      "under1000": "Di bawah $1.000",
+      "from1000To3000": "$1.000 – $3.000",
+      "from3000To6000": "$3.000 – $6.000",
+      "over6000": "Di atas $6.000"
+    },
+    "dowry": {
+      "symbolic": "Simbolis",
+      "moderate": "Sedang",
+      "negotiable": "Sesuai kesepakatan"
+    },
+    "gold": {
+      "notRequired": "Tidak disyaratkan",
+      "symbolicSet": "Perhiasan simbolis",
+      "negotiable": "Sesuai kesepakatan"
+    },
+    "jobStability": {
+      "stable": "Stabil",
+      "unstable": "Tidak stabil",
+      "freelance": "Pekerja lepas"
+    },
+    "marriageType": {
+      "traditional": "Pernikahan tradisional",
+      "withResidence": "Pernikahan dengan tinggal bersama",
+      "remote": "Pernikahan jarak jauh"
+    },
+    "familyPlans": {
+      "wantsChildren": "Ingin punya anak",
+      "noChildren": "Tidak ingin punya anak",
+      "later": "Nanti"
+    }
+  }
+}

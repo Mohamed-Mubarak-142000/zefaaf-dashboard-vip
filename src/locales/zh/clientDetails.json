@@ -1,0 +1,151 @@
+{
+  "title": "客户详情",
+  "viewAsClient": "以客户账户查看",
+  "notFound": "找不到该客户。",
+  "tabs": {
+    "profile": "资料与身份",
+    "preferences": "信息与偏好",
+    "search": "搜索候选人",
+    "matches": "匹配结果",
+    "sent": "已发送的推荐"
+  },
+  "header": {
+    "showPassword": "显示密码",
+    "copyEmail": "复制电子邮箱",
+    "emailCopied": "电子邮箱已复制",
+    "documents": {
+      "submitted": "已提交",
+      "notSubmitted": "未提交"
+    }
+  },
+  "credentials": {
+    "title": "登录信息",
+    "email": "电子邮箱",
+    "password": "密码"
+  },
+  "identity": {
+    "title": "身份验证",
+    "description": "如果客户通过 WhatsApp 发送了照片，您可以在此代其上传——上传后身份将立即被视为已验证。",
+    "formats": "支持的格式：JPG、PNG 和 WEBP，每张图片最大 {max} MB。",
+    "submit": "上传并验证身份"
+  },
+  "profile": {
+    "title": "个人资料",
+    "sections": {
+      "contact": "联系信息",
+      "location": "所在地与性别",
+      "service": "服务期"
+    },
+    "fields": {
+      "name": "全名",
+      "email": "电子邮箱",
+      "dialCode": "国际区号",
+      "phone": "电话",
+      "gender": "性别",
+      "country": "国家",
+      "nationality": "国籍",
+      "governorate": "省份",
+      "serviceStartAt": "服务开始日期",
+      "serviceEndAt": "服务结束日期"
+    },
+    "submit": "保存个人资料"
+  },
+  "preferences": {
+    "account": {
+      "title": "账户持有人信息",
+      "description": "描述该 VIP 账户本人（{gender}）。"
+    },
+    "partner": {
+      "title": "伴侣偏好",
+      "description": "账户持有人对人生伴侣的期望——任何字段留空即跳过该筛选条件。"
+    },
+    "submit": "保存信息与偏好"
+  },
+  "search": {
+    "title": "搜索候选人",
+    "description": "根据上方已保存的伴侣偏好，在平台上搜索新的候选人。已审核过的候选人不会再次出现。搜索在后台按每批 20 位候选人进行——完成后结果将自动显示。",
+    "lastRunLabel": "上次搜索",
+    "lastRun": "上次搜索（{engine}）",
+    "scanned": "{count, plural, other {已扫描 {countLabel} 位候选人}}",
+    "found": "{count, plural, other {找到 {countLabel} 个匹配}}",
+    "engines": {
+      "ai": "人工智能",
+      "system": "系统算法"
+    },
+    "systemHint": "如果无法访问人工智能服务（例如在无网络的本地环境中工作），请使用系统算法——它直接基于数据库匹配已保存的偏好，无需任何外部服务。",
+    "runAi": "使用人工智能搜索",
+    "runSystem": "使用系统算法搜索",
+    "progress": {
+      "title": "正在搜索",
+      "doneTitle": "搜索完成",
+      "starting": "正在开始搜索",
+      "doneSummary": "{found, plural, other {搜索完成——找到 {foundLabel} 个匹配}}",
+      "runningSummary": "{scanned, plural, other {已扫描 {scannedLabel} 位候选人}}——{found, plural, other {找到 {foundLabel} 个匹配}}",
+      "showResults": "查看结果",
+      "stopAndShow": "停止搜索并查看当前结果"
+    }
+  },
+  "matches": {
+    "title": "匹配结果",
+    "summary": "{count, plural, other {{countLabel} 位候选人，按匹配度排序——每页显示前 20 位。}}",
+    "cannotSend": {
+      "title": "暂时无法向该客户发送推荐邮件",
+      "description": "需等待客户选择是否显示照片后才能启用发送。"
+    },
+    "statusFilter": "按状态筛选",
+    "status": {
+      "all": "全部",
+      "pending": "审核中",
+      "accepted": "已接受",
+      "rejected": "已拒绝"
+    },
+    "searchPlaceholder": "按候选人姓名搜索",
+    "source": "来源",
+    "allSources": "全部来源",
+    "submitSearch": "搜索",
+    "selectAll": "全选",
+    "bulk": {
+      "label": "批量操作",
+      "clear": "取消选择",
+      "reject": "拒绝所选（{count}）",
+      "accept": "接受所选（{count}）"
+    },
+    "empty": "该类别中没有匹配结果。",
+    "columns": {
+      "name": "姓名",
+      "score": "匹配度",
+      "source": "请求类型",
+      "date": "日期",
+      "status": "状态",
+      "actions": "操作"
+    },
+    "selectRow": "选择{name}",
+    "viewProfile": "查看资料",
+    "reject": "拒绝",
+    "accept": "接受",
+    "profileDialog": {
+      "title": "候选人资料"
+    }
+  },
+  "sent": {
+    "columns": {
+      "candidateName": "候选人姓名",
+      "userType": "用户类型",
+      "sentAt": "发送日期",
+      "method": "发送方式",
+      "membership": "会员类型",
+      "role": "用户身份",
+      "actions": "操作"
+    },
+    "method": {
+      "vipSearch": "VIP 搜索"
+    },
+    "membership": {
+      "vipMember": "VIP 会员"
+    },
+    "role": {
+      "candidate": "候选人"
+    },
+    "empty": "尚未向该客户发送任何推荐。"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "gender": {
+    "female": "Әйел",
+    "male": "Ер"
+  },
+  "governorate": {
+    "cairo": "Каир",
+    "giza": "Гиза",
+    "alex": "Александрия",
+    "riyadh": "Эр-Рияд",
+    "jeddah": "Жидда"
+  },
+  "reviewStatus": {
+    "accepted": "Қабылданды",
+    "pending": "Күтуде",
+    "rejected": "Қабылданбады"
+  },
+  "requestSource": {
+    "smart": "Ақылды неке",
+    "web": "Некеге тұру өтініші (веб)",
+    "app": "Қосымша пайдаланушысы"
+  },
+  "dateRange": {
+    "all": "Барлығы",
+    "today": "Бүгін",
+    "week": "Соңғы 7 күн",
+    "month": "Соңғы 30 күн"
+  },
+  "identityStatus": {
+    "verified": "Расталған",
+    "in_review": "Тексерілуде",
+    "unverified": "Расталмаған"
+  },
+  "serviceStatus": {
+    "active": "Белсенді",
+    "awaiting_nomination": "Ұсыныс күтілуде",
+    "not_started": "Қызмет әлі басталмаған"
+  },
+  "identitySlot": {
+    "id_front": "Жеке куәлік (алдыңғы беті)",
+    "id_back": "Жеке куәлік (артқы беті)",
+    "photo_1": "Жеке фото 1",
+    "photo_2": "Жеке фото 2"
+  },
+  "photoVisibility": {
+    "shown": "Фото көрінеді",
+    "hidden": "Фото жасырылған",
+    "unset": "Фотоның көрінуі белгіленбеген"
+  }
+}

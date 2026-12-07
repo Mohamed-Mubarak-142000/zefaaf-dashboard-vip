@@ -1,0 +1,25 @@
+{
+  "menu": "Meny",
+  "expand": "Expandera menyn",
+  "collapse": "Fäll ihop menyn",
+  "signOut": "Logga ut",
+  "lockedHint": "Tillgängligt när din identitet har verifierats",
+  "attention": "Åtgärd krävs",
+  "support": {
+    "home": "Start",
+    "clients": "VIP-kunder",
+    "nominations": "Väntande nomineringar",
+    "introductions": "Introduktionsförfrågningar",
+    "editRequests": "Förfrågningar om ändrade uppgifter"
+  },
+  "member": {
+    "home": "Start",
+    "profile": "Profil",
+    "verification": "Identitetsverifiering",
+    "nominations": "Dina nomineringar",
+    "requests": "Förfrågningar",
+    "subscription": "Prenumeration",
+    "support": "Kontakta support",
+    "password": "Byt lösenord"
+  }
+}

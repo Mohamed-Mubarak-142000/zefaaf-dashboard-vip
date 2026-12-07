@@ -1,5 +1,6 @@
 import { ArrowDown01Icon, Tick02Icon } from '@hugeicons/core-free-icons'
 import { Select as SelectPrimitive } from 'radix-ui'
+import { useTranslations } from 'use-intl'
 
 import { cn } from '@/shared/lib/cn'
 
@@ -28,13 +29,14 @@ export function Select<T extends string>({
   options,
   value,
   onValueChange,
-  placeholder = 'اختر',
+  placeholder,
   size,
   disabled,
   className,
   name,
   'aria-label': ariaLabel,
 }: SelectProps<T>) {
+  const t = useTranslations('common.placeholders')
   const field = useFieldControl()
   const resolvedSize = size ?? field?.size ?? 'md'
 
@@ -57,7 +59,7 @@ export function Select<T extends string>({
         )}
       >
         <span className="truncate">
-          <SelectPrimitive.Value placeholder={placeholder} />
+          <SelectPrimitive.Value placeholder={placeholder ?? t('select')} />
         </span>
         <SelectPrimitive.Icon asChild>
           <Icon icon={ArrowDown01Icon} size={resolvedSize === 'sm' ? 24 : 16} className="text-[#161616]" />

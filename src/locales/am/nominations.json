@@ -1,0 +1,30 @@
+{
+  "title": "በመጠባበቅ ላይ ያሉ ጥቆማዎች",
+  "stats": {
+    "clientsAwaiting": {
+      "title": "ግምገማ የሚጠባበቁ የVIP ደንበኞች",
+      "subtitle": "ሁሉም የአገልግሎቱ ደንበኞች"
+    },
+    "totalPending": {
+      "title": "ጠቅላላ በመጠባበቅ ላይ ያሉ እጩዎች",
+      "subtitle": "ሁሉም የአገልግሎቱ ደንበኞች"
+    },
+    "averagePerClient": {
+      "title": "አማካይ በደንበኛ",
+      "subtitle": "ሁሉም የአገልግሎቱ ደንበኞች"
+    }
+  },
+  "sort": {
+    "label": "ደርድር በ",
+    "count": "በመጠባበቅ ላይ ያሉ እጩዎች ብዛት",
+    "oldest": "በጣም የቆየ በመጠባበቅ ላይ ያለ ጥቆማ",
+    "match": "ምርጥ ተዛማጅነት"
+  },
+  "empty": "በመጠባበቅ ላይ ያለ ጥቆማ የለም።",
+  "card": {
+    "pendingCount": "{count, plural, one {{countLabel} እጩ በመጠባበቅ ላይ} other {{countLabel} እጩዎች በመጠባበቅ ላይ}}",
+    "oldestPending": "በጣም የቆየ በመጠባበቅ ላይ ያለ ጥቆማ፦ {time}",
+    "bestMatch": "ምርጥ ተዛማጅነት፦ {match}",
+    "review": "የ{name} ጥቆማዎችን ገምግም"
+  }
+}

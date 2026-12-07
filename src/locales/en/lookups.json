@@ -1,0 +1,50 @@
+{
+  "gender": {
+    "female": "Female",
+    "male": "Male"
+  },
+  "governorate": {
+    "cairo": "Cairo",
+    "giza": "Giza",
+    "alex": "Alexandria",
+    "riyadh": "Riyadh",
+    "jeddah": "Jeddah"
+  },
+  "reviewStatus": {
+    "accepted": "Accepted",
+    "pending": "Pending",
+    "rejected": "Rejected"
+  },
+  "requestSource": {
+    "smart": "Smart marriage",
+    "web": "Marriage request (web)",
+    "app": "App user"
+  },
+  "dateRange": {
+    "all": "All",
+    "today": "Today",
+    "week": "Last 7 days",
+    "month": "Last 30 days"
+  },
+  "identityStatus": {
+    "verified": "Verified",
+    "in_review": "In review",
+    "unverified": "Unverified"
+  },
+  "serviceStatus": {
+    "active": "Active",
+    "awaiting_nomination": "Awaiting nomination",
+    "not_started": "Service not started yet"
+  },
+  "identitySlot": {
+    "id_front": "ID card (front)",
+    "id_back": "ID card (back)",
+    "photo_1": "Personal photo 1",
+    "photo_2": "Personal photo 2"
+  },
+  "photoVisibility": {
+    "shown": "Photo visible",
+    "hidden": "Photo hidden",
+    "unset": "Photo visibility not set"
+  }
+}

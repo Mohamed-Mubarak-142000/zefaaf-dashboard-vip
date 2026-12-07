@@ -1,0 +1,50 @@
+{
+  "gender": {
+    "female": "Vrouw",
+    "male": "Man"
+  },
+  "governorate": {
+    "cairo": "Caïro",
+    "giza": "Gizeh",
+    "alex": "Alexandrië",
+    "riyadh": "Riyad",
+    "jeddah": "Djedda"
+  },
+  "reviewStatus": {
+    "accepted": "Geaccepteerd",
+    "pending": "In afwachting",
+    "rejected": "Afgewezen"
+  },
+  "requestSource": {
+    "smart": "Slim huwelijk",
+    "web": "Huwelijksaanvraag (web)",
+    "app": "App-gebruiker"
+  },
+  "dateRange": {
+    "all": "Alles",
+    "today": "Vandaag",
+    "week": "Afgelopen 7 dagen",
+    "month": "Afgelopen 30 dagen"
+  },
+  "identityStatus": {
+    "verified": "Geverifieerd",
+    "in_review": "In beoordeling",
+    "unverified": "Niet geverifieerd"
+  },
+  "serviceStatus": {
+    "active": "Actief",
+    "awaiting_nomination": "Wacht op voordracht",
+    "not_started": "Dienst nog niet gestart"
+  },
+  "identitySlot": {
+    "id_front": "ID-kaart (voorkant)",
+    "id_back": "ID-kaart (achterkant)",
+    "photo_1": "Persoonlijke foto 1",
+    "photo_2": "Persoonlijke foto 2"
+  },
+  "photoVisibility": {
+    "shown": "Foto zichtbaar",
+    "hidden": "Foto verborgen",
+    "unset": "Zichtbaarheid foto niet ingesteld"
+  }
+}

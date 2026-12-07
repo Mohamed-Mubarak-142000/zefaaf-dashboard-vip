@@ -1,0 +1,72 @@
+{
+  "title": "Demandes de modification des données",
+  "empty": "Aucune demande dans cette catégorie.",
+  "tabs": {
+    "label": "Statut des demandes",
+    "pending": "En attente",
+    "accepted": "Acceptées",
+    "rejected": "Refusées"
+  },
+  "kind": {
+    "profile": "Modification des données personnelles",
+    "identity_photos": "Modification des photos d'identité"
+  },
+  "status": {
+    "pending": "En cours d'examen"
+  },
+  "columns": {
+    "name": "Nom",
+    "email": "E-mail",
+    "kind": "Type de demande",
+    "createdAt": "Date de la demande",
+    "status": "Statut",
+    "actions": "Actions"
+  },
+  "dialog": {
+    "title": "Détails de la demande de modification",
+    "kindTitle": {
+      "profile": "Demande de modification du profil",
+      "identity_photos": "Demande de modification des photos d'identité"
+    },
+    "info": {
+      "status": "Statut de la demande",
+      "createdAt": "Date de la demande",
+      "decidedBy": "Décision prise par",
+      "decidedAt": "Date de la décision"
+    },
+    "changesTitle": "Modifications",
+    "changes": {
+      "field": "Champ",
+      "previous": "Valeur précédente",
+      "next": "Nouvelle valeur",
+      "actions": "Actions"
+    },
+    "identityPhoto": "Photo d'identité",
+    "previousIdentityPhoto": "Photo d'identité précédente",
+    "newIdentityPhoto": "Nouvelle photo d'identité",
+    "save": "Enregistrer"
+  },
+  "fields": {
+    "age": "Âge",
+    "job": "Profession"
+  },
+  "decision": {
+    "accept": "Accepter",
+    "reject": "Refuser",
+    "accepted": "Acceptée",
+    "rejected": "Refusée",
+    "acceptItem": "Accepter {label}",
+    "rejectItem": "Refuser {label}",
+    "undoItem": "Annuler la décision sur {label}"
+  },
+  "rejectDialog": {
+    "title": "Refuser la demande de modification",
+    "description": "Veuillez expliquer pourquoi la modification a été refusée. L'utilisateur sera informé du motif.",
+    "reasonLabel": "Motif du refus",
+    "reasonPlaceholder": "Saisissez le motif du refus ici...",
+    "submit": "Envoyer"
+  },
+  "toast": {
+    "saved": "Décision sur la demande de modification enregistrée"
+  }
+}

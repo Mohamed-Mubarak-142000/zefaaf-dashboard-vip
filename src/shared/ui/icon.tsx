@@ -8,7 +8,10 @@ export type IconSvg = IconSvgElement
 type IconProps = Omit<ComponentProps<typeof HugeiconsIcon>, 'size'> & {
   /** Pixel size; Figma uses 10, 16, 18, 20 and 24. */
   size?: number
-  /** Mirror horizontally — Figma flips some icons (e.g. search) for RTL. */
+  /**
+   * Mirror horizontally in right-to-left languages only. Use for direction-bearing icons:
+   * write the icon as it should look in LTR (e.g. ArrowRight for "next") and set `mirrored`.
+   */
   mirrored?: boolean
 }
 
@@ -19,7 +22,7 @@ export function Icon({ size = 24, strokeWidth = 1.5, mirrored, className, ...pro
       aria-hidden
       size={size}
       strokeWidth={strokeWidth}
-      className={cn('shrink-0', mirrored && '-scale-x-100', className)}
+      className={cn('shrink-0', mirrored && 'rtl:-scale-x-100', className)}
       {...props}
     />
   )

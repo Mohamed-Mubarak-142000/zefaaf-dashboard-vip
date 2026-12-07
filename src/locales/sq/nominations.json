@@ -1,0 +1,30 @@
+{
+  "title": "Propozime në pritje",
+  "stats": {
+    "clientsAwaiting": {
+      "title": "Klientë VIP në pritje të shqyrtimit",
+      "subtitle": "Të gjithë klientët e shërbimit"
+    },
+    "totalPending": {
+      "title": "Gjithsej kandidatë në pritje",
+      "subtitle": "Të gjithë klientët e shërbimit"
+    },
+    "averagePerClient": {
+      "title": "Mesatarja për klient",
+      "subtitle": "Të gjithë klientët e shërbimit"
+    }
+  },
+  "sort": {
+    "label": "Rendit sipas",
+    "count": "Numri i kandidatëve në pritje",
+    "oldest": "Propozimi më i vjetër në pritje",
+    "match": "Përputhja më e mirë"
+  },
+  "empty": "Asnjë propozim në pritje.",
+  "card": {
+    "pendingCount": "{count, plural, one {{countLabel} kandidat në pritje} other {{countLabel} kandidatë në pritje}}",
+    "oldestPending": "Propozimi më i vjetër në pritje: {time}",
+    "bestMatch": "Përputhja më e mirë: {match}",
+    "review": "Shqyrto propozimet për {name}"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "title": "Məlumat dəyişikliyi sorğuları",
+  "empty": "Bu kateqoriyada sorğu yoxdur.",
+  "tabs": {
+    "label": "Sorğuların statusu",
+    "pending": "Gözləyən",
+    "accepted": "Qəbul edilmiş",
+    "rejected": "Rədd edilmiş"
+  },
+  "kind": {
+    "profile": "Şəxsi məlumatların yenilənməsi",
+    "identity_photos": "Şəxsiyyət fotolarının yenilənməsi"
+  },
+  "status": {
+    "pending": "Yoxlanılır"
+  },
+  "columns": {
+    "name": "Ad",
+    "email": "E-poçt",
+    "kind": "Sorğu növü",
+    "createdAt": "Sorğu tarixi",
+    "status": "Status",
+    "actions": "Əməliyyatlar"
+  },
+  "dialog": {
+    "title": "Dəyişiklik sorğusunun təfərrüatları",
+    "kindTitle": {
+      "profile": "Profil dəyişikliyi sorğusu",
+      "identity_photos": "Şəxsiyyət fotolarının dəyişdirilməsi sorğusu"
+    },
+    "info": {
+      "status": "Sorğunun statusu",
+      "createdAt": "Sorğu tarixi",
+      "decidedBy": "Qərarı verən",
+      "decidedAt": "Qərar tarixi"
+    },
+    "changesTitle": "Dəyişikliklər",
+    "changes": {
+      "field": "Sahə",
+      "previous": "Əvvəlki dəyər",
+      "next": "Yeni dəyər",
+      "actions": "Əməliyyatlar"
+    },
+    "identityPhoto": "Şəxsiyyət fotosu",
+    "previousIdentityPhoto": "Əvvəlki şəxsiyyət fotosu",
+    "newIdentityPhoto": "Yeni şəxsiyyət fotosu",
+    "save": "Yadda saxla"
+  },
+  "fields": {
+    "age": "Yaş",
+    "job": "Peşə"
+  },
+  "decision": {
+    "accept": "Qəbul et",
+    "reject": "Rədd et",
+    "accepted": "Qəbul edildi",
+    "rejected": "Rədd edildi",
+    "acceptItem": "Qəbul et: {label}",
+    "rejectItem": "Rədd et: {label}",
+    "undoItem": "Qərarı geri al: {label}"
+  },
+  "rejectDialog": {
+    "title": "Dəyişiklik sorğusunu rədd et",
+    "description": "Dəyişikliyin niyə rədd edildiyini izah edin. İstifadəçiyə bu səbəb barədə bildiriş göndəriləcək.",
+    "reasonLabel": "Rədd səbəbi",
+    "reasonPlaceholder": "Rədd səbəbini buraya yazın...",
+    "submit": "Göndər"
+  },
+  "toast": {
+    "saved": "Dəyişiklik sorğusu üzrə qərar yadda saxlanıldı"
+  }
+}

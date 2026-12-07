@@ -1,0 +1,43 @@
+{
+  "appTitle": "Dasbor Dukungan — Zefaaf",
+  "brand": "Zefaaf",
+  "supportPanel": "Dasbor Dukungan",
+  "actions": {
+    "view": "Lihat",
+    "viewItem": "Lihat {name}",
+    "close": "Tutup",
+    "backHome": "Kembali ke beranda",
+    "increase": "Tambah",
+    "decrease": "Kurangi",
+    "replaceItem": "Ganti {label}",
+    "uploadItem": "Unggah {label}"
+  },
+  "placeholders": {
+    "select": "Pilih",
+    "search": "Cari",
+    "date": "Pilih tanggal"
+  },
+  "status": {
+    "loading": "Memuat"
+  },
+  "pagination": {
+    "label": "Navigasi halaman",
+    "previous": "Halaman sebelumnya",
+    "next": "Halaman berikutnya",
+    "zoomIn": "Perbesar",
+    "zoomOut": "Perkecil"
+  },
+  "errors": {
+    "unexpected": "Terjadi kesalahan tak terduga. Silakan coba lagi.",
+    "notFound": "Halaman tidak ditemukan.",
+    "pageLoad": "Terjadi kesalahan saat memuat halaman ini."
+  },
+  "upload": {
+    "unsupportedType": "Format tidak didukung. Gunakan JPG, PNG, atau WEBP.",
+    "tooLarge": "Ukuran gambar melebihi {max} MB."
+  },
+  "language": {
+    "label": "Bahasa",
+    "change": "Ganti bahasa"
+  }
+}

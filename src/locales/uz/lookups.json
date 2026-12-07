@@ -1,0 +1,50 @@
+{
+  "gender": {
+    "female": "Ayol",
+    "male": "Erkak"
+  },
+  "governorate": {
+    "cairo": "Qohira",
+    "giza": "Giza",
+    "alex": "Iskandariya",
+    "riyadh": "Ar-Riyod",
+    "jeddah": "Jidda"
+  },
+  "reviewStatus": {
+    "accepted": "Qabul qilindi",
+    "pending": "Kutilmoqda",
+    "rejected": "Rad etildi"
+  },
+  "requestSource": {
+    "smart": "Aqlli nikoh",
+    "web": "Nikoh soʻrovi (veb)",
+    "app": "Ilova foydalanuvchisi"
+  },
+  "dateRange": {
+    "all": "Barchasi",
+    "today": "Bugun",
+    "week": "Soʻnggi 7 kun",
+    "month": "Soʻnggi 30 kun"
+  },
+  "identityStatus": {
+    "verified": "Tasdiqlangan",
+    "in_review": "Koʻrib chiqilmoqda",
+    "unverified": "Tasdiqlanmagan"
+  },
+  "serviceStatus": {
+    "active": "Faol",
+    "awaiting_nomination": "Tavsiya kutilmoqda",
+    "not_started": "Xizmat hali boshlanmagan"
+  },
+  "identitySlot": {
+    "id_front": "Shaxsiy guvohnoma (old tomoni)",
+    "id_back": "Shaxsiy guvohnoma (orqa tomoni)",
+    "photo_1": "Shaxsiy surat 1",
+    "photo_2": "Shaxsiy surat 2"
+  },
+  "photoVisibility": {
+    "shown": "Surat koʻrinadi",
+    "hidden": "Surat yashirilgan",
+    "unset": "Surat koʻrinishi belgilanmagan"
+  }
+}

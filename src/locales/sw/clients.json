@@ -1,0 +1,106 @@
+{
+  "list": {
+    "title": "Wateja wa VIP",
+    "stats": {
+      "total": {
+        "title": "Jumla ya wateja wa VIP",
+        "subtitle": "Wateja wote wa huduma"
+      },
+      "active": {
+        "title": "Huduma inayoendelea",
+        "subtitle": "Maombi yanayoshughulikiwa"
+      },
+      "pendingIdentity": {
+        "title": "Wanasubiri uthibitishaji wa utambulisho",
+        "subtitle": "Uthibitishaji haujakamilika"
+      },
+      "searching": {
+        "title": "Utafutaji unaendelea",
+        "subtitle": "Inatafuta"
+      }
+    },
+    "filters": {
+      "identity": {
+        "label": "Hali ya utambulisho",
+        "options": {
+          "all": "Hali zote",
+          "verified": "Imethibitishwa",
+          "in_review": "Inakaguliwa",
+          "unverified": "Haijathibitishwa"
+        }
+      },
+      "service": {
+        "label": "Hali ya huduma",
+        "options": {
+          "all": "Hali zote",
+          "active": "Inaendelea",
+          "awaiting_nomination": "Inasubiri pendekezo",
+          "not_started": "Bado haijaanza"
+        }
+      },
+      "range": {
+        "label": "Za karibuni"
+      }
+    },
+    "addClient": "Ongeza mteja kwa mkono",
+    "columns": {
+      "name": "Jina la mtumiaji",
+      "contact": "Mawasiliano",
+      "country": "Nchi",
+      "identity": "Utambulisho",
+      "service": "Huduma",
+      "createdAt": "Tarehe ya kuundwa",
+      "actions": "Vitendo"
+    },
+    "empty": {
+      "noResults": "Hakuna matokeo ya \"{query}\".",
+      "noClients": "Bado hakuna wateja."
+    }
+  },
+  "search": {
+    "placeholder": "Tafuta wateja hapa"
+  },
+  "addDialog": {
+    "title": "Ongeza mteja wa VIP kwa mkono",
+    "notice": "Kwa kuongeza mteja aliyewasiliana nasi awali kupitia WhatsApp na tayari amelipia huduma — hakuna haja ya msimbo wa wakala wa ndani. Akaunti itaundwa kwa ajili yake na maelezo ya kuingia yatatumwa kwenye barua pepe yake.",
+    "fields": {
+      "name": {
+        "label": "Jina kamili",
+        "placeholder": "Weka jina kamili"
+      },
+      "email": {
+        "label": "Barua pepe",
+        "placeholder": "Weka anwani ya barua pepe"
+      },
+      "dialCode": {
+        "label": "Msimbo wa simu"
+      },
+      "phone": {
+        "label": "Simu",
+        "placeholder": "Weka nambari ya simu"
+      },
+      "gender": {
+        "label": "Jinsia"
+      },
+      "country": {
+        "label": "Nchi"
+      },
+      "nationality": {
+        "label": "Uraia"
+      },
+      "serviceStartAt": {
+        "label": "Tarehe ya kuanza kwa huduma",
+        "hint": "Tarehe halisi ya malipo kupitia WhatsApp — huduma hudumu miezi mitatu kuanzia tarehe hii.",
+        "placeholder": "Weka tarehe ya kuanza kwa huduma"
+      }
+    },
+    "submit": "Unda akaunti na utume maelezo ya kuingia"
+  },
+  "toasts": {
+    "clientCreated": "Akaunti imeundwa na maelezo ya kuingia yametumwa",
+    "profileSaved": "Wasifu umehifadhiwa",
+    "documentsUploaded": "Picha zimepakiwa na utambulisho umethibitishwa",
+    "preferencesSaved": "Maelezo na mapendeleo yamehifadhiwa",
+    "matchesReviewed": "{decision, select, accepted {Umekubali} other {Umekataa}} {count, plural, =1 {mgombea} one {mgombea {countLabel}} other {wagombea {countLabel}}}"
+  }
+}

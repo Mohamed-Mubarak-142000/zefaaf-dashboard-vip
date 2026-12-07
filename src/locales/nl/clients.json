@@ -1,0 +1,106 @@
+{
+  "list": {
+    "title": "VIP-klanten",
+    "stats": {
+      "total": {
+        "title": "Totaal VIP-klanten",
+        "subtitle": "Alle klanten van de dienst"
+      },
+      "active": {
+        "title": "Actieve dienst",
+        "subtitle": "Lopende aanvragen"
+      },
+      "pendingIdentity": {
+        "title": "Wacht op identiteitsverificatie",
+        "subtitle": "Verificatie onvolledig"
+      },
+      "searching": {
+        "title": "Zoekopdracht bezig",
+        "subtitle": "Bezig met zoeken"
+      }
+    },
+    "filters": {
+      "identity": {
+        "label": "Identiteitsstatus",
+        "options": {
+          "all": "Alle statussen",
+          "verified": "Geverifieerd",
+          "in_review": "In beoordeling",
+          "unverified": "Niet geverifieerd"
+        }
+      },
+      "service": {
+        "label": "Dienststatus",
+        "options": {
+          "all": "Alle statussen",
+          "active": "Actief",
+          "awaiting_nomination": "Wacht op voordracht",
+          "not_started": "Nog niet gestart"
+        }
+      },
+      "range": {
+        "label": "Nieuwste"
+      }
+    },
+    "addClient": "Klant handmatig toevoegen",
+    "columns": {
+      "name": "Gebruikersnaam",
+      "contact": "Contact",
+      "country": "Land",
+      "identity": "Identiteit",
+      "service": "Dienst",
+      "createdAt": "Aangemaakt op",
+      "actions": "Acties"
+    },
+    "empty": {
+      "noResults": "Geen resultaten voor \"{query}\".",
+      "noClients": "Nog geen klanten."
+    }
+  },
+  "search": {
+    "placeholder": "Zoek hier naar klanten"
+  },
+  "addDialog": {
+    "title": "VIP-klant handmatig toevoegen",
+    "notice": "Hiermee voegt u een klant toe met wie eerder via WhatsApp contact is geweest en die al voor de dienst heeft betaald — een lokale agentcode is niet nodig. Er wordt een account voor de klant aangemaakt en de inloggegevens worden naar het e-mailadres van de klant gestuurd.",
+    "fields": {
+      "name": {
+        "label": "Volledige naam",
+        "placeholder": "Voer de volledige naam in"
+      },
+      "email": {
+        "label": "E-mail",
+        "placeholder": "Voer het e-mailadres in"
+      },
+      "dialCode": {
+        "label": "Landcode"
+      },
+      "phone": {
+        "label": "Telefoon",
+        "placeholder": "Voer het telefoonnummer in"
+      },
+      "gender": {
+        "label": "Geslacht"
+      },
+      "country": {
+        "label": "Land"
+      },
+      "nationality": {
+        "label": "Nationaliteit"
+      },
+      "serviceStartAt": {
+        "label": "Startdatum dienst",
+        "hint": "De werkelijke betaaldatum via WhatsApp — de dienst loopt drie maanden vanaf deze datum.",
+        "placeholder": "Voer de startdatum van de dienst in"
+      }
+    },
+    "submit": "Account aanmaken en inloggegevens versturen"
+  },
+  "toasts": {
+    "clientCreated": "Account aangemaakt en inloggegevens verstuurd",
+    "profileSaved": "Profiel opgeslagen",
+    "documentsUploaded": "Foto's geüpload en identiteit geverifieerd",
+    "preferencesSaved": "Gegevens en voorkeuren opgeslagen",
+    "matchesReviewed": "{count, plural, =1 {Kandidaat} other {{countLabel} kandidaten}} {decision, select, accepted {geaccepteerd} other {afgewezen}}"
+  }
+}

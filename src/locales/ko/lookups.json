@@ -1,0 +1,50 @@
+{
+  "gender": {
+    "female": "여성",
+    "male": "남성"
+  },
+  "governorate": {
+    "cairo": "카이로",
+    "giza": "기자",
+    "alex": "알렉산드리아",
+    "riyadh": "리야드",
+    "jeddah": "제다"
+  },
+  "reviewStatus": {
+    "accepted": "수락됨",
+    "pending": "대기 중",
+    "rejected": "거절됨"
+  },
+  "requestSource": {
+    "smart": "스마트 결혼",
+    "web": "결혼 신청(웹)",
+    "app": "앱 사용자"
+  },
+  "dateRange": {
+    "all": "전체",
+    "today": "오늘",
+    "week": "최근 7일",
+    "month": "최근 30일"
+  },
+  "identityStatus": {
+    "verified": "인증됨",
+    "in_review": "검토 중",
+    "unverified": "미인증"
+  },
+  "serviceStatus": {
+    "active": "진행 중",
+    "awaiting_nomination": "추천 대기",
+    "not_started": "서비스 시작 전"
+  },
+  "identitySlot": {
+    "id_front": "신분증(앞면)",
+    "id_back": "신분증(뒷면)",
+    "photo_1": "개인 사진 1",
+    "photo_2": "개인 사진 2"
+  },
+  "photoVisibility": {
+    "shown": "사진 공개",
+    "hidden": "사진 비공개",
+    "unset": "사진 공개 여부 미설정"
+  }
+}

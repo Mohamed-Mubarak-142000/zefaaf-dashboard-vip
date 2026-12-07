@@ -1,4 +1,7 @@
+import { useTranslations } from 'use-intl'
+
 import hourglassUrl from '@/assets/images/search-hourglass.png'
+import { useFormat } from '@/shared/i18n'
 import { Button } from '@/shared/ui/button'
 import { Dialog, DialogBody, DialogContent } from '@/shared/ui/dialog'
 import { Progress } from '@/shared/ui/progress'
@@ -13,27 +16,34 @@ interface SearchProgressDialogProps {
   onClose: () => void
 }
 
-function statusText(search: CandidateSearchState | undefined) {
-  if (!search || search.progress === 0) return 'جار بدء البحث'
-  if (search.status === 'done') return `اكتمل البحث — وُجد ${search.found} تطابق`
-  return `فُحص ${search.scanned} مرشح — وُجد ${search.found} تطابق`
-}
-
 export function SearchProgressDialog({ open, search, stopping, onStop, onClose }: SearchProgressDialogProps) {
+  const t = useTranslations('clientDetails.search.progress')
+  const format = useFormat()
   const done = search?.status === 'done'
+
+  const statusText = () => {
+    if (!search || search.progress === 0) return t('starting')
+    const counts = {
+      scanned: search.scanned,
+      scannedLabel: format.number(search.scanned),
+      found: search.found,
+      foundLabel: format.number(search.found),
+    }
+    return done ? t('doneSummary', counts) : t('runningSummary', counts)
+  }
 
   return (
     <Dialog open={open} onOpenChange={(next) => !next && onClose()}>
-      <DialogContent size="md" title="جاري البحث" hideTitle>
+      <DialogContent size="md" title={t('title')} hideTitle>
         <DialogBody className="items-center gap-4 px-20 pt-0 pb-10 text-center">
           <img src={hourglassUrl} alt="" width={90} height={86} className={done ? '' : 'animate-pulse'} />
           <p className="text-subtitle text-ink" aria-live="polite">
-            {done ? 'اكتمل البحث' : 'جاري البحث'}
+            {done ? t('doneTitle') : t('title')}
           </p>
           <Progress value={search?.progress ?? 0} />
-          <p className="text-body text-ink">{statusText(search)}</p>
+          <p className="text-body text-ink">{statusText()}</p>
           <Button className="mt-4" onClick={onStop} loading={stopping}>
-            {done ? 'عرض النتائج' : 'ايقاف البحث و عرض النتائج الحالية'}
+            {done ? t('showResults') : t('stopAndShow')}
           </Button>
         </DialogBody>
       </DialogContent>

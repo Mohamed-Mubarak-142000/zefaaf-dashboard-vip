@@ -1,0 +1,39 @@
+{
+  "title": "Pedidos de apresentação",
+  "stats": {
+    "pending": {
+      "title": "Pedidos pendentes",
+      "subtitle": "Todos os pedidos pendentes"
+    },
+    "accepted": {
+      "title": "Pedidos aceitos",
+      "subtitle": "Todos os pedidos aceitos"
+    },
+    "rejected": {
+      "title": "Pedidos rejeitados",
+      "subtitle": "Todos os pedidos rejeitados"
+    }
+  },
+  "filters": {
+    "status": "Status do pedido",
+    "source": "Tipo de pedido",
+    "date": "Data do pedido",
+    "allStatuses": "Todos os status",
+    "allSources": "Todos"
+  },
+  "columns": {
+    "requester": "Solicitante",
+    "candidate": "Candidato",
+    "source": "Tipo de pedido",
+    "createdAt": "Data do pedido",
+    "status": "Status do pedido",
+    "actions": "Ações"
+  },
+  "detailsSoon": "Os detalhes do pedido estarão disponíveis em breve",
+  "empty": {
+    "all": "Nenhum pedido de apresentação.",
+    "pending": "Nenhum pedido de apresentação pendente.",
+    "accepted": "Nenhum pedido de apresentação aceito.",
+    "rejected": "Nenhum pedido de apresentação rejeitado."
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "appTitle": "Paneli i mbështetjes — Zefaaf",
+  "brand": "Zefaaf",
+  "supportPanel": "Paneli i mbështetjes",
+  "actions": {
+    "view": "Shiko",
+    "viewItem": "Shiko {name}",
+    "close": "Mbyll",
+    "backHome": "Kthehu në kreu",
+    "increase": "Rrit",
+    "decrease": "Zvogëlo",
+    "replaceItem": "Zëvendëso {label}",
+    "uploadItem": "Ngarko {label}"
+  },
+  "placeholders": {
+    "select": "Zgjidh",
+    "search": "Kërko",
+    "date": "Zgjidh një datë"
+  },
+  "status": {
+    "loading": "Po ngarkohet"
+  },
+  "pagination": {
+    "label": "Faqosja",
+    "previous": "Faqja e mëparshme",
+    "next": "Faqja tjetër",
+    "zoomIn": "Zmadho",
+    "zoomOut": "Zvogëlo"
+  },
+  "errors": {
+    "unexpected": "Diçka shkoi keq. Provo përsëri.",
+    "notFound": "Faqja nuk u gjet.",
+    "pageLoad": "Diçka shkoi keq gjatë ngarkimit të kësaj faqeje."
+  },
+  "upload": {
+    "unsupportedType": "Format i pambështetur. Përdor JPG, PNG ose WEBP.",
+    "tooLarge": "Imazhi është më i madh se {max} MB."
+  },
+  "language": {
+    "label": "Gjuha",
+    "change": "Ndrysho gjuhën"
+  }
+}

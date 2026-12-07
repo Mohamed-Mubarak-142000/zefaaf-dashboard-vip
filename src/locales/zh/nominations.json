@@ -1,0 +1,30 @@
+{
+  "title": "待处理推荐",
+  "stats": {
+    "clientsAwaiting": {
+      "title": "等待审核的 VIP 客户",
+      "subtitle": "全部服务客户"
+    },
+    "totalPending": {
+      "title": "待处理候选人总数",
+      "subtitle": "全部服务客户"
+    },
+    "averagePerClient": {
+      "title": "每位客户平均数",
+      "subtitle": "全部服务客户"
+    }
+  },
+  "sort": {
+    "label": "排序方式",
+    "count": "待处理候选人数",
+    "oldest": "最早的待处理推荐",
+    "match": "最佳匹配"
+  },
+  "empty": "暂无待处理推荐。",
+  "card": {
+    "pendingCount": "{count, plural, other {{countLabel} 位待处理候选人}}",
+    "oldestPending": "最早的待处理推荐：{time}",
+    "bestMatch": "最佳匹配：{match}",
+    "review": "审核{name}的推荐"
+  }
+}

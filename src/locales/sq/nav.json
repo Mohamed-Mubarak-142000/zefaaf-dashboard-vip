@@ -1,0 +1,25 @@
+{
+  "menu": "Menyja",
+  "expand": "Zgjero menynë",
+  "collapse": "Palos menynë",
+  "signOut": "Dil",
+  "lockedHint": "E disponueshme pasi të verifikohet identiteti juaj",
+  "attention": "Kërkohet veprim",
+  "support": {
+    "home": "Kreu",
+    "clients": "Klientët VIP",
+    "nominations": "Propozime në pritje",
+    "introductions": "Kërkesa për njohje",
+    "editRequests": "Kërkesa për ndryshim të të dhënave"
+  },
+  "member": {
+    "home": "Kreu",
+    "profile": "Profili",
+    "verification": "Verifikimi i identitetit",
+    "nominations": "Propozimet tuaja",
+    "requests": "Kërkesat",
+    "subscription": "Abonimi",
+    "support": "Kontakto mbështetjen",
+    "password": "Ndrysho fjalëkalimin"
+  }
+}

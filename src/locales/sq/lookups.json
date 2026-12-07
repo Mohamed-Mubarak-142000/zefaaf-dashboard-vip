@@ -1,0 +1,50 @@
+{
+  "gender": {
+    "female": "Femër",
+    "male": "Mashkull"
+  },
+  "governorate": {
+    "cairo": "Kajro",
+    "giza": "Giza",
+    "alex": "Aleksandria",
+    "riyadh": "Rijad",
+    "jeddah": "Xhedah"
+  },
+  "reviewStatus": {
+    "accepted": "Pranuar",
+    "pending": "Në pritje",
+    "rejected": "Refuzuar"
+  },
+  "requestSource": {
+    "smart": "Martesë inteligjente",
+    "web": "Kërkesë për martesë (web)",
+    "app": "Përdorues i aplikacionit"
+  },
+  "dateRange": {
+    "all": "Të gjitha",
+    "today": "Sot",
+    "week": "7 ditët e fundit",
+    "month": "30 ditët e fundit"
+  },
+  "identityStatus": {
+    "verified": "Verifikuar",
+    "in_review": "Në shqyrtim",
+    "unverified": "Paverifikuar"
+  },
+  "serviceStatus": {
+    "active": "Aktiv",
+    "awaiting_nomination": "Në pritje të propozimit",
+    "not_started": "Shërbimi ende nuk ka filluar"
+  },
+  "identitySlot": {
+    "id_front": "Karta e identitetit (para)",
+    "id_back": "Karta e identitetit (prapa)",
+    "photo_1": "Foto personale 1",
+    "photo_2": "Foto personale 2"
+  },
+  "photoVisibility": {
+    "shown": "Fotoja e dukshme",
+    "hidden": "Fotoja e fshehur",
+    "unset": "Dukshmëria e fotos nuk është caktuar"
+  }
+}

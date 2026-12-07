@@ -1,0 +1,30 @@
+{
+  "title": "الترشيحات المعلقة",
+  "stats": {
+    "clientsAwaiting": {
+      "title": "عملاء VIP بانتظار المراجعة",
+      "subtitle": "جميع عملاء الخدمة"
+    },
+    "totalPending": {
+      "title": "إجمالي المرشحين المعلّقين",
+      "subtitle": "جميع عملاء الخدمة"
+    },
+    "averagePerClient": {
+      "title": "متوسط لكل عميل",
+      "subtitle": "جميع عملاء الخدمة"
+    }
+  },
+  "sort": {
+    "label": "ترتيب حسب",
+    "count": "عدد المرشحين المعلقين",
+    "oldest": "أقدم ترشيح معلق",
+    "match": "أفضل تطابق"
+  },
+  "empty": "لا توجد ترشيحات معلقة.",
+  "card": {
+    "pendingCount": "{count, plural, other {{countLabel} مرشح قيد الانتظار}}",
+    "oldestPending": "اقدم ترشيح معلق: {time}",
+    "bestMatch": "افضل تطابق : {match}",
+    "review": "مراجعة ترشيحات {name}"
+  }
+}

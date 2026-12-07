@@ -1,0 +1,72 @@
+{
+  "title": "Permintaan Ubah Data",
+  "empty": "Tidak ada permintaan dalam kategori ini.",
+  "tabs": {
+    "label": "Status permintaan",
+    "pending": "Tertunda",
+    "accepted": "Diterima",
+    "rejected": "Ditolak"
+  },
+  "kind": {
+    "profile": "Perubahan data pribadi",
+    "identity_photos": "Perubahan foto identitas"
+  },
+  "status": {
+    "pending": "Sedang ditinjau"
+  },
+  "columns": {
+    "name": "Nama",
+    "email": "Email",
+    "kind": "Jenis permintaan",
+    "createdAt": "Tanggal permintaan",
+    "status": "Status",
+    "actions": "Tindakan"
+  },
+  "dialog": {
+    "title": "Detail permintaan perubahan",
+    "kindTitle": {
+      "profile": "Permintaan ubah profil",
+      "identity_photos": "Permintaan ubah foto identitas"
+    },
+    "info": {
+      "status": "Status permintaan",
+      "createdAt": "Tanggal permintaan",
+      "decidedBy": "Diputuskan oleh",
+      "decidedAt": "Tanggal keputusan"
+    },
+    "changesTitle": "Perubahan",
+    "changes": {
+      "field": "Kolom",
+      "previous": "Data sebelumnya",
+      "next": "Data baru",
+      "actions": "Tindakan"
+    },
+    "identityPhoto": "Foto identitas",
+    "previousIdentityPhoto": "Foto identitas sebelumnya",
+    "newIdentityPhoto": "Foto identitas baru",
+    "save": "Simpan"
+  },
+  "fields": {
+    "age": "Usia",
+    "job": "Pekerjaan"
+  },
+  "decision": {
+    "accept": "Terima",
+    "reject": "Tolak",
+    "accepted": "Diterima",
+    "rejected": "Ditolak",
+    "acceptItem": "Terima {label}",
+    "rejectItem": "Tolak {label}",
+    "undoItem": "Batalkan keputusan {label}"
+  },
+  "rejectDialog": {
+    "title": "Tolak permintaan perubahan",
+    "description": "Jelaskan alasan perubahan ditolak. Pengguna akan diberi tahu alasannya.",
+    "reasonLabel": "Alasan penolakan",
+    "reasonPlaceholder": "Tulis alasan penolakan di sini...",
+    "submit": "Kirim"
+  },
+  "toast": {
+    "saved": "Keputusan permintaan perubahan disimpan"
+  }
+}

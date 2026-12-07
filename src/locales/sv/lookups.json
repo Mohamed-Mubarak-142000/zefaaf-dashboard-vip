@@ -1,0 +1,50 @@
+{
+  "gender": {
+    "female": "Kvinna",
+    "male": "Man"
+  },
+  "governorate": {
+    "cairo": "Kairo",
+    "giza": "Giza",
+    "alex": "Alexandria",
+    "riyadh": "Riyadh",
+    "jeddah": "Jidda"
+  },
+  "reviewStatus": {
+    "accepted": "Godkänd",
+    "pending": "Väntande",
+    "rejected": "Avvisad"
+  },
+  "requestSource": {
+    "smart": "Smart äktenskap",
+    "web": "Äktenskapsansökan (webb)",
+    "app": "Appanvändare"
+  },
+  "dateRange": {
+    "all": "Alla",
+    "today": "Idag",
+    "week": "Senaste 7 dagarna",
+    "month": "Senaste 30 dagarna"
+  },
+  "identityStatus": {
+    "verified": "Verifierad",
+    "in_review": "Granskas",
+    "unverified": "Ej verifierad"
+  },
+  "serviceStatus": {
+    "active": "Aktiv",
+    "awaiting_nomination": "Inväntar nominering",
+    "not_started": "Tjänsten har inte startat än"
+  },
+  "identitySlot": {
+    "id_front": "ID-kort (framsida)",
+    "id_back": "ID-kort (baksida)",
+    "photo_1": "Personligt foto 1",
+    "photo_2": "Personligt foto 2"
+  },
+  "photoVisibility": {
+    "shown": "Foto synligt",
+    "hidden": "Foto dolt",
+    "unset": "Fotosynlighet ej angiven"
+  }
+}

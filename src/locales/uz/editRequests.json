@@ -1,0 +1,72 @@
+{
+  "title": "Maʼlumotlarni tahrirlash soʻrovlari",
+  "empty": "Bu toifada soʻrovlar yoʻq.",
+  "tabs": {
+    "label": "Soʻrovlar holati",
+    "pending": "Kutilayotgan",
+    "accepted": "Qabul qilingan",
+    "rejected": "Rad etilgan"
+  },
+  "kind": {
+    "profile": "Shaxsiy maʼlumotlarni yangilash",
+    "identity_photos": "Shaxsni tasdiqlovchi suratlarni yangilash"
+  },
+  "status": {
+    "pending": "Koʻrib chiqilmoqda"
+  },
+  "columns": {
+    "name": "Ism",
+    "email": "Elektron pochta",
+    "kind": "Soʻrov turi",
+    "createdAt": "Soʻrov sanasi",
+    "status": "Holat",
+    "actions": "Amallar"
+  },
+  "dialog": {
+    "title": "Tahrirlash soʻrovi tafsilotlari",
+    "kindTitle": {
+      "profile": "Profilni tahrirlash soʻrovi",
+      "identity_photos": "Shaxsni tasdiqlovchi suratlarni tahrirlash soʻrovi"
+    },
+    "info": {
+      "status": "Soʻrov holati",
+      "createdAt": "Soʻrov sanasi",
+      "decidedBy": "Qaror qabul qilgan",
+      "decidedAt": "Qaror sanasi"
+    },
+    "changesTitle": "Oʻzgarishlar",
+    "changes": {
+      "field": "Maydon",
+      "previous": "Oldingi qiymat",
+      "next": "Yangi qiymat",
+      "actions": "Amallar"
+    },
+    "identityPhoto": "Hujjat surati",
+    "previousIdentityPhoto": "Oldingi hujjat surati",
+    "newIdentityPhoto": "Yangi hujjat surati",
+    "save": "Saqlash"
+  },
+  "fields": {
+    "age": "Yosh",
+    "job": "Kasb"
+  },
+  "decision": {
+    "accept": "Qabul qilish",
+    "reject": "Rad etish",
+    "accepted": "Qabul qilindi",
+    "rejected": "Rad etildi",
+    "acceptItem": "Qabul qilish: {label}",
+    "rejectItem": "Rad etish: {label}",
+    "undoItem": "Qarorni bekor qilish: {label}"
+  },
+  "rejectDialog": {
+    "title": "Tahrirlash soʻrovini rad etish",
+    "description": "Oʻzgarish nima sababdan rad etilganini tushuntiring. Foydalanuvchiga bu sabab haqida xabar beriladi.",
+    "reasonLabel": "Rad etish sababi",
+    "reasonPlaceholder": "Rad etish sababini shu yerga yozing...",
+    "submit": "Yuborish"
+  },
+  "toast": {
+    "saved": "Tahrirlash soʻrovi boʻyicha qaror saqlandi"
+  }
+}

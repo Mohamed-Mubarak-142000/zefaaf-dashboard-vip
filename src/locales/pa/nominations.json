@@ -1,0 +1,30 @@
+{
+  "title": "ਬਕਾਇਆ ਨਾਮਜ਼ਦਗੀਆਂ",
+  "stats": {
+    "clientsAwaiting": {
+      "title": "ਸਮੀਖਿਆ ਦੀ ਉਡੀਕ ਵਿੱਚ VIP ਕਲਾਇੰਟ",
+      "subtitle": "ਸੇਵਾ ਦੇ ਸਾਰੇ ਕਲਾਇੰਟ"
+    },
+    "totalPending": {
+      "title": "ਕੁੱਲ ਬਕਾਇਆ ਉਮੀਦਵਾਰ",
+      "subtitle": "ਸੇਵਾ ਦੇ ਸਾਰੇ ਕਲਾਇੰਟ"
+    },
+    "averagePerClient": {
+      "title": "ਪ੍ਰਤੀ ਕਲਾਇੰਟ ਔਸਤ",
+      "subtitle": "ਸੇਵਾ ਦੇ ਸਾਰੇ ਕਲਾਇੰਟ"
+    }
+  },
+  "sort": {
+    "label": "ਇਸ ਅਨੁਸਾਰ ਤਰਤੀਬ",
+    "count": "ਬਕਾਇਆ ਉਮੀਦਵਾਰਾਂ ਦੀ ਗਿਣਤੀ",
+    "oldest": "ਸਭ ਤੋਂ ਪੁਰਾਣੀ ਬਕਾਇਆ ਨਾਮਜ਼ਦਗੀ",
+    "match": "ਸਭ ਤੋਂ ਵਧੀਆ ਮੇਲ"
+  },
+  "empty": "ਕੋਈ ਬਕਾਇਆ ਨਾਮਜ਼ਦਗੀ ਨਹੀਂ ਹੈ।",
+  "card": {
+    "pendingCount": "{count, plural, one {{countLabel} ਉਮੀਦਵਾਰ ਉਡੀਕ ਵਿੱਚ} other {{countLabel} ਉਮੀਦਵਾਰ ਉਡੀਕ ਵਿੱਚ}}",
+    "oldestPending": "ਸਭ ਤੋਂ ਪੁਰਾਣੀ ਬਕਾਇਆ ਨਾਮਜ਼ਦਗੀ: {time}",
+    "bestMatch": "ਸਭ ਤੋਂ ਵਧੀਆ ਮੇਲ: {match}",
+    "review": "{name} ਦੀਆਂ ਨਾਮਜ਼ਦਗੀਆਂ ਦੀ ਸਮੀਖਿਆ ਕਰੋ"
+  }
+}

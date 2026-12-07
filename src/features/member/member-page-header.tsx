@@ -1,35 +1,26 @@
 import { TranslateIcon } from '@hugeicons/core-free-icons'
-import { Tooltip } from 'radix-ui'
+import { useTranslations } from 'use-intl'
 
 import { PageHeader } from '@/layouts/page-header'
+import { LanguageSwitcher } from '@/shared/i18n'
 import { Icon } from '@/shared/ui/icon'
 
-/** Member top bar: page title + language switch (English UI is not available yet). */
+/** Member top bar: page title + the translate button from Figma, which opens the language menu. */
 export function MemberPageHeader({ title }: { title: string }) {
+  const t = useTranslations('common.language')
   return (
     <PageHeader
       title={title}
       actions={
-        <Tooltip.Root>
-          <Tooltip.Trigger asChild>
-            <button
-              type="button"
-              aria-disabled
-              aria-label="تغيير اللغة"
-              className="flex size-10 cursor-not-allowed items-center justify-center rounded-full border border-line bg-surface text-ink"
-            >
-              <Icon icon={TranslateIcon} size={24} />
-            </button>
-          </Tooltip.Trigger>
-          <Tooltip.Portal>
-            <Tooltip.Content
-              sideOffset={6}
-              className="rounded-lg bg-inverse px-3 py-1.5 text-caption text-white"
-            >
-              اللغة الإنجليزية قريباً
-            </Tooltip.Content>
-          </Tooltip.Portal>
-        </Tooltip.Root>
+        <LanguageSwitcher>
+          <button
+            type="button"
+            aria-label={t('change')}
+            className="flex size-10 cursor-pointer items-center justify-center rounded-full border border-line bg-surface text-ink transition-colors outline-none hover:bg-surface-muted focus-visible:ring-2 focus-visible:ring-brand/40"
+          >
+            <Icon icon={TranslateIcon} size={24} />
+          </button>
+        </LanguageSwitcher>
       }
     />
   )

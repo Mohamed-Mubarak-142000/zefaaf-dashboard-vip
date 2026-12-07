@@ -1,0 +1,50 @@
+{
+  "gender": {
+    "female": "Perempuan",
+    "male": "Laki-laki"
+  },
+  "governorate": {
+    "cairo": "Kairo",
+    "giza": "Giza",
+    "alex": "Aleksandria",
+    "riyadh": "Riyadh",
+    "jeddah": "Jeddah"
+  },
+  "reviewStatus": {
+    "accepted": "Diterima",
+    "pending": "Tertunda",
+    "rejected": "Ditolak"
+  },
+  "requestSource": {
+    "smart": "Pernikahan pintar",
+    "web": "Permintaan pernikahan (web)",
+    "app": "Pengguna aplikasi"
+  },
+  "dateRange": {
+    "all": "Semua",
+    "today": "Hari ini",
+    "week": "7 hari terakhir",
+    "month": "30 hari terakhir"
+  },
+  "identityStatus": {
+    "verified": "Terverifikasi",
+    "in_review": "Sedang ditinjau",
+    "unverified": "Belum terverifikasi"
+  },
+  "serviceStatus": {
+    "active": "Aktif",
+    "awaiting_nomination": "Menunggu nominasi",
+    "not_started": "Layanan belum dimulai"
+  },
+  "identitySlot": {
+    "id_front": "Kartu identitas (depan)",
+    "id_back": "Kartu identitas (belakang)",
+    "photo_1": "Foto pribadi 1",
+    "photo_2": "Foto pribadi 2"
+  },
+  "photoVisibility": {
+    "shown": "Foto ditampilkan",
+    "hidden": "Foto disembunyikan",
+    "unset": "Tampilan foto belum diatur"
+  }
+}

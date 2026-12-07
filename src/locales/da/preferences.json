@@ -1,0 +1,140 @@
+{
+  "fields": {
+    "age": "Alder",
+    "maritalStatus": "Civilstand",
+    "education": "Uddannelsesniveau",
+    "jobLevel": "Jobniveau",
+    "height": "Højde",
+    "weight": "Vægt",
+    "health": "Helbredstilstand",
+    "religiosity": "Religiøs praksis",
+    "smoking": "Rygning",
+    "alcohol": "Alkohol",
+    "alcoholConsumption": "Alkoholforbrug",
+    "skinColor": "Hudtone",
+    "marriageReadiness": "Klar til ægteskab",
+    "relocation": "Planer om at flytte et andet sted hen",
+    "relocationPlans": "Flytte- og bopælsplaner",
+    "traits": "Personlighedstræk",
+    "interests": "Personlige interesser",
+    "housing": "Boligsituation",
+    "income": "Månedlig indkomst",
+    "dowry": "Brudegave (mahr)",
+    "gold": "Guld",
+    "jobStability": "Jobsikkerhed",
+    "maxAge": "Maksimal alder",
+    "minAge": "Minimumsalder",
+    "countries": "Lande",
+    "nationalities": "Nationaliteter",
+    "excludedNationalities": "Udelukkede nationaliteter",
+    "marriageType": "Ægteskabstype",
+    "familyPlans": "Familieplaner",
+    "minHeight": "Minimumshøjde",
+    "maxHeight": "Maksimal højde"
+  },
+  "units": {
+    "cm": "cm",
+    "kg": "kg"
+  },
+  "options": {
+    "maritalStatus": {
+      "single": "Ugift",
+      "divorced": "Fraskilt",
+      "widowed": "Enke / Enkemand"
+    },
+    "education": {
+      "highSchool": "Gymnasial uddannelse",
+      "diploma": "Erhvervsuddannelse",
+      "bachelor": "Bachelorgrad",
+      "master": "Kandidatgrad",
+      "doctorate": "Ph.d."
+    },
+    "jobLevel": {
+      "student": "Studerende",
+      "employee": "Ansat",
+      "manager": "Leder",
+      "businessOwner": "Selvstændig erhvervsdrivende",
+      "unemployed": "Arbejder ikke"
+    },
+    "health": {
+      "healthy": "Rask",
+      "chronicIllness": "Kronisk sygdom",
+      "disability": "Handicap"
+    },
+    "religiosity": {
+      "veryCommitted": "Meget praktiserende",
+      "committed": "Praktiserende",
+      "moderate": "Moderat praktiserende"
+    },
+    "frequency": {
+      "yes": "Ja",
+      "no": "Nej",
+      "sometimes": "Nogle gange"
+    },
+    "skinColor": {
+      "fair": "Lys",
+      "wheatish": "Lysebrun",
+      "tan": "Brun",
+      "dark": "Mørk"
+    },
+    "marriageReadiness": {
+      "immediately": "Med det samme",
+      "withinSixMonths": "Inden for 6 måneder",
+      "withinYear": "Inden for et år",
+      "undecided": "Ikke besluttet"
+    },
+    "relocation": {
+      "willing": "Villig til at flytte",
+      "notWilling": "Ikke villig",
+      "depends": "Afhænger af omstændighederne"
+    },
+    "traits": {
+      "calm": "Rolig",
+      "social": "Social",
+      "ambitious": "Ambitiøs",
+      "cheerful": "Munter"
+    },
+    "interests": {
+      "reading": "Læsning",
+      "travel": "Rejser",
+      "sports": "Sport",
+      "arts": "Kunst"
+    },
+    "housing": {
+      "owned": "Ejerbolig",
+      "rented": "Lejebolig",
+      "withFamily": "Hos familien"
+    },
+    "income": {
+      "under1000": "Under 1.000 $",
+      "from1000To3000": "1.000 $ – 3.000 $",
+      "from3000To6000": "3.000 $ – 6.000 $",
+      "over6000": "Over 6.000 $"
+    },
+    "dowry": {
+      "symbolic": "Symbolsk",
+      "moderate": "Moderat",
+      "negotiable": "Efter aftale"
+    },
+    "gold": {
+      "notRequired": "Ikke påkrævet",
+      "symbolicSet": "Symbolsk smykkesæt",
+      "negotiable": "Efter aftale"
+    },
+    "jobStability": {
+      "stable": "Stabil",
+      "unstable": "Ustabil",
+      "freelance": "Freelance"
+    },
+    "marriageType": {
+      "traditional": "Traditionelt ægteskab",
+      "withResidence": "Ægteskab med fælles bopæl",
+      "remote": "Ægteskab på afstand"
+    },
+    "familyPlans": {
+      "wantsChildren": "Ønsker børn",
+      "noChildren": "Ønsker ikke børn",
+      "later": "Senere"
+    }
+  }
+}

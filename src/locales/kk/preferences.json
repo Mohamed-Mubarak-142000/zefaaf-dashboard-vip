@@ -1,0 +1,140 @@
+{
+  "fields": {
+    "age": "Жасы",
+    "maritalStatus": "Отбасы жағдайы",
+    "education": "Білім деңгейі",
+    "jobLevel": "Лауазым деңгейі",
+    "height": "Бойы",
+    "weight": "Салмағы",
+    "health": "Денсаулық жағдайы",
+    "religiosity": "Діни ұстанымы",
+    "smoking": "Темекі шегу",
+    "alcohol": "Алкоголь",
+    "alcoholConsumption": "Алкоголь тұтыну",
+    "skinColor": "Тері түсі",
+    "marriageReadiness": "Некеге дайындық",
+    "relocation": "Басқа жерге көшу жоспары",
+    "relocationPlans": "Көшу және тұру жоспарлары",
+    "traits": "Мінез ерекшеліктері",
+    "interests": "Жеке қызығушылықтары",
+    "housing": "Тұрғын үй жағдайы",
+    "income": "Айлық табыс",
+    "dowry": "Махр",
+    "gold": "Алтын",
+    "jobStability": "Жұмыс тұрақтылығы",
+    "maxAge": "Ең жоғары жас",
+    "minAge": "Ең төменгі жас",
+    "countries": "Елдер",
+    "nationalities": "Азаматтықтар",
+    "excludedNationalities": "Шығарылған азаматтықтар",
+    "marriageType": "Неке түрі",
+    "familyPlans": "Отбасылық жоспарлар",
+    "minHeight": "Ең төменгі бой",
+    "maxHeight": "Ең жоғары бой"
+  },
+  "units": {
+    "cm": "см",
+    "kg": "кг"
+  },
+  "options": {
+    "maritalStatus": {
+      "single": "Тұрмыс құрмаған / үйленбеген",
+      "divorced": "Ажырасқан",
+      "widowed": "Жесір"
+    },
+    "education": {
+      "highSchool": "Орта мектеп",
+      "diploma": "Арнаулы орта",
+      "bachelor": "Бакалавр",
+      "master": "Магистр",
+      "doctorate": "Докторантура"
+    },
+    "jobLevel": {
+      "student": "Студент",
+      "employee": "Қызметкер",
+      "manager": "Басшы",
+      "businessOwner": "Бизнес иесі",
+      "unemployed": "Жұмыс істемейді"
+    },
+    "health": {
+      "healthy": "Сау",
+      "chronicIllness": "Созылмалы ауру",
+      "disability": "Мүгедектік"
+    },
+    "religiosity": {
+      "veryCommitted": "Өте діндар",
+      "committed": "Діндар",
+      "moderate": "Орташа діндар"
+    },
+    "frequency": {
+      "yes": "Иә",
+      "no": "Жоқ",
+      "sometimes": "Кейде"
+    },
+    "skinColor": {
+      "fair": "Ақ",
+      "wheatish": "Бидай өңді",
+      "tan": "Қараторы",
+      "dark": "Қою"
+    },
+    "marriageReadiness": {
+      "immediately": "Дереу",
+      "withinSixMonths": "6 ай ішінде",
+      "withinYear": "Бір жыл ішінде",
+      "undecided": "Анықталмаған"
+    },
+    "relocation": {
+      "willing": "Көшуге дайын",
+      "notWilling": "Дайын емес",
+      "depends": "Жағдайға байланысты"
+    },
+    "traits": {
+      "calm": "Сабырлы",
+      "social": "Көпшіл",
+      "ambitious": "Мақсатшыл",
+      "cheerful": "Көңілді"
+    },
+    "interests": {
+      "reading": "Кітап оқу",
+      "travel": "Саяхат",
+      "sports": "Спорт",
+      "arts": "Өнер"
+    },
+    "housing": {
+      "owned": "Меншікті",
+      "rented": "Жалдамалы",
+      "withFamily": "Отбасымен"
+    },
+    "income": {
+      "under1000": "1000 $-дан аз",
+      "from1000To3000": "1000 $ – 3000 $",
+      "from3000To6000": "3000 $ – 6000 $",
+      "over6000": "6000 $-дан көп"
+    },
+    "dowry": {
+      "symbolic": "Символдық",
+      "moderate": "Орташа",
+      "negotiable": "Келісім бойынша"
+    },
+    "gold": {
+      "notRequired": "Міндетті емес",
+      "symbolicSet": "Символдық әшекей жиынтығы",
+      "negotiable": "Келісім бойынша"
+    },
+    "jobStability": {
+      "stable": "Тұрақты",
+      "unstable": "Тұрақсыз",
+      "freelance": "Фриланс"
+    },
+    "marriageType": {
+      "traditional": "Дәстүрлі неке",
+      "withResidence": "Бірге тұрумен неке",
+      "remote": "Қашықтағы неке"
+    },
+    "familyPlans": {
+      "wantsChildren": "Бала қалайды",
+      "noChildren": "Бала қаламайды",
+      "later": "Кейінірек"
+    }
+  }
+}

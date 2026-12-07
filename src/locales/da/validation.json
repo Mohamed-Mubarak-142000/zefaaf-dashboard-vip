@@ -1,0 +1,13 @@
+{
+  "required": "Dette felt er påkrævet",
+  "fullName": "Indtast det fulde navn",
+  "email": "Ugyldig e-mailadresse",
+  "phone": "Ugyldigt telefonnummer",
+  "dialCode": "Vælg landekode",
+  "gender": "Vælg køn",
+  "country": "Vælg land",
+  "nationality": "Vælg nationalitet",
+  "serviceStartAt": "Indtast servicens startdato",
+  "rejectReason": "Skriv en begrundelse for afvisningen (mindst 5 tegn)",
+  "tooLong": "Teksten er for lang"
+}

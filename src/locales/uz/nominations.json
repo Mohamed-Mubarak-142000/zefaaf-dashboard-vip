@@ -1,0 +1,30 @@
+{
+  "title": "Kutilayotgan tavsiyalar",
+  "stats": {
+    "clientsAwaiting": {
+      "title": "Koʻrib chiqishni kutayotgan VIP mijozlar",
+      "subtitle": "Xizmatning barcha mijozlari"
+    },
+    "totalPending": {
+      "title": "Jami kutilayotgan nomzodlar",
+      "subtitle": "Xizmatning barcha mijozlari"
+    },
+    "averagePerClient": {
+      "title": "Har bir mijozga oʻrtacha",
+      "subtitle": "Xizmatning barcha mijozlari"
+    }
+  },
+  "sort": {
+    "label": "Saralash",
+    "count": "Kutilayotgan nomzodlar soni",
+    "oldest": "Eng eski kutilayotgan tavsiya",
+    "match": "Eng yaxshi moslik"
+  },
+  "empty": "Kutilayotgan tavsiyalar yoʻq.",
+  "card": {
+    "pendingCount": "{count, plural, one {{countLabel} ta kutilayotgan nomzod} other {{countLabel} ta kutilayotgan nomzod}}",
+    "oldestPending": "Eng eski kutilayotgan tavsiya: {time}",
+    "bestMatch": "Eng yaxshi moslik: {match}",
+    "review": "{name} uchun tavsiyalarni koʻrib chiqish"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "comingSoon": {
+    "fallbackTitle": "Kommer snart",
+    "message": "Den här delen är under utveckling och blir tillgänglig snart."
+  },
+  "home": {
+    "welcome": "Välkommen tillbaka",
+    "intro": "Det här är din huvudpanel. Här kan du följa ditt konto och dina nomineringar.",
+    "verify": {
+      "title": "Ett sista steg innan du ser dina nomineringar",
+      "body": "För att se de nomineringar som vårt team har valt ut åt dig behöver du först verifiera din identitet. Det är ett snabbt och konfidentiellt steg som bidrar till att skydda dig och alla medlemmar på plattformen.",
+      "documentsMissing": "Din identitet har inte verifierats än. Skicka dina foton nu så att vårt team kan börja granska dem.",
+      "action": "Verifiera din identitet nu"
+    },
+    "tiles": {
+      "nominations": "Totalt antal nomineringar",
+      "identity": "Status för identitetsverifiering",
+      "service": "Tjänstestatus",
+      "serviceNotStarted": "Inte startad än"
+    }
+  },
+  "subscription": {
+    "notStarted": {
+      "title": "Din tjänst har inte startat än",
+      "body": "Din tjänsteperiod (tre hela månader) börjar så snart du får din första nominering som godkänts av supportteamet. Tiden för identitetsverifiering och sökandet efter de bästa kandidaterna räknas inte in i din tjänsteperiod."
+    },
+    "serviceStatus": "Tjänstestatus: {status}"
+  },
+  "photoConsent": {
+    "question": "Godkänner du att din profilbild visas för manliga kandidater?",
+    "body": "Profiler med foto väcker mer förtroende och intresse hos kandidaterna, vilket ökar chansen att bli accepterad och få svar. Välj det som passar dig.",
+    "accept": "Ja, jag godkänner att mitt foto visas",
+    "decline": "Nej, jag föredrar att dölja mitt foto",
+    "saved": "Ditt val har sparats"
+  }
+}

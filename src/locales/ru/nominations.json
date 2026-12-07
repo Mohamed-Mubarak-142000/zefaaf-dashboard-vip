@@ -1,0 +1,30 @@
+{
+  "title": "Ожидающие рекомендации",
+  "stats": {
+    "clientsAwaiting": {
+      "title": "VIP-клиенты, ожидающие проверки",
+      "subtitle": "Все клиенты услуги"
+    },
+    "totalPending": {
+      "title": "Всего ожидающих кандидатов",
+      "subtitle": "Все клиенты услуги"
+    },
+    "averagePerClient": {
+      "title": "В среднем на клиента",
+      "subtitle": "Все клиенты услуги"
+    }
+  },
+  "sort": {
+    "label": "Сортировать по",
+    "count": "Числу ожидающих кандидатов",
+    "oldest": "Самой давней рекомендации",
+    "match": "Лучшему совпадению"
+  },
+  "empty": "Нет ожидающих рекомендаций.",
+  "card": {
+    "pendingCount": "{count, plural, one {{countLabel} кандидат ожидает} few {{countLabel} кандидата ожидают} many {{countLabel} кандидатов ожидают} other {{countLabel} кандидата ожидают}}",
+    "oldestPending": "Самая давняя рекомендация: {time}",
+    "bestMatch": "Лучшее совпадение: {match}",
+    "review": "Проверить рекомендации для {name}"
+  }
+}

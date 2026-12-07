@@ -1,0 +1,35 @@
+{
+  "title": "Forside",
+  "stats": {
+    "totalVip": {
+      "title": "VIP-kunder i alt",
+      "subtitle": "Alle servicens kunder"
+    },
+    "activeService": {
+      "title": "Aktiv service",
+      "subtitle": "Igangværende sager"
+    },
+    "pendingIdentity": {
+      "title": "Afventer identitetsverificering",
+      "subtitle": "Ufuldstændig verificering"
+    },
+    "pendingNominations": {
+      "title": "Afventende nomineringer",
+      "subtitle": "Afventer gennemgang"
+    },
+    "pendingIntroductions": {
+      "title": "Afventende introduktionsanmodninger",
+      "subtitle": "Afventer svar"
+    }
+  },
+  "awaitingReview": {
+    "title": "Kunder, der afventer gennemgang af nomineringer",
+    "bestMatch": "Bedste match: {match}",
+    "empty": "Ingen kunder afventer gennemgang."
+  },
+  "pendingIntroductions": {
+    "title": "Introduktionsanmodninger, der afventer gennemgang",
+    "meta": "{candidate} · {time}",
+    "empty": "Ingen afventende introduktionsanmodninger."
+  }
+}

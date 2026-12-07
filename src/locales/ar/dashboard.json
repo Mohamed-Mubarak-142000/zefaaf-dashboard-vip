@@ -1,0 +1,35 @@
+{
+  "title": "الصفحة الرئيسية",
+  "stats": {
+    "totalVip": {
+      "title": "اجمالى عملاء VIP",
+      "subtitle": "جميع عملاء الخدمة"
+    },
+    "activeService": {
+      "title": "خدمة نشطة",
+      "subtitle": "طلبات قيد المتابعة"
+    },
+    "pendingIdentity": {
+      "title": "بانتظار توثيق الهوية",
+      "subtitle": "توثيق غير مكتمل"
+    },
+    "pendingNominations": {
+      "title": "ترشيحات معلقة",
+      "subtitle": "بانتظار المراجعة"
+    },
+    "pendingIntroductions": {
+      "title": "طلبات تعارف معلقة",
+      "subtitle": "بانتظار الرد"
+    }
+  },
+  "awaitingReview": {
+    "title": "عملاء بانتظار مراجعة الترشيحات",
+    "bestMatch": "افضل تطابق : {match}",
+    "empty": "لا يوجد عملاء بانتظار المراجعة."
+  },
+  "pendingIntroductions": {
+    "title": "طلبات تعارف بانتظار المراجعة",
+    "meta": "{candidate} · {time}",
+    "empty": "لا توجد طلبات تعارف معلّقة."
+  }
+}

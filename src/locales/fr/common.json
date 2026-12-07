@@ -1,0 +1,43 @@
+{
+  "appTitle": "Tableau de bord du support — Zefaaf",
+  "brand": "Zefaaf",
+  "supportPanel": "Tableau de bord du support",
+  "actions": {
+    "view": "Afficher",
+    "viewItem": "Afficher {name}",
+    "close": "Fermer",
+    "backHome": "Retour à l'accueil",
+    "increase": "Augmenter",
+    "decrease": "Diminuer",
+    "replaceItem": "Remplacer {label}",
+    "uploadItem": "Téléverser {label}"
+  },
+  "placeholders": {
+    "select": "Sélectionner",
+    "search": "Rechercher",
+    "date": "Choisir une date"
+  },
+  "status": {
+    "loading": "Chargement"
+  },
+  "pagination": {
+    "label": "Pagination",
+    "previous": "Page précédente",
+    "next": "Page suivante",
+    "zoomIn": "Zoom avant",
+    "zoomOut": "Zoom arrière"
+  },
+  "errors": {
+    "unexpected": "Une erreur inattendue s'est produite. Veuillez réessayer.",
+    "notFound": "Page introuvable.",
+    "pageLoad": "Une erreur inattendue s'est produite lors du chargement de la page."
+  },
+  "upload": {
+    "unsupportedType": "Format non pris en charge. Utilisez JPG, PNG ou WEBP.",
+    "tooLarge": "L'image dépasse {max} Mo."
+  },
+  "language": {
+    "label": "Langue",
+    "change": "Changer de langue"
+  }
+}

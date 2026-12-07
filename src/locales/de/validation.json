@@ -1,0 +1,13 @@
+{
+  "required": "Dieses Feld ist erforderlich",
+  "fullName": "Geben Sie den vollständigen Namen ein",
+  "email": "Ungültige E-Mail-Adresse",
+  "phone": "Ungültige Telefonnummer",
+  "dialCode": "Wählen Sie eine Vorwahl",
+  "gender": "Wählen Sie ein Geschlecht",
+  "country": "Wählen Sie ein Land",
+  "nationality": "Wählen Sie eine Staatsangehörigkeit",
+  "serviceStartAt": "Geben Sie das Startdatum des Service ein",
+  "rejectReason": "Bitte geben Sie einen Ablehnungsgrund ein (mindestens 5 Zeichen)",
+  "tooLong": "Der Text ist zu lang"
+}

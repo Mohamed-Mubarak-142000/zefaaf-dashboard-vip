@@ -1,0 +1,30 @@
+{
+  "title": "پاتې وړاندیزونه",
+  "stats": {
+    "clientsAwaiting": {
+      "title": "د کتنې په تمه VIP مشتریان",
+      "subtitle": "د خدمت ټول مشتریان"
+    },
+    "totalPending": {
+      "title": "ټول پاتې نوماندان",
+      "subtitle": "د خدمت ټول مشتریان"
+    },
+    "averagePerClient": {
+      "title": "د هر مشتري اوسط",
+      "subtitle": "د خدمت ټول مشتریان"
+    }
+  },
+  "sort": {
+    "label": "ترتیب د",
+    "count": "د پاتې نوماندانو شمېر",
+    "oldest": "تر ټولو زوړ پاتې وړاندیز",
+    "match": "غوره سمون"
+  },
+  "empty": "هېڅ پاتې وړاندیز نشته.",
+  "card": {
+    "pendingCount": "{count, plural, one {{countLabel} نوماند په تمه} other {{countLabel} نوماندان په تمه}}",
+    "oldestPending": "تر ټولو زوړ پاتې وړاندیز: {time}",
+    "bestMatch": "غوره سمون: {match}",
+    "review": "د {name} وړاندیزونه کتل"
+  }
+}

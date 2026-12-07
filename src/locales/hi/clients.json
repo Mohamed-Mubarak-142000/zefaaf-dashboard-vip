@@ -1,0 +1,106 @@
+{
+  "list": {
+    "title": "VIP क्लाइंट",
+    "stats": {
+      "total": {
+        "title": "कुल VIP क्लाइंट",
+        "subtitle": "सेवा के सभी क्लाइंट"
+      },
+      "active": {
+        "title": "सक्रिय सेवा",
+        "subtitle": "प्रगति में अनुरोध"
+      },
+      "pendingIdentity": {
+        "title": "पहचान सत्यापन की प्रतीक्षा",
+        "subtitle": "सत्यापन अधूरा"
+      },
+      "searching": {
+        "title": "खोज जारी है",
+        "subtitle": "खोज हो रही है"
+      }
+    },
+    "filters": {
+      "identity": {
+        "label": "पहचान स्थिति",
+        "options": {
+          "all": "सभी स्थितियाँ",
+          "verified": "सत्यापित",
+          "in_review": "समीक्षाधीन",
+          "unverified": "असत्यापित"
+        }
+      },
+      "service": {
+        "label": "सेवा स्थिति",
+        "options": {
+          "all": "सभी स्थितियाँ",
+          "active": "सक्रिय",
+          "awaiting_nomination": "नामांकन की प्रतीक्षा",
+          "not_started": "अभी शुरू नहीं हुई"
+        }
+      },
+      "range": {
+        "label": "नवीनतम"
+      }
+    },
+    "addClient": "क्लाइंट मैन्युअल रूप से जोड़ें",
+    "columns": {
+      "name": "उपयोगकर्ता नाम",
+      "contact": "संपर्क",
+      "country": "देश",
+      "identity": "पहचान",
+      "service": "सेवा",
+      "createdAt": "बनाने की तिथि",
+      "actions": "कार्रवाइयाँ"
+    },
+    "empty": {
+      "noResults": "\"{query}\" के लिए कोई परिणाम नहीं।",
+      "noClients": "अभी कोई क्लाइंट नहीं है।"
+    }
+  },
+  "search": {
+    "placeholder": "यहाँ क्लाइंट खोजें"
+  },
+  "addDialog": {
+    "title": "VIP क्लाइंट मैन्युअल रूप से जोड़ें",
+    "notice": "ऐसे क्लाइंट को जोड़ने के लिए जिनसे पहले WhatsApp पर संपर्क हुआ था और जिन्होंने सेवा का भुगतान कर दिया है — किसी स्थानीय एजेंट कोड की आवश्यकता नहीं है। उनके लिए एक खाता बनाया जाएगा और लॉगिन विवरण उनके ईमेल पर भेजे जाएँगे।",
+    "fields": {
+      "name": {
+        "label": "पूरा नाम",
+        "placeholder": "पूरा नाम दर्ज करें"
+      },
+      "email": {
+        "label": "ईमेल",
+        "placeholder": "ईमेल पता दर्ज करें"
+      },
+      "dialCode": {
+        "label": "डायल कोड"
+      },
+      "phone": {
+        "label": "फ़ोन",
+        "placeholder": "फ़ोन नंबर दर्ज करें"
+      },
+      "gender": {
+        "label": "लिंग"
+      },
+      "country": {
+        "label": "देश"
+      },
+      "nationality": {
+        "label": "राष्ट्रीयता"
+      },
+      "serviceStartAt": {
+        "label": "सेवा आरंभ तिथि",
+        "hint": "WhatsApp के माध्यम से वास्तविक भुगतान की तिथि — सेवा इस तिथि से तीन महीने तक चलती है।",
+        "placeholder": "सेवा आरंभ तिथि दर्ज करें"
+      }
+    },
+    "submit": "खाता बनाएँ और लॉगिन विवरण भेजें"
+  },
+  "toasts": {
+    "clientCreated": "खाता बनाया गया और लॉगिन विवरण भेजे गए",
+    "profileSaved": "प्रोफ़ाइल सहेजी गई",
+    "documentsUploaded": "फ़ोटो अपलोड की गईं और पहचान सत्यापित हुई",
+    "preferencesSaved": "विवरण और प्राथमिकताएँ सहेजी गईं",
+    "matchesReviewed": "{count, plural, =1 {उम्मीदवार} other {{countLabel} उम्मीदवार}} {decision, select, accepted {स्वीकार किए गए} other {अस्वीकार किए गए}}"
+  }
+}

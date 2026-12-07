@@ -1,0 +1,43 @@
+{
+  "appTitle": "Supportpanel — Zefaaf",
+  "brand": "Zefaaf",
+  "supportPanel": "Supportpanel",
+  "actions": {
+    "view": "Visa",
+    "viewItem": "Visa {name}",
+    "close": "Stäng",
+    "backHome": "Tillbaka till startsidan",
+    "increase": "Öka",
+    "decrease": "Minska",
+    "replaceItem": "Ersätt {label}",
+    "uploadItem": "Ladda upp {label}"
+  },
+  "placeholders": {
+    "select": "Välj",
+    "search": "Sök",
+    "date": "Välj ett datum"
+  },
+  "status": {
+    "loading": "Läser in"
+  },
+  "pagination": {
+    "label": "Sidnumrering",
+    "previous": "Föregående sida",
+    "next": "Nästa sida",
+    "zoomIn": "Zooma in",
+    "zoomOut": "Zooma ut"
+  },
+  "errors": {
+    "unexpected": "Något gick fel. Försök igen.",
+    "notFound": "Sidan hittades inte.",
+    "pageLoad": "Något gick fel när sidan skulle läsas in."
+  },
+  "upload": {
+    "unsupportedType": "Formatet stöds inte. Använd JPG, PNG eller WEBP.",
+    "tooLarge": "Bilden är större än {max} MB."
+  },
+  "language": {
+    "label": "Språk",
+    "change": "Byt språk"
+  }
+}

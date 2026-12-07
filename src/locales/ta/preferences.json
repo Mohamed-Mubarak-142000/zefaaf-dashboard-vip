@@ -1,0 +1,140 @@
+{
+  "fields": {
+    "age": "வயது",
+    "maritalStatus": "திருமண நிலை",
+    "education": "கல்வித் தகுதி",
+    "jobLevel": "பணி நிலை",
+    "height": "உயரம்",
+    "weight": "எடை",
+    "health": "உடல்நிலை",
+    "religiosity": "மதப்பற்று",
+    "smoking": "புகைப்பழக்கம்",
+    "alcohol": "மது",
+    "alcoholConsumption": "மது அருந்துதல்",
+    "skinColor": "நிறம்",
+    "marriageReadiness": "திருமணத்துக்கான தயார்நிலை",
+    "relocation": "வேறு இடத்துக்குக் குடிபெயர்ந்து வசிக்கும் திட்டம்",
+    "relocationPlans": "குடிபெயர்வு மற்றும் வசிப்புத் திட்டங்கள்",
+    "traits": "ஆளுமைப் பண்புகள்",
+    "interests": "தனிப்பட்ட ஆர்வங்கள்",
+    "housing": "வீட்டு நிலை",
+    "income": "மாத வருமானம்",
+    "dowry": "மஹர்",
+    "gold": "தங்கம்",
+    "jobStability": "பணி நிலைத்தன்மை",
+    "maxAge": "அதிகபட்ச வயது",
+    "minAge": "குறைந்தபட்ச வயது",
+    "countries": "நாடுகள்",
+    "nationalities": "குடியுரிமைகள்",
+    "excludedNationalities": "விலக்கப்பட்ட குடியுரிமைகள்",
+    "marriageType": "திருமண வகை",
+    "familyPlans": "குடும்பத் திட்டங்கள்",
+    "minHeight": "குறைந்தபட்ச உயரம்",
+    "maxHeight": "அதிகபட்ச உயரம்"
+  },
+  "units": {
+    "cm": "செ.மீ.",
+    "kg": "கி.கி."
+  },
+  "options": {
+    "maritalStatus": {
+      "single": "திருமணமாகாதவர்",
+      "divorced": "விவாகரத்தானவர்",
+      "widowed": "துணையை இழந்தவர்"
+    },
+    "education": {
+      "highSchool": "மேல்நிலைப் பள்ளி",
+      "diploma": "பட்டயம்",
+      "bachelor": "இளநிலைப் பட்டம்",
+      "master": "முதுநிலைப் பட்டம்",
+      "doctorate": "முனைவர் பட்டம்"
+    },
+    "jobLevel": {
+      "student": "மாணவர்",
+      "employee": "ஊழியர்",
+      "manager": "மேலாளர்",
+      "businessOwner": "தொழில் உரிமையாளர்",
+      "unemployed": "வேலையில்லை"
+    },
+    "health": {
+      "healthy": "ஆரோக்கியமானவர்",
+      "chronicIllness": "நாள்பட்ட நோய்",
+      "disability": "மாற்றுத்திறன்"
+    },
+    "religiosity": {
+      "veryCommitted": "மிகுந்த மதப்பற்றுள்ளவர்",
+      "committed": "மதப்பற்றுள்ளவர்",
+      "moderate": "மிதமான மதப்பற்று"
+    },
+    "frequency": {
+      "yes": "ஆம்",
+      "no": "இல்லை",
+      "sometimes": "சில நேரங்களில்"
+    },
+    "skinColor": {
+      "fair": "சிவப்பு",
+      "wheatish": "கோதுமை நிறம்",
+      "tan": "மாநிறம்",
+      "dark": "கருமை"
+    },
+    "marriageReadiness": {
+      "immediately": "உடனடியாக",
+      "withinSixMonths": "6 மாதங்களுக்குள்",
+      "withinYear": "ஒரு வருடத்துக்குள்",
+      "undecided": "தீர்மானிக்கப்படவில்லை"
+    },
+    "relocation": {
+      "willing": "குடிபெயரத் தயார்",
+      "notWilling": "தயாரில்லை",
+      "depends": "சூழ்நிலையைப் பொறுத்தது"
+    },
+    "traits": {
+      "calm": "அமைதியானவர்",
+      "social": "சமூகப் பழக்கமுள்ளவர்",
+      "ambitious": "லட்சியமுள்ளவர்",
+      "cheerful": "மகிழ்ச்சியானவர்"
+    },
+    "interests": {
+      "reading": "வாசிப்பு",
+      "travel": "பயணம்",
+      "sports": "விளையாட்டு",
+      "arts": "கலைகள்"
+    },
+    "housing": {
+      "owned": "சொந்த வீடு",
+      "rented": "வாடகை வீடு",
+      "withFamily": "குடும்பத்துடன்"
+    },
+    "income": {
+      "under1000": "1000$-க்குக் குறைவு",
+      "from1000To3000": "1000$ - 3000$",
+      "from3000To6000": "3000$ - 6000$",
+      "over6000": "6000$-க்கு மேல்"
+    },
+    "dowry": {
+      "symbolic": "அடையாளமானது",
+      "moderate": "மிதமானது",
+      "negotiable": "ஒப்பந்தப்படி"
+    },
+    "gold": {
+      "notRequired": "கட்டாயமில்லை",
+      "symbolicSet": "அடையாள நகைத் தொகுப்பு",
+      "negotiable": "ஒப்பந்தப்படி"
+    },
+    "jobStability": {
+      "stable": "நிலையானது",
+      "unstable": "நிலையற்றது",
+      "freelance": "சுயதொழில்"
+    },
+    "marriageType": {
+      "traditional": "பாரம்பரியத் திருமணம்",
+      "withResidence": "வசிப்பிடத்துடன் கூடிய திருமணம்",
+      "remote": "தொலைதூரத் திருமணம்"
+    },
+    "familyPlans": {
+      "wantsChildren": "குழந்தைகளை விரும்புகிறார்",
+      "noChildren": "விரும்பவில்லை",
+      "later": "பின்னர்"
+    }
+  }
+}

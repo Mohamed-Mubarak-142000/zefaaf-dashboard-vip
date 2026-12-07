@@ -1,0 +1,151 @@
+{
+  "title": "Detajet e klientit",
+  "viewAsClient": "Shiko si llogari klienti",
+  "notFound": "Ky klient nuk u gjet.",
+  "tabs": {
+    "profile": "Profili dhe identiteti",
+    "preferences": "Të dhënat dhe preferencat",
+    "search": "Kërkimi i kandidatëve",
+    "matches": "Rezultatet e përputhjes",
+    "sent": "Propozimet e dërguara"
+  },
+  "header": {
+    "showPassword": "Shfaq fjalëkalimin",
+    "copyEmail": "Kopjo e-mailin",
+    "emailCopied": "E-maili u kopjua",
+    "documents": {
+      "submitted": "Dorëzuar",
+      "notSubmitted": "Pa dorëzuar"
+    }
+  },
+  "credentials": {
+    "title": "Të dhënat e hyrjes",
+    "email": "E-mail",
+    "password": "Fjalëkalimi"
+  },
+  "identity": {
+    "title": "Verifikimi i identitetit",
+    "description": "Nëse klienti i ka dërguar fotot përmes WhatsApp, mund t'i ngarkoni këtu në emër të tij — identiteti do të shënohet si i verifikuar menjëherë pas ngarkimit.",
+    "formats": "Formatet e mbështetura: JPG, PNG dhe WEBP, deri në {max} MB për imazh.",
+    "submit": "Ngarko dhe verifiko identitetin"
+  },
+  "profile": {
+    "title": "Profili",
+    "sections": {
+      "contact": "Të dhënat e kontaktit",
+      "location": "Vendndodhja dhe gjinia",
+      "service": "Periudha e shërbimit"
+    },
+    "fields": {
+      "name": "Emri i plotë",
+      "email": "E-mail",
+      "dialCode": "Prefiksi telefonik",
+      "phone": "Telefoni",
+      "gender": "Gjinia",
+      "country": "Shteti",
+      "nationality": "Shtetësia",
+      "governorate": "Krahina",
+      "serviceStartAt": "Data e fillimit të shërbimit",
+      "serviceEndAt": "Data e përfundimit të shërbimit"
+    },
+    "submit": "Ruaj profilin"
+  },
+  "preferences": {
+    "account": {
+      "title": "Të dhënat e mbajtësit të llogarisë",
+      "description": "Përshkruan vetë mbajtësin e llogarisë VIP ({gender})."
+    },
+    "partner": {
+      "title": "Preferencat për partnerin",
+      "description": "Çfarë kërkon mbajtësi i llogarisë te partneri i jetës — lëreni bosh një fushë për ta anashkaluar atë filtër."
+    },
+    "submit": "Ruaj të dhënat dhe preferencat"
+  },
+  "search": {
+    "title": "Gjej kandidatë",
+    "description": "Kërkoni kandidatë të rinj në platformë sipas preferencave për partnerin të ruajtura më sipër. Kandidatët e shqyrtuar më parë nuk do të shfaqen përsëri. Kërkimi kryhet në sfond në grupe me nga 20 kandidatë — rezultatet shfaqen automatikisht sapo të përfundojë.",
+    "lastRunLabel": "Kërkimi i fundit",
+    "lastRun": "Kërkimi i fundit ({engine})",
+    "scanned": "{count, plural, one {U kontrollua {countLabel} kandidat} other {U kontrolluan {countLabel} kandidatë}}",
+    "found": "{count, plural, one {U gjet {countLabel} përputhje} other {U gjetën {countLabel} përputhje}}",
+    "engines": {
+      "ai": "IA",
+      "system": "Algoritmi i sistemit"
+    },
+    "systemHint": "Përdorni algoritmin e sistemit nëse shërbimi i IA-së nuk është i arritshëm (për shembull, kur punoni lokalisht pa internet). Ai i përputh preferencat e ruajtura drejtpërdrejt me bazën e të dhënave, pa asnjë shërbim të jashtëm.",
+    "runAi": "Kërko me IA",
+    "runSystem": "Kërko me algoritmin e sistemit",
+    "progress": {
+      "title": "Po kërkohet",
+      "doneTitle": "Kërkimi përfundoi",
+      "starting": "Po fillon kërkimi",
+      "doneSummary": "{found, plural, one {Kërkimi përfundoi — u gjet {foundLabel} përputhje} other {Kërkimi përfundoi — u gjetën {foundLabel} përputhje}}",
+      "runningSummary": "{scanned, plural, one {U kontrollua {scannedLabel} kandidat} other {U kontrolluan {scannedLabel} kandidatë}} — {found, plural, one {u gjet {foundLabel} përputhje} other {u gjetën {foundLabel} përputhje}}",
+      "showResults": "Shiko rezultatet",
+      "stopAndShow": "Ndalo kërkimin dhe shiko rezultatet aktuale"
+    }
+  },
+  "matches": {
+    "title": "Rezultatet e përputhjes",
+    "summary": "{count, plural, one {{countLabel} kandidat, i renditur sipas shkallës së përputhjes — 20 më të mirët në çdo faqe.} other {{countLabel} kandidatë, të renditur sipas shkallës së përputhjes — 20 më të mirët në çdo faqe.}}",
+    "cannotSend": {
+      "title": "Ende nuk mund të dërgohen e-maile propozimi te ky klient",
+      "description": "Në pritje që klienti të zgjedhë nëse do ta shfaqë foton, për të aktivizuar dërgimin."
+    },
+    "statusFilter": "Filtro sipas statusit",
+    "status": {
+      "all": "Të gjitha",
+      "pending": "Në shqyrtim",
+      "accepted": "Pranuar",
+      "rejected": "Refuzuar"
+    },
+    "searchPlaceholder": "Kërko sipas emrit të kandidatit",
+    "source": "Burimi",
+    "allSources": "Të gjitha burimet",
+    "submitSearch": "Kërko",
+    "selectAll": "Zgjidh të gjitha",
+    "bulk": {
+      "label": "Veprime në grup",
+      "clear": "Pastro përzgjedhjen",
+      "reject": "Refuzo të zgjedhurit ({count})",
+      "accept": "Prano të zgjedhurit ({count})"
+    },
+    "empty": "Nuk ka rezultate përputhjeje në këtë kategori.",
+    "columns": {
+      "name": "Emri",
+      "score": "Shkalla e përputhjes",
+      "source": "Lloji i kërkesës",
+      "date": "Data",
+      "status": "Statusi",
+      "actions": "Veprime"
+    },
+    "selectRow": "Zgjidh {name}",
+    "viewProfile": "Shiko profilin",
+    "reject": "Refuzo",
+    "accept": "Prano",
+    "profileDialog": {
+      "title": "Profili i kandidatit"
+    }
+  },
+  "sent": {
+    "columns": {
+      "candidateName": "Emri i kandidatit",
+      "userType": "Lloji i përdoruesit",
+      "sentAt": "Dërguar më",
+      "method": "Mënyra e dërgimit",
+      "membership": "Lloji i anëtarësimit",
+      "role": "Roli i përdoruesit",
+      "actions": "Veprime"
+    },
+    "method": {
+      "vipSearch": "Kërkim VIP"
+    },
+    "membership": {
+      "vipMember": "Anëtar VIP"
+    },
+    "role": {
+      "candidate": "Kandidat"
+    },
+    "empty": "Ende nuk është dërguar asnjë propozim te ky klient."
+  }
+}

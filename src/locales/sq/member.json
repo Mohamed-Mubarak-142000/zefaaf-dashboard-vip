@@ -1,0 +1,36 @@
+{
+  "comingSoon": {
+    "fallbackTitle": "Së shpejti",
+    "message": "Ky seksion është në zhvillim dhe do të jetë i disponueshëm së shpejti."
+  },
+  "home": {
+    "welcome": "Mirë se u kthyet",
+    "intro": "Ky është paneli juaj kryesor. Këtu mund të ndiqni llogarinë dhe propozimet tuaja.",
+    "verify": {
+      "title": "Një hap i fundit para se të shihni propozimet tuaja",
+      "body": "Për të parë propozimet që ekipi ynë ka përzgjedhur për ju, fillimisht duhet të verifikoni identitetin. Është një hap i shpejtë dhe konfidencial që ndihmon në mbrojtjen tuaj dhe të çdo anëtari të platformës.",
+      "documentsMissing": "Identiteti juaj ende nuk është verifikuar. Ju lutemi dërgoni fotot tuaja tani që ekipi ynë të fillojë shqyrtimin e tyre.",
+      "action": "Verifikoni identitetin tani"
+    },
+    "tiles": {
+      "nominations": "Gjithsej propozime",
+      "identity": "Statusi i verifikimit të identitetit",
+      "service": "Statusi i shërbimit",
+      "serviceNotStarted": "Ende nuk ka filluar"
+    }
+  },
+  "subscription": {
+    "notStarted": {
+      "title": "Shërbimi juaj ende nuk ka filluar",
+      "body": "Periudha e shërbimit tuaj (tre muaj të plotë) fillon sapo të merrni propozimin e parë të miratuar nga ekipi i mbështetjes. Koha e verifikimit të identitetit dhe e kërkimit të kandidatëve më të mirë nuk llogaritet në periudhën e shërbimit."
+    },
+    "serviceStatus": "Statusi i shërbimit: {status}"
+  },
+  "photoConsent": {
+    "question": "A pranoni që fotoja juaj e profilit t'u shfaqet kandidatëve meshkuj?",
+    "body": "Profilet me foto fitojnë më shumë besim dhe interes nga kandidatët, gjë që rrit mundësitë e pranimit dhe të marrjes së përgjigjeve. Zgjidhni atë që ju përshtatet.",
+    "accept": "Po, pranoj ta shfaq foton time",
+    "decline": "Jo, preferoj ta fsheh foton time",
+    "saved": "Zgjedhja juaj u ruajt"
+  }
+}

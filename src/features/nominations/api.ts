@@ -17,14 +17,12 @@ export interface PendingNominationsResponse {
   items: PendingNominationGroup[]
 }
 
-export const nominationSortOptions = [
-  { value: 'count', label: 'عدد المرشحين المعلقين' },
-  { value: 'oldest', label: 'أقدم ترشيح معلق' },
-  { value: 'match', label: 'أفضل تطابق' },
-] as const
+/** Sort keys; labels come from `nominations.sort.<value>`. */
+export const nominationSortValues = ['count', 'oldest', 'match'] as const
+export type NominationSort = (typeof nominationSortValues)[number]
 
 export const nominationParamsSchema = z.object({
-  sort: z.enum(['count', 'oldest', 'match']).catch('count').default('count'),
+  sort: z.enum(nominationSortValues).catch('count').default('count'),
 })
 
 export type NominationParams = z.infer<typeof nominationParamsSchema>

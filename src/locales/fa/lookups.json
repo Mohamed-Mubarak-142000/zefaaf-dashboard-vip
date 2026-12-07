@@ -1,0 +1,50 @@
+{
+  "gender": {
+    "female": "زن",
+    "male": "مرد"
+  },
+  "governorate": {
+    "cairo": "قاهره",
+    "giza": "جیزه",
+    "alex": "اسکندریه",
+    "riyadh": "ریاض",
+    "jeddah": "جده"
+  },
+  "reviewStatus": {
+    "accepted": "پذیرفته‌شده",
+    "pending": "در انتظار",
+    "rejected": "ردشده"
+  },
+  "requestSource": {
+    "smart": "ازدواج هوشمند",
+    "web": "درخواست ازدواج (وب)",
+    "app": "کاربر اپلیکیشن"
+  },
+  "dateRange": {
+    "all": "همه",
+    "today": "امروز",
+    "week": "7 روز گذشته",
+    "month": "30 روز گذشته"
+  },
+  "identityStatus": {
+    "verified": "احرازشده",
+    "in_review": "در حال بررسی",
+    "unverified": "احرازنشده"
+  },
+  "serviceStatus": {
+    "active": "فعال",
+    "awaiting_nomination": "در انتظار پیشنهاد",
+    "not_started": "خدمت هنوز شروع نشده"
+  },
+  "identitySlot": {
+    "id_front": "تصویر کارت شناسایی (روی کارت)",
+    "id_back": "تصویر کارت شناسایی (پشت کارت)",
+    "photo_1": "عکس شخصی 1",
+    "photo_2": "عکس شخصی 2"
+  },
+  "photoVisibility": {
+    "shown": "عکس نمایش داده می‌شود",
+    "hidden": "عکس پنهان است",
+    "unset": "نمایش عکس تعیین نشده"
+  }
+}

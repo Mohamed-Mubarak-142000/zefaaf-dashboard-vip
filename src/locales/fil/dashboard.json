@@ -1,0 +1,35 @@
+{
+  "title": "Home",
+  "stats": {
+    "totalVip": {
+      "title": "Kabuuang VIP na kliyente",
+      "subtitle": "Lahat ng kliyente ng serbisyo"
+    },
+    "activeService": {
+      "title": "Aktibong serbisyo",
+      "subtitle": "Mga kahilingang isinasagawa"
+    },
+    "pendingIdentity": {
+      "title": "Naghihintay ng beripikasyon ng pagkakakilanlan",
+      "subtitle": "Hindi kumpleto ang beripikasyon"
+    },
+    "pendingNominations": {
+      "title": "Mga nakabinbing nominasyon",
+      "subtitle": "Naghihintay ng pagsusuri"
+    },
+    "pendingIntroductions": {
+      "title": "Mga nakabinbing kahilingan sa pagpapakilala",
+      "subtitle": "Naghihintay ng tugon"
+    }
+  },
+  "awaitingReview": {
+    "title": "Mga kliyenteng naghihintay ng pagsusuri ng nominasyon",
+    "bestMatch": "Pinakamahusay na tugma: {match}",
+    "empty": "Walang kliyenteng naghihintay ng pagsusuri."
+  },
+  "pendingIntroductions": {
+    "title": "Mga kahilingan sa pagpapakilala na naghihintay ng pagsusuri",
+    "meta": "{candidate} · {time}",
+    "empty": "Walang nakabinbing kahilingan sa pagpapakilala."
+  }
+}

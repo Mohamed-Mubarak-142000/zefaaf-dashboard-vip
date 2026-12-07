@@ -1,0 +1,30 @@
+{
+  "title": "Propuestas pendientes",
+  "stats": {
+    "clientsAwaiting": {
+      "title": "Clientes VIP pendientes de revisión",
+      "subtitle": "Todos los clientes del servicio"
+    },
+    "totalPending": {
+      "title": "Total de candidatos pendientes",
+      "subtitle": "Todos los clientes del servicio"
+    },
+    "averagePerClient": {
+      "title": "Promedio por cliente",
+      "subtitle": "Todos los clientes del servicio"
+    }
+  },
+  "sort": {
+    "label": "Ordenar por",
+    "count": "Número de candidatos pendientes",
+    "oldest": "Propuesta pendiente más antigua",
+    "match": "Mejor coincidencia"
+  },
+  "empty": "No hay propuestas pendientes.",
+  "card": {
+    "pendingCount": "{count, plural, one {{countLabel} candidato pendiente} other {{countLabel} candidatos pendientes}}",
+    "oldestPending": "Propuesta pendiente más antigua: {time}",
+    "bestMatch": "Mejor coincidencia: {match}",
+    "review": "Revisar propuestas de {name}"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "title": "Home",
+  "stats": {
+    "totalVip": {
+      "title": "Totale clienti VIP",
+      "subtitle": "Tutti i clienti del servizio"
+    },
+    "activeService": {
+      "title": "Servizio attivo",
+      "subtitle": "Richieste in corso"
+    },
+    "pendingIdentity": {
+      "title": "In attesa di verifica dell'identità",
+      "subtitle": "Verifica incompleta"
+    },
+    "pendingNominations": {
+      "title": "Proposte in attesa",
+      "subtitle": "In attesa di revisione"
+    },
+    "pendingIntroductions": {
+      "title": "Richieste di presentazione in attesa",
+      "subtitle": "In attesa di risposta"
+    }
+  },
+  "awaitingReview": {
+    "title": "Clienti con proposte da revisionare",
+    "bestMatch": "Migliore corrispondenza: {match}",
+    "empty": "Nessun cliente in attesa di revisione."
+  },
+  "pendingIntroductions": {
+    "title": "Richieste di presentazione da revisionare",
+    "meta": "{candidate} · {time}",
+    "empty": "Nessuna richiesta di presentazione in attesa."
+  }
+}

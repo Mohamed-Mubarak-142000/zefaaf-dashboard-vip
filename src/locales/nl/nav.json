@@ -1,0 +1,25 @@
+{
+  "menu": "Menu",
+  "expand": "Menu uitklappen",
+  "collapse": "Menu inklappen",
+  "signOut": "Uitloggen",
+  "lockedHint": "Beschikbaar zodra uw identiteit is geverifieerd",
+  "attention": "Actie vereist",
+  "support": {
+    "home": "Home",
+    "clients": "VIP-klanten",
+    "nominations": "Openstaande voordrachten",
+    "introductions": "Kennismakingsverzoeken",
+    "editRequests": "Wijzigingsverzoeken"
+  },
+  "member": {
+    "home": "Home",
+    "profile": "Profiel",
+    "verification": "Identiteitsverificatie",
+    "nominations": "Uw voordrachten",
+    "requests": "Verzoeken",
+    "subscription": "Abonnement",
+    "support": "Contact met support",
+    "password": "Wachtwoord wijzigen"
+  }
+}

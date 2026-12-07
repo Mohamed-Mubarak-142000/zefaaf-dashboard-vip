@@ -1,0 +1,43 @@
+{
+  "appTitle": "የድጋፍ ዳሽቦርድ — Zefaaf",
+  "brand": "Zefaaf",
+  "supportPanel": "የድጋፍ ዳሽቦርድ",
+  "actions": {
+    "view": "እይ",
+    "viewItem": "{name}ን እይ",
+    "close": "ዝጋ",
+    "backHome": "ወደ መነሻ ተመለስ",
+    "increase": "ጨምር",
+    "decrease": "ቀንስ",
+    "replaceItem": "{label}ን ተካ",
+    "uploadItem": "{label}ን ስቀል"
+  },
+  "placeholders": {
+    "select": "ይምረጡ",
+    "search": "ይፈልጉ",
+    "date": "ቀን ይምረጡ"
+  },
+  "status": {
+    "loading": "በመጫን ላይ"
+  },
+  "pagination": {
+    "label": "የገጽ ማሰሻ",
+    "previous": "ቀዳሚ ገጽ",
+    "next": "ቀጣይ ገጽ",
+    "zoomIn": "አጉላ",
+    "zoomOut": "አሳንስ"
+  },
+  "errors": {
+    "unexpected": "ያልተጠበቀ ስህተት ተከስቷል። እባክዎ እንደገና ይሞክሩ።",
+    "notFound": "ገጹ አልተገኘም።",
+    "pageLoad": "ይህን ገጽ በመጫን ላይ ስህተት ተከስቷል።"
+  },
+  "upload": {
+    "unsupportedType": "ቅርጸቱ አይደገፍም። JPG፣ PNG ወይም WEBP ይጠቀሙ።",
+    "tooLarge": "የምስሉ መጠን ከ{max} ሜባ ይበልጣል።"
+  },
+  "language": {
+    "label": "ቋንቋ",
+    "change": "ቋንቋ ቀይር"
+  }
+}

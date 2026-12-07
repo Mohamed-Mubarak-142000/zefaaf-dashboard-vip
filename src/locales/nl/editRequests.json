@@ -1,0 +1,72 @@
+{
+  "title": "Verzoeken tot gegevenswijziging",
+  "empty": "Er zijn geen verzoeken in deze categorie.",
+  "tabs": {
+    "label": "Status verzoeken",
+    "pending": "Openstaand",
+    "accepted": "Geaccepteerd",
+    "rejected": "Afgewezen"
+  },
+  "kind": {
+    "profile": "Wijziging persoonsgegevens",
+    "identity_photos": "Wijziging identiteitsfoto's"
+  },
+  "status": {
+    "pending": "In beoordeling"
+  },
+  "columns": {
+    "name": "Naam",
+    "email": "E-mail",
+    "kind": "Type verzoek",
+    "createdAt": "Datum verzoek",
+    "status": "Status",
+    "actions": "Acties"
+  },
+  "dialog": {
+    "title": "Details wijzigingsverzoek",
+    "kindTitle": {
+      "profile": "Verzoek tot profielwijziging",
+      "identity_photos": "Verzoek tot wijziging identiteitsfoto's"
+    },
+    "info": {
+      "status": "Status verzoek",
+      "createdAt": "Datum verzoek",
+      "decidedBy": "Besloten door",
+      "decidedAt": "Datum besluit"
+    },
+    "changesTitle": "Wijzigingen",
+    "changes": {
+      "field": "Veld",
+      "previous": "Vorige waarde",
+      "next": "Nieuwe waarde",
+      "actions": "Acties"
+    },
+    "identityPhoto": "Identiteitsfoto",
+    "previousIdentityPhoto": "Vorige identiteitsfoto",
+    "newIdentityPhoto": "Nieuwe identiteitsfoto",
+    "save": "Opslaan"
+  },
+  "fields": {
+    "age": "Leeftijd",
+    "job": "Beroep"
+  },
+  "decision": {
+    "accept": "Accepteren",
+    "reject": "Afwijzen",
+    "accepted": "Geaccepteerd",
+    "rejected": "Afgewezen",
+    "acceptItem": "{label} accepteren",
+    "rejectItem": "{label} afwijzen",
+    "undoItem": "Besluit over {label} ongedaan maken"
+  },
+  "rejectDialog": {
+    "title": "Wijzigingsverzoek afwijzen",
+    "description": "Licht toe waarom de wijziging is afgewezen. De gebruiker wordt over de reden geïnformeerd.",
+    "reasonLabel": "Reden van afwijzing",
+    "reasonPlaceholder": "Schrijf hier de reden van afwijzing...",
+    "submit": "Versturen"
+  },
+  "toast": {
+    "saved": "Besluit over wijzigingsverzoek opgeslagen"
+  }
+}

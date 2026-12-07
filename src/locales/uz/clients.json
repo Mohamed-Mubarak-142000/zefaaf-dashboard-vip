@@ -1,0 +1,106 @@
+{
+  "list": {
+    "title": "VIP mijozlar",
+    "stats": {
+      "total": {
+        "title": "Jami VIP mijozlar",
+        "subtitle": "Xizmatning barcha mijozlari"
+      },
+      "active": {
+        "title": "Faol xizmat",
+        "subtitle": "Jarayondagi soʻrovlar"
+      },
+      "pendingIdentity": {
+        "title": "Shaxs tasdigʻini kutayotganlar",
+        "subtitle": "Tasdiqlash yakunlanmagan"
+      },
+      "searching": {
+        "title": "Qidiruv davom etmoqda",
+        "subtitle": "Qidirilmoqda"
+      }
+    },
+    "filters": {
+      "identity": {
+        "label": "Shaxs holati",
+        "options": {
+          "all": "Barcha holatlar",
+          "verified": "Tasdiqlangan",
+          "in_review": "Koʻrib chiqilmoqda",
+          "unverified": "Tasdiqlanmagan"
+        }
+      },
+      "service": {
+        "label": "Xizmat holati",
+        "options": {
+          "all": "Barcha holatlar",
+          "active": "Faol",
+          "awaiting_nomination": "Tavsiya kutilmoqda",
+          "not_started": "Hali boshlanmagan"
+        }
+      },
+      "range": {
+        "label": "Eng yangilari"
+      }
+    },
+    "addClient": "Mijozni qoʻlda qoʻshish",
+    "columns": {
+      "name": "Foydalanuvchi nomi",
+      "contact": "Aloqa",
+      "country": "Mamlakat",
+      "identity": "Shaxs",
+      "service": "Xizmat",
+      "createdAt": "Yaratilgan sana",
+      "actions": "Amallar"
+    },
+    "empty": {
+      "noResults": "\"{query}\" boʻyicha natija topilmadi.",
+      "noClients": "Hozircha mijozlar yoʻq."
+    }
+  },
+  "search": {
+    "placeholder": "Mijozlarni shu yerda qidiring"
+  },
+  "addDialog": {
+    "title": "VIP mijozni qoʻlda qoʻshish",
+    "notice": "Avval WhatsApp orqali bogʻlanilgan va xizmat uchun toʻlovni allaqachon amalga oshirgan mijozni qoʻshish uchun foydalaning — mahalliy agent kodi talab qilinmaydi. Mijoz uchun hisob yaratiladi va kirish maʼlumotlari uning elektron pochtasiga yuboriladi.",
+    "fields": {
+      "name": {
+        "label": "Toʻliq ism",
+        "placeholder": "Toʻliq ismni kiriting"
+      },
+      "email": {
+        "label": "Elektron pochta",
+        "placeholder": "Elektron pochta manzilini kiriting"
+      },
+      "dialCode": {
+        "label": "Mamlakat kodi"
+      },
+      "phone": {
+        "label": "Telefon",
+        "placeholder": "Telefon raqamini kiriting"
+      },
+      "gender": {
+        "label": "Jins"
+      },
+      "country": {
+        "label": "Mamlakat"
+      },
+      "nationality": {
+        "label": "Fuqarolik"
+      },
+      "serviceStartAt": {
+        "label": "Xizmat boshlanish sanasi",
+        "hint": "WhatsApp orqali amalga oshirilgan haqiqiy toʻlov sanasi — xizmat shu sanadan boshlab uch oy davom etadi.",
+        "placeholder": "Xizmat boshlanish sanasini kiriting"
+      }
+    },
+    "submit": "Hisob yaratish va kirish maʼlumotlarini yuborish"
+  },
+  "toasts": {
+    "clientCreated": "Hisob yaratildi va kirish maʼlumotlari yuborildi",
+    "profileSaved": "Profil saqlandi",
+    "documentsUploaded": "Suratlar yuklandi va shaxs tasdiqlandi",
+    "preferencesSaved": "Maʼlumotlar va afzalliklar saqlandi",
+    "matchesReviewed": "{count, plural, =1 {Nomzod} other {{countLabel} ta nomzod}} {decision, select, accepted {qabul qilindi} other {rad etildi}}"
+  }
+}

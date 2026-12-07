@@ -1,0 +1,25 @@
+{
+  "menu": "Menu",
+  "expand": "Expand menu",
+  "collapse": "Collapse menu",
+  "signOut": "Sign out",
+  "lockedHint": "Available once your identity is verified",
+  "attention": "Action required",
+  "support": {
+    "home": "Home",
+    "clients": "VIP clients",
+    "nominations": "Pending nominations",
+    "introductions": "Introduction requests",
+    "editRequests": "Profile edit requests"
+  },
+  "member": {
+    "home": "Home",
+    "profile": "Profile",
+    "verification": "Identity verification",
+    "nominations": "Your nominations",
+    "requests": "Requests",
+    "subscription": "Subscription",
+    "support": "Contact support",
+    "password": "Change password"
+  }
+}

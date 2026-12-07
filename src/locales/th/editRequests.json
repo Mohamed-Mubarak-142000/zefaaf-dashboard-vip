@@ -1,0 +1,72 @@
+{
+  "title": "คำขอแก้ไขข้อมูล",
+  "empty": "ไม่มีคำขอในหมวดนี้",
+  "tabs": {
+    "label": "สถานะคำขอ",
+    "pending": "รอดำเนินการ",
+    "accepted": "ยอมรับแล้ว",
+    "rejected": "ปฏิเสธแล้ว"
+  },
+  "kind": {
+    "profile": "แก้ไขข้อมูลส่วนตัว",
+    "identity_photos": "แก้ไขรูปยืนยันตัวตน"
+  },
+  "status": {
+    "pending": "กำลังตรวจสอบ"
+  },
+  "columns": {
+    "name": "ชื่อ",
+    "email": "อีเมล",
+    "kind": "ประเภทคำขอ",
+    "createdAt": "วันที่ขอ",
+    "status": "สถานะ",
+    "actions": "การดำเนินการ"
+  },
+  "dialog": {
+    "title": "รายละเอียดคำขอแก้ไข",
+    "kindTitle": {
+      "profile": "คำขอแก้ไขโปรไฟล์",
+      "identity_photos": "คำขอแก้ไขรูปยืนยันตัวตน"
+    },
+    "info": {
+      "status": "สถานะคำขอ",
+      "createdAt": "วันที่ขอ",
+      "decidedBy": "ตัดสินใจโดย",
+      "decidedAt": "วันที่ตัดสินใจ"
+    },
+    "changesTitle": "การแก้ไข",
+    "changes": {
+      "field": "ฟิลด์",
+      "previous": "ข้อมูลเดิม",
+      "next": "ข้อมูลใหม่",
+      "actions": "การดำเนินการ"
+    },
+    "identityPhoto": "รูปยืนยันตัวตน",
+    "previousIdentityPhoto": "รูปยืนยันตัวตนเดิม",
+    "newIdentityPhoto": "รูปยืนยันตัวตนใหม่",
+    "save": "บันทึก"
+  },
+  "fields": {
+    "age": "อายุ",
+    "job": "อาชีพ"
+  },
+  "decision": {
+    "accept": "ยอมรับ",
+    "reject": "ปฏิเสธ",
+    "accepted": "ยอมรับแล้ว",
+    "rejected": "ปฏิเสธแล้ว",
+    "acceptItem": "ยอมรับ {label}",
+    "rejectItem": "ปฏิเสธ {label}",
+    "undoItem": "ยกเลิกการตัดสินใจสำหรับ {label}"
+  },
+  "rejectDialog": {
+    "title": "ปฏิเสธคำขอแก้ไข",
+    "description": "โปรดระบุเหตุผลในการปฏิเสธการแก้ไข ผู้ใช้จะได้รับแจ้งเหตุผลนี้",
+    "reasonLabel": "เหตุผลในการปฏิเสธ",
+    "reasonPlaceholder": "เขียนเหตุผลในการปฏิเสธที่นี่...",
+    "submit": "ส่ง"
+  },
+  "toast": {
+    "saved": "บันทึกการตัดสินใจสำหรับคำขอแก้ไขแล้ว"
+  }
+}

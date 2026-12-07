@@ -1,0 +1,50 @@
+{
+  "gender": {
+    "female": "ሴት",
+    "male": "ወንድ"
+  },
+  "governorate": {
+    "cairo": "ካይሮ",
+    "giza": "ጊዛ",
+    "alex": "እስክንድርያ",
+    "riyadh": "ሪያድ",
+    "jeddah": "ጅዳ"
+  },
+  "reviewStatus": {
+    "accepted": "ተቀባይነት አግኝቷል",
+    "pending": "በመጠባበቅ ላይ",
+    "rejected": "ውድቅ ተደርጓል"
+  },
+  "requestSource": {
+    "smart": "ብልህ ጋብቻ",
+    "web": "የጋብቻ ጥያቄ (ድር)",
+    "app": "የመተግበሪያ ተጠቃሚ"
+  },
+  "dateRange": {
+    "all": "ሁሉም",
+    "today": "ዛሬ",
+    "week": "ያለፉት 7 ቀናት",
+    "month": "ያለፉት 30 ቀናት"
+  },
+  "identityStatus": {
+    "verified": "ተረጋግጧል",
+    "in_review": "በግምገማ ላይ",
+    "unverified": "አልተረጋገጠም"
+  },
+  "serviceStatus": {
+    "active": "ንቁ",
+    "awaiting_nomination": "ጥቆማ በመጠባበቅ ላይ",
+    "not_started": "አገልግሎቱ ገና አልተጀመረም"
+  },
+  "identitySlot": {
+    "id_front": "መታወቂያ (የፊት ገጽ)",
+    "id_back": "መታወቂያ (የጀርባ ገጽ)",
+    "photo_1": "የግል ፎቶ 1",
+    "photo_2": "የግል ፎቶ 2"
+  },
+  "photoVisibility": {
+    "shown": "ፎቶው ይታያል",
+    "hidden": "ፎቶው ተደብቋል",
+    "unset": "የፎቶ ታይነት አልተወሰነም"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "menu": "菜单",
+  "expand": "展开菜单",
+  "collapse": "收起菜单",
+  "signOut": "退出登录",
+  "lockedHint": "完成身份验证后可用",
+  "attention": "需要操作",
+  "support": {
+    "home": "首页",
+    "clients": "VIP 客户",
+    "nominations": "待处理推荐",
+    "introductions": "相识请求",
+    "editRequests": "资料修改请求"
+  },
+  "member": {
+    "home": "首页",
+    "profile": "个人资料",
+    "verification": "身份验证",
+    "nominations": "您的推荐",
+    "requests": "请求",
+    "subscription": "订阅",
+    "support": "联系客服",
+    "password": "修改密码"
+  }
+}

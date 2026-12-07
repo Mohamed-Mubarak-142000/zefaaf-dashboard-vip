@@ -1,0 +1,106 @@
+{
+  "list": {
+    "title": "Clients VIP",
+    "stats": {
+      "total": {
+        "title": "Total des clients VIP",
+        "subtitle": "Tous les clients du service"
+      },
+      "active": {
+        "title": "Service actif",
+        "subtitle": "Demandes en cours"
+      },
+      "pendingIdentity": {
+        "title": "En attente de vérification d'identité",
+        "subtitle": "Vérification incomplète"
+      },
+      "searching": {
+        "title": "Recherche en cours",
+        "subtitle": "Recherche"
+      }
+    },
+    "filters": {
+      "identity": {
+        "label": "Statut d'identité",
+        "options": {
+          "all": "Tous les statuts",
+          "verified": "Vérifiée",
+          "in_review": "En cours d'examen",
+          "unverified": "Non vérifiée"
+        }
+      },
+      "service": {
+        "label": "Statut du service",
+        "options": {
+          "all": "Tous les statuts",
+          "active": "Actif",
+          "awaiting_nomination": "En attente de proposition",
+          "not_started": "Pas encore démarré"
+        }
+      },
+      "range": {
+        "label": "Plus récents"
+      }
+    },
+    "addClient": "Ajouter un client manuellement",
+    "columns": {
+      "name": "Nom d'utilisateur",
+      "contact": "Contact",
+      "country": "Pays",
+      "identity": "Identité",
+      "service": "Service",
+      "createdAt": "Créé le",
+      "actions": "Actions"
+    },
+    "empty": {
+      "noResults": "Aucun résultat pour « {query} ».",
+      "noClients": "Aucun client pour le moment."
+    }
+  },
+  "search": {
+    "placeholder": "Rechercher des clients"
+  },
+  "addDialog": {
+    "title": "Ajouter un client VIP manuellement",
+    "notice": "Permet d'ajouter un client contacté auparavant via WhatsApp et ayant déjà payé le service — aucun code d'agent local n'est requis. Un compte lui sera créé et ses identifiants de connexion seront envoyés à son adresse e-mail.",
+    "fields": {
+      "name": {
+        "label": "Nom complet",
+        "placeholder": "Saisissez le nom complet"
+      },
+      "email": {
+        "label": "E-mail",
+        "placeholder": "Saisissez l'adresse e-mail"
+      },
+      "dialCode": {
+        "label": "Indicatif"
+      },
+      "phone": {
+        "label": "Téléphone",
+        "placeholder": "Saisissez le numéro de téléphone"
+      },
+      "gender": {
+        "label": "Sexe"
+      },
+      "country": {
+        "label": "Pays"
+      },
+      "nationality": {
+        "label": "Nationalité"
+      },
+      "serviceStartAt": {
+        "label": "Date de début du service",
+        "hint": "La date réelle du paiement via WhatsApp — le service dure trois mois à compter de cette date.",
+        "placeholder": "Saisissez la date de début du service"
+      }
+    },
+    "submit": "Créer le compte et envoyer les identifiants"
+  },
+  "toasts": {
+    "clientCreated": "Compte créé et identifiants envoyés",
+    "profileSaved": "Profil enregistré",
+    "documentsUploaded": "Photos téléversées et identité vérifiée",
+    "preferencesSaved": "Informations et préférences enregistrées",
+    "matchesReviewed": "{decision, select, accepted {Acceptation} other {Refus}} : {count, plural, =1 {un candidat} other {{countLabel} candidats}}"
+  }
+}

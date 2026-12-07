@@ -1,0 +1,50 @@
+{
+  "gender": {
+    "female": "Žensko",
+    "male": "Muško"
+  },
+  "governorate": {
+    "cairo": "Kairo",
+    "giza": "Giza",
+    "alex": "Aleksandrija",
+    "riyadh": "Rijad",
+    "jeddah": "Džeda"
+  },
+  "reviewStatus": {
+    "accepted": "Prihvaćeno",
+    "pending": "Na čekanju",
+    "rejected": "Odbijeno"
+  },
+  "requestSource": {
+    "smart": "Pametni brak",
+    "web": "Zahtjev za brak (web)",
+    "app": "Korisnik aplikacije"
+  },
+  "dateRange": {
+    "all": "Sve",
+    "today": "Danas",
+    "week": "Posljednjih 7 dana",
+    "month": "Posljednjih 30 dana"
+  },
+  "identityStatus": {
+    "verified": "Verifikovan",
+    "in_review": "U pregledu",
+    "unverified": "Nije verifikovan"
+  },
+  "serviceStatus": {
+    "active": "Aktivna",
+    "awaiting_nomination": "Čeka prijedlog",
+    "not_started": "Usluga još nije počela"
+  },
+  "identitySlot": {
+    "id_front": "Lična karta (prednja strana)",
+    "id_back": "Lična karta (zadnja strana)",
+    "photo_1": "Lična fotografija 1",
+    "photo_2": "Lična fotografija 2"
+  },
+  "photoVisibility": {
+    "shown": "Fotografija vidljiva",
+    "hidden": "Fotografija skrivena",
+    "unset": "Vidljivost fotografije nije određena"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "comingSoon": {
+    "fallbackTitle": "Coming soon",
+    "message": "This section is under development and will be available soon."
+  },
+  "home": {
+    "welcome": "Welcome back",
+    "intro": "This is your main dashboard. You can follow your account and your nominations from here.",
+    "verify": {
+      "title": "One last step before viewing your nominations",
+      "body": "To see the nominations our team has selected for you, you first need to verify your identity. It is a quick, confidential step that helps keep you and every member of the platform safe.",
+      "documentsMissing": "Your identity has not been verified yet. Please send your photos now so our team can start reviewing them.",
+      "action": "Verify your identity now"
+    },
+    "tiles": {
+      "nominations": "Total nominations",
+      "identity": "Identity verification status",
+      "service": "Service status",
+      "serviceNotStarted": "Not started yet"
+    }
+  },
+  "subscription": {
+    "notStarted": {
+      "title": "Your service has not started yet",
+      "body": "Your service period (three full months) starts as soon as you receive your first nomination approved by the support team. The time spent verifying your identity and searching for the best candidates does not count toward your service period."
+    },
+    "serviceStatus": "Service status: {status}"
+  },
+  "photoConsent": {
+    "question": "Do you agree to show your profile photo to male candidates?",
+    "body": "Profiles with a photo earn more trust and interest from candidates, which increases the chances of acceptance and of getting replies. Choose what suits you.",
+    "accept": "Yes, I agree to show my photo",
+    "decline": "No, I prefer to hide my photo",
+    "saved": "Your choice has been saved"
+  }
+}

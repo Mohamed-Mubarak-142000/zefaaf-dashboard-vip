@@ -1,0 +1,72 @@
+{
+  "title": "د معلوماتو د سمون غوښتنې",
+  "empty": "په دې کټګورۍ کې هېڅ غوښتنه نشته.",
+  "tabs": {
+    "label": "د غوښتنو حالت",
+    "pending": "پاتې",
+    "accepted": "منل شوې",
+    "rejected": "رد شوې"
+  },
+  "kind": {
+    "profile": "د شخصي معلوماتو سمون",
+    "identity_photos": "د پېژندنې د انځورونو سمون"
+  },
+  "status": {
+    "pending": "د کتنې لاندې"
+  },
+  "columns": {
+    "name": "نوم",
+    "email": "برېښنالیک",
+    "kind": "د غوښتنې ډول",
+    "createdAt": "د غوښتنې نېټه",
+    "status": "حالت",
+    "actions": "کړنې"
+  },
+  "dialog": {
+    "title": "د سمون د غوښتنې جزئیات",
+    "kindTitle": {
+      "profile": "د پروفایل د سمون غوښتنه",
+      "identity_photos": "د پېژندنې د انځورونو د سمون غوښتنه"
+    },
+    "info": {
+      "status": "د غوښتنې حالت",
+      "createdAt": "د غوښتنې نېټه",
+      "decidedBy": "پرېکړه کوونکی",
+      "decidedAt": "د پرېکړې نېټه"
+    },
+    "changesTitle": "سمون",
+    "changes": {
+      "field": "ځای",
+      "previous": "پخواني معلومات",
+      "next": "نوي معلومات",
+      "actions": "کړنې"
+    },
+    "identityPhoto": "د پېژندنې انځور",
+    "previousIdentityPhoto": "پخوانی د پېژندنې انځور",
+    "newIdentityPhoto": "نوی د پېژندنې انځور",
+    "save": "خوندي کول"
+  },
+  "fields": {
+    "age": "عمر",
+    "job": "دنده"
+  },
+  "decision": {
+    "accept": "منل",
+    "reject": "ردول",
+    "accepted": "ومنل شو",
+    "rejected": "رد شو",
+    "acceptItem": "{label} منل",
+    "rejectItem": "{label} ردول",
+    "undoItem": "د {label} پرېکړه بېرته اخیستل"
+  },
+  "rejectDialog": {
+    "title": "د سمون غوښتنه ردول",
+    "description": "مهرباني وکړئ د سمون د ردولو لامل روښانه کړئ، کاروونکي ته به له دې لامل څخه خبر ورکړل شي.",
+    "reasonLabel": "د ردولو لامل",
+    "reasonPlaceholder": "د ردولو لامل دلته ولیکئ...",
+    "submit": "لېږل"
+  },
+  "toast": {
+    "saved": "د سمون د غوښتنې پرېکړه خوندي شوه"
+  }
+}

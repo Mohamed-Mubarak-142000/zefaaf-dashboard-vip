@@ -1,0 +1,36 @@
+{
+  "comingSoon": {
+    "fallbackTitle": "Tez kunda",
+    "message": "Bu boʻlim ishlab chiqilmoqda va tez orada mavjud boʻladi."
+  },
+  "home": {
+    "welcome": "Xush kelibsiz",
+    "intro": "Bu sizning asosiy boshqaruv panelingiz. Hisobingiz va tavsiyalaringizni shu yerdan kuzatib borishingiz mumkin.",
+    "verify": {
+      "title": "Tavsiyalaringizni koʻrishdan oldin soʻnggi qadam",
+      "body": "Jamoamiz siz uchun tanlagan tavsiyalarni koʻrish uchun avval shaxsingizni tasdiqlashingiz kerak. Bu sizning va platformaning barcha aʼzolari xavfsizligini taʼminlashga yordam beradigan tezkor va maxfiy qadam.",
+      "documentsMissing": "Shaxsingiz hali tasdiqlanmagan. Jamoamiz koʻrib chiqishni boshlashi uchun suratlaringizni hoziroq yuboring.",
+      "action": "Shaxsingizni hozir tasdiqlang"
+    },
+    "tiles": {
+      "nominations": "Jami tavsiyalar",
+      "identity": "Shaxsni tasdiqlash holati",
+      "service": "Xizmat holati",
+      "serviceNotStarted": "Hali boshlanmagan"
+    }
+  },
+  "subscription": {
+    "notStarted": {
+      "title": "Xizmatingiz hali boshlanmagan",
+      "body": "Xizmat muddatingiz (toʻliq uch oy) qoʻllab-quvvatlash jamoasi tasdiqlagan birinchi tavsiyani olishingiz bilan boshlanadi. Shaxsni tasdiqlash va eng munosib nomzodlarni qidirishga ketgan vaqt xizmat muddatingizga kiritilmaydi."
+    },
+    "serviceStatus": "Xizmat holati: {status}"
+  },
+  "photoConsent": {
+    "question": "Profil suratingizni erkak nomzodlarga koʻrsatishga rozimisiz?",
+    "body": "Suratli profillar nomzodlarning koʻproq ishonchi va qiziqishini qozonadi, bu esa qabul qilinish va javob olish imkoniyatini oshiradi. Oʻzingizga mosini tanlang.",
+    "accept": "Ha, suratimni koʻrsatishga roziman",
+    "decline": "Yoʻq, suratimni yashirishni afzal koʻraman",
+    "saved": "Tanlovingiz saqlandi"
+  }
+}

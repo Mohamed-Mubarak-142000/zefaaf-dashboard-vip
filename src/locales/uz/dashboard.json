@@ -1,0 +1,35 @@
+{
+  "title": "Bosh sahifa",
+  "stats": {
+    "totalVip": {
+      "title": "Jami VIP mijozlar",
+      "subtitle": "Xizmatning barcha mijozlari"
+    },
+    "activeService": {
+      "title": "Faol xizmat",
+      "subtitle": "Jarayondagi soʻrovlar"
+    },
+    "pendingIdentity": {
+      "title": "Shaxs tasdigʻini kutayotganlar",
+      "subtitle": "Tasdiqlash yakunlanmagan"
+    },
+    "pendingNominations": {
+      "title": "Kutilayotgan tavsiyalar",
+      "subtitle": "Koʻrib chiqish kutilmoqda"
+    },
+    "pendingIntroductions": {
+      "title": "Kutilayotgan tanishuv soʻrovlari",
+      "subtitle": "Javob kutilmoqda"
+    }
+  },
+  "awaitingReview": {
+    "title": "Tavsiyalar koʻrib chiqilishini kutayotgan mijozlar",
+    "bestMatch": "Eng yaxshi moslik: {match}",
+    "empty": "Koʻrib chiqishni kutayotgan mijozlar yoʻq."
+  },
+  "pendingIntroductions": {
+    "title": "Koʻrib chiqishni kutayotgan tanishuv soʻrovlari",
+    "meta": "{candidate} · {time}",
+    "empty": "Kutilayotgan tanishuv soʻrovlari yoʻq."
+  }
+}

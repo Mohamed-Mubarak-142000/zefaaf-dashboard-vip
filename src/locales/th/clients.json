@@ -1,0 +1,106 @@
+{
+  "list": {
+    "title": "ลูกค้า VIP",
+    "stats": {
+      "total": {
+        "title": "ลูกค้า VIP ทั้งหมด",
+        "subtitle": "ลูกค้าบริการทั้งหมด"
+      },
+      "active": {
+        "title": "บริการที่ใช้งานอยู่",
+        "subtitle": "คำขอที่กำลังติดตาม"
+      },
+      "pendingIdentity": {
+        "title": "รอการยืนยันตัวตน",
+        "subtitle": "ยืนยันไม่สมบูรณ์"
+      },
+      "searching": {
+        "title": "การค้นหาที่กำลังดำเนินการ",
+        "subtitle": "กำลังค้นหา"
+      }
+    },
+    "filters": {
+      "identity": {
+        "label": "สถานะตัวตน",
+        "options": {
+          "all": "ทุกสถานะ",
+          "verified": "ยืนยันแล้ว",
+          "in_review": "กำลังตรวจสอบ",
+          "unverified": "ยังไม่ยืนยัน"
+        }
+      },
+      "service": {
+        "label": "สถานะบริการ",
+        "options": {
+          "all": "ทุกสถานะ",
+          "active": "ใช้งานอยู่",
+          "awaiting_nomination": "รอการเสนอชื่อ",
+          "not_started": "ยังไม่เริ่ม"
+        }
+      },
+      "range": {
+        "label": "ล่าสุด"
+      }
+    },
+    "addClient": "เพิ่มลูกค้าด้วยตนเอง",
+    "columns": {
+      "name": "ชื่อผู้ใช้",
+      "contact": "การติดต่อ",
+      "country": "ประเทศ",
+      "identity": "ตัวตน",
+      "service": "บริการ",
+      "createdAt": "วันที่สร้าง",
+      "actions": "การดำเนินการ"
+    },
+    "empty": {
+      "noResults": "ไม่พบผลลัพธ์สำหรับ \"{query}\"",
+      "noClients": "ยังไม่มีลูกค้า"
+    }
+  },
+  "search": {
+    "placeholder": "ค้นหาลูกค้าที่นี่"
+  },
+  "addDialog": {
+    "title": "เพิ่มลูกค้า VIP ด้วยตนเอง",
+    "notice": "ใช้สำหรับเพิ่มลูกค้าที่เคยติดต่อผ่าน WhatsApp และชำระค่าบริการแล้ว — ไม่ต้องใช้รหัสตัวแทนท้องถิ่น ระบบจะสร้างบัญชีให้และส่งข้อมูลเข้าสู่ระบบไปยังอีเมลของลูกค้า",
+    "fields": {
+      "name": {
+        "label": "ชื่อ-นามสกุล",
+        "placeholder": "กรอกชื่อ-นามสกุล"
+      },
+      "email": {
+        "label": "อีเมล",
+        "placeholder": "กรอกที่อยู่อีเมล"
+      },
+      "dialCode": {
+        "label": "รหัสโทรศัพท์ประเทศ"
+      },
+      "phone": {
+        "label": "โทรศัพท์",
+        "placeholder": "กรอกหมายเลขโทรศัพท์"
+      },
+      "gender": {
+        "label": "เพศ"
+      },
+      "country": {
+        "label": "ประเทศ"
+      },
+      "nationality": {
+        "label": "สัญชาติ"
+      },
+      "serviceStartAt": {
+        "label": "วันที่เริ่มบริการ",
+        "hint": "วันที่ชำระเงินจริงผ่าน WhatsApp — ระยะเวลาบริการคือสามเดือนนับจากวันนี้",
+        "placeholder": "กรอกวันที่เริ่มบริการ"
+      }
+    },
+    "submit": "สร้างบัญชีและส่งข้อมูลเข้าสู่ระบบ"
+  },
+  "toasts": {
+    "clientCreated": "สร้างบัญชีและส่งข้อมูลเข้าสู่ระบบแล้ว",
+    "profileSaved": "บันทึกโปรไฟล์แล้ว",
+    "documentsUploaded": "อัปโหลดรูปภาพและยืนยันตัวตนแล้ว",
+    "preferencesSaved": "บันทึกข้อมูลและความต้องการแล้ว",
+    "matchesReviewed": "{decision, select, accepted {ยอมรับ} other {ปฏิเสธ}}{count, plural, =1 {ผู้สมัคร} other {ผู้สมัคร {countLabel} คน}}แล้ว"
+  }
+}

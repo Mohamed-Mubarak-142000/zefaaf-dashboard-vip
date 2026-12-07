@@ -1,0 +1,72 @@
+{
+  "title": "Pedidos de alteração de dados",
+  "empty": "Não há pedidos nesta categoria.",
+  "tabs": {
+    "label": "Status dos pedidos",
+    "pending": "Pendentes",
+    "accepted": "Aceitos",
+    "rejected": "Rejeitados"
+  },
+  "kind": {
+    "profile": "Alteração de dados pessoais",
+    "identity_photos": "Alteração de fotos de identidade"
+  },
+  "status": {
+    "pending": "Em análise"
+  },
+  "columns": {
+    "name": "Nome",
+    "email": "E-mail",
+    "kind": "Tipo de pedido",
+    "createdAt": "Data do pedido",
+    "status": "Status",
+    "actions": "Ações"
+  },
+  "dialog": {
+    "title": "Detalhes do pedido de alteração",
+    "kindTitle": {
+      "profile": "Pedido de alteração do perfil",
+      "identity_photos": "Pedido de alteração das fotos de identidade"
+    },
+    "info": {
+      "status": "Status do pedido",
+      "createdAt": "Data do pedido",
+      "decidedBy": "Decidido por",
+      "decidedAt": "Data da decisão"
+    },
+    "changesTitle": "Alterações",
+    "changes": {
+      "field": "Campo",
+      "previous": "Valor anterior",
+      "next": "Novo valor",
+      "actions": "Ações"
+    },
+    "identityPhoto": "Foto de identidade",
+    "previousIdentityPhoto": "Foto de identidade anterior",
+    "newIdentityPhoto": "Nova foto de identidade",
+    "save": "Salvar"
+  },
+  "fields": {
+    "age": "Idade",
+    "job": "Profissão"
+  },
+  "decision": {
+    "accept": "Aceitar",
+    "reject": "Rejeitar",
+    "accepted": "Aceito",
+    "rejected": "Rejeitado",
+    "acceptItem": "Aceitar {label}",
+    "rejectItem": "Rejeitar {label}",
+    "undoItem": "Desfazer decisão sobre {label}"
+  },
+  "rejectDialog": {
+    "title": "Rejeitar pedido de alteração",
+    "description": "Explique o motivo da rejeição da alteração. O usuário será notificado do motivo.",
+    "reasonLabel": "Motivo da rejeição",
+    "reasonPlaceholder": "Escreva o motivo da rejeição aqui...",
+    "submit": "Enviar"
+  },
+  "toast": {
+    "saved": "Decisão sobre o pedido de alteração salva"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "comingSoon": {
+    "fallbackTitle": "Bientôt disponible",
+    "message": "Cette section est en cours de développement et sera bientôt disponible."
+  },
+  "home": {
+    "welcome": "Bon retour",
+    "intro": "Voici votre tableau de bord principal. Vous pouvez y suivre votre compte et vos propositions.",
+    "verify": {
+      "title": "Une dernière étape avant de voir vos propositions",
+      "body": "Pour consulter les propositions que notre équipe a sélectionnées pour vous, vous devez d'abord vérifier votre identité. C'est une étape rapide et confidentielle qui contribue à votre sécurité et à celle de tous les membres de la plateforme.",
+      "documentsMissing": "Votre identité n'a pas encore été vérifiée. Veuillez envoyer vos photos dès maintenant afin que notre équipe puisse commencer à les examiner.",
+      "action": "Vérifier mon identité"
+    },
+    "tiles": {
+      "nominations": "Total des propositions",
+      "identity": "Statut de la vérification d'identité",
+      "service": "Statut du service",
+      "serviceNotStarted": "Pas encore démarré"
+    }
+  },
+  "subscription": {
+    "notStarted": {
+      "title": "Votre service n'a pas encore commencé",
+      "body": "Votre période de service (trois mois complets) commence dès que vous recevez votre première proposition validée par l'équipe de support. Le temps consacré à la vérification de votre identité et à la recherche des meilleurs candidats n'est pas décompté de votre période de service."
+    },
+    "serviceStatus": "Statut du service : {status}"
+  },
+  "photoConsent": {
+    "question": "Acceptez-vous d'afficher votre photo de profil aux candidats masculins ?",
+    "body": "Les profils avec photo inspirent davantage confiance et intérêt aux candidats, ce qui augmente les chances d'acceptation et de réponses. Choisissez ce qui vous convient.",
+    "accept": "Oui, j'accepte d'afficher ma photo",
+    "decline": "Non, je préfère masquer ma photo",
+    "saved": "Votre choix a été enregistré"
+  }
+}

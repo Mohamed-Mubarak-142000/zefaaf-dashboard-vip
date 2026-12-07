@@ -1,0 +1,151 @@
+{
+  "title": "Dettagli cliente",
+  "viewAsClient": "Visualizza come account cliente",
+  "notFound": "Impossibile trovare questo cliente.",
+  "tabs": {
+    "profile": "Profilo e identità",
+    "preferences": "Dati e preferenze",
+    "search": "Ricerca candidati",
+    "matches": "Corrispondenze",
+    "sent": "Proposte inviate"
+  },
+  "header": {
+    "showPassword": "Mostra password",
+    "copyEmail": "Copia e-mail",
+    "emailCopied": "E-mail copiata",
+    "documents": {
+      "submitted": "Documenti inviati",
+      "notSubmitted": "Documenti non inviati"
+    }
+  },
+  "credentials": {
+    "title": "Credenziali di accesso",
+    "email": "E-mail",
+    "password": "Password"
+  },
+  "identity": {
+    "title": "Verifica dell'identità",
+    "description": "Se il cliente ha inviato le sue foto tramite WhatsApp, è possibile caricarle qui per suo conto — l'identità risulterà verificata subito dopo il caricamento.",
+    "formats": "Formati supportati: JPG, PNG e WEBP, fino a {max} MB per immagine.",
+    "submit": "Carica e verifica identità"
+  },
+  "profile": {
+    "title": "Profilo",
+    "sections": {
+      "contact": "Recapiti",
+      "location": "Posizione e sesso",
+      "service": "Periodo del servizio"
+    },
+    "fields": {
+      "name": "Nome completo",
+      "email": "E-mail",
+      "dialCode": "Prefisso",
+      "phone": "Telefono",
+      "gender": "Sesso",
+      "country": "Paese",
+      "nationality": "Nazionalità",
+      "governorate": "Governatorato",
+      "serviceStartAt": "Data di inizio del servizio",
+      "serviceEndAt": "Data di fine del servizio"
+    },
+    "submit": "Salva profilo"
+  },
+  "preferences": {
+    "account": {
+      "title": "Dati del titolare dell'account",
+      "description": "Descrive il titolare dell'account VIP ({gender})."
+    },
+    "partner": {
+      "title": "Preferenze sul partner",
+      "description": "Ciò che il titolare dell'account cerca in un partner di vita — lasciare vuoto un campo per ignorare quel filtro."
+    },
+    "submit": "Salva dati e preferenze"
+  },
+  "search": {
+    "title": "Cerca candidati",
+    "description": "Cerca nuovi candidati sulla piattaforma in base alle preferenze sul partner salvate sopra. I candidati già revisionati non verranno mostrati di nuovo. La ricerca viene eseguita in background in blocchi di 20 candidati — i risultati compariranno automaticamente al termine.",
+    "lastRunLabel": "Ultima ricerca",
+    "lastRun": "Ultima ricerca ({engine})",
+    "scanned": "{count, plural, one {{countLabel} candidato analizzato} other {{countLabel} candidati analizzati}}",
+    "found": "{count, plural, one {{countLabel} corrispondenza trovata} other {{countLabel} corrispondenze trovate}}",
+    "engines": {
+      "ai": "IA",
+      "system": "Algoritmo di sistema"
+    },
+    "systemHint": "Usa l'algoritmo di sistema se il servizio di IA non è raggiungibile (ad esempio lavorando in locale senza internet). Confronta le preferenze salvate direttamente con il database, senza alcun servizio esterno.",
+    "runAi": "Cerca con l'IA",
+    "runSystem": "Cerca con l'algoritmo di sistema",
+    "progress": {
+      "title": "Ricerca in corso",
+      "doneTitle": "Ricerca completata",
+      "starting": "Avvio della ricerca",
+      "doneSummary": "{found, plural, one {Ricerca completata — {foundLabel} corrispondenza trovata} other {Ricerca completata — {foundLabel} corrispondenze trovate}}",
+      "runningSummary": "{scanned, plural, one {{scannedLabel} candidato analizzato} other {{scannedLabel} candidati analizzati}} — {found, plural, one {{foundLabel} corrispondenza trovata} other {{foundLabel} corrispondenze trovate}}",
+      "showResults": "Visualizza risultati",
+      "stopAndShow": "Interrompi e visualizza i risultati attuali"
+    }
+  },
+  "matches": {
+    "title": "Corrispondenze",
+    "summary": "{count, plural, one {{countLabel} candidato, ordinato per compatibilità — i migliori 20 per pagina.} other {{countLabel} candidati, ordinati per compatibilità — i migliori 20 per pagina.}}",
+    "cannotSend": {
+      "title": "Non è ancora possibile inviare e-mail di proposta a questo cliente",
+      "description": "L'invio sarà attivato quando il cliente avrà scelto se mostrare la propria foto."
+    },
+    "statusFilter": "Filtra per stato",
+    "status": {
+      "all": "Tutti",
+      "pending": "In revisione",
+      "accepted": "Accettato",
+      "rejected": "Rifiutato"
+    },
+    "searchPlaceholder": "Cerca per nome del candidato",
+    "source": "Origine",
+    "allSources": "Tutte le origini",
+    "submitSearch": "Cerca",
+    "selectAll": "Seleziona tutto",
+    "bulk": {
+      "label": "Azioni di gruppo",
+      "clear": "Annulla selezione",
+      "reject": "Rifiuta selezionati ({count})",
+      "accept": "Accetta selezionati ({count})"
+    },
+    "empty": "Nessuna corrispondenza in questa categoria.",
+    "columns": {
+      "name": "Nome",
+      "score": "Compatibilità",
+      "source": "Tipo di richiesta",
+      "date": "Data",
+      "status": "Stato",
+      "actions": "Azioni"
+    },
+    "selectRow": "Seleziona {name}",
+    "viewProfile": "Visualizza profilo",
+    "reject": "Rifiuta",
+    "accept": "Accetta",
+    "profileDialog": {
+      "title": "Profilo del candidato"
+    }
+  },
+  "sent": {
+    "columns": {
+      "candidateName": "Nome del candidato",
+      "userType": "Tipo di utente",
+      "sentAt": "Inviato il",
+      "method": "Metodo di invio",
+      "membership": "Tipo di iscrizione",
+      "role": "Ruolo dell'utente",
+      "actions": "Azioni"
+    },
+    "method": {
+      "vipSearch": "Ricerca VIP"
+    },
+    "membership": {
+      "vipMember": "Membro VIP"
+    },
+    "role": {
+      "candidate": "Candidato"
+    },
+    "empty": "Nessuna proposta è stata ancora inviata a questo cliente."
+  }
+}

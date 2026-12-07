@@ -1,0 +1,30 @@
+{
+  "title": "پیشنهادهای در انتظار",
+  "stats": {
+    "clientsAwaiting": {
+      "title": "مشتریان VIP در انتظار بررسی",
+      "subtitle": "همهٔ مشتریان خدمت"
+    },
+    "totalPending": {
+      "title": "کل کاندیداهای در انتظار",
+      "subtitle": "همهٔ مشتریان خدمت"
+    },
+    "averagePerClient": {
+      "title": "میانگین برای هر مشتری",
+      "subtitle": "همهٔ مشتریان خدمت"
+    }
+  },
+  "sort": {
+    "label": "مرتب‌سازی بر اساس",
+    "count": "تعداد کاندیداهای در انتظار",
+    "oldest": "قدیمی‌ترین پیشنهاد در انتظار",
+    "match": "بهترین تطابق"
+  },
+  "empty": "هیچ پیشنهاد در انتظاری وجود ندارد.",
+  "card": {
+    "pendingCount": "{count, plural, one {{countLabel} کاندیدا در انتظار} other {{countLabel} کاندیدا در انتظار}}",
+    "oldestPending": "قدیمی‌ترین پیشنهاد در انتظار: {time}",
+    "bestMatch": "بهترین تطابق: {match}",
+    "review": "بررسی پیشنهادهای {name}"
+  }
+}

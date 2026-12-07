@@ -1,0 +1,151 @@
+{
+  "title": "Mga detalye ng kliyente",
+  "viewAsClient": "Tingnan bilang account ng kliyente",
+  "notFound": "Hindi mahanap ang kliyenteng ito.",
+  "tabs": {
+    "profile": "Profile at pagkakakilanlan",
+    "preferences": "Mga detalye at kagustuhan",
+    "search": "Paghahanap ng kandidato",
+    "matches": "Mga resulta ng pagtutugma",
+    "sent": "Mga naipadalang nominasyon"
+  },
+  "header": {
+    "showPassword": "Ipakita ang password",
+    "copyEmail": "Kopyahin ang email",
+    "emailCopied": "Nakopya ang email",
+    "documents": {
+      "submitted": "Naisumite na",
+      "notSubmitted": "Hindi pa naisumite"
+    }
+  },
+  "credentials": {
+    "title": "Mga detalye sa pag-login",
+    "email": "Email",
+    "password": "Password"
+  },
+  "identity": {
+    "title": "Beripikasyon ng pagkakakilanlan",
+    "description": "Kung ipinadala ng kliyente ang kanyang mga larawan sa WhatsApp, maaari mo itong i-upload dito para sa kanya — ituturing na na-verify ang pagkakakilanlan agad pagkatapos ng pag-upload.",
+    "formats": "Mga suportadong format: JPG, PNG at WEBP, hanggang {max} MB bawat larawan.",
+    "submit": "I-upload at i-verify ang pagkakakilanlan"
+  },
+  "profile": {
+    "title": "Profile",
+    "sections": {
+      "contact": "Mga detalye ng contact",
+      "location": "Lokasyon at kasarian",
+      "service": "Panahon ng serbisyo"
+    },
+    "fields": {
+      "name": "Buong pangalan",
+      "email": "Email",
+      "dialCode": "Dial code",
+      "phone": "Telepono",
+      "gender": "Kasarian",
+      "country": "Bansa",
+      "nationality": "Nasyonalidad",
+      "governorate": "Lalawigan",
+      "serviceStartAt": "Petsa ng pagsisimula ng serbisyo",
+      "serviceEndAt": "Petsa ng pagtatapos ng serbisyo"
+    },
+    "submit": "I-save ang profile"
+  },
+  "preferences": {
+    "account": {
+      "title": "Mga detalye ng may-ari ng account",
+      "description": "Inilalarawan ang mismong may-ari ng VIP account ({gender})."
+    },
+    "partner": {
+      "title": "Mga kagustuhan sa partner",
+      "description": "Ang hinahanap ng may-ari ng account sa magiging asawa — iwanang blangko ang anumang field para laktawan ang filter na iyon."
+    },
+    "submit": "I-save ang mga detalye at kagustuhan"
+  },
+  "search": {
+    "title": "Maghanap ng mga kandidato",
+    "description": "Maghanap ng mga bagong kandidato sa platform batay sa mga kagustuhan sa partner na naka-save sa itaas. Hindi na muling lalabas ang mga kandidatong nasuri na. Tumatakbo ang paghahanap sa background nang tig-20 kandidato kada batch — awtomatikong lalabas ang mga resulta kapag tapos na.",
+    "lastRunLabel": "Huling paghahanap",
+    "lastRun": "Huling paghahanap ({engine})",
+    "scanned": "{count, plural, one {Na-scan ang {countLabel} kandidato} other {Na-scan ang {countLabel} na kandidato}}",
+    "found": "{count, plural, one {May nahanap na {countLabel} tugma} other {May nahanap na {countLabel} na tugma}}",
+    "engines": {
+      "ai": "AI",
+      "system": "Algorithm ng system"
+    },
+    "systemHint": "Gamitin ang algorithm ng system kung hindi maabot ang AI service (halimbawa, kapag nagtatrabaho nang lokal nang walang internet). Direkta nitong itinutugma ang mga naka-save na kagustuhan sa database nang walang anumang external na serbisyo.",
+    "runAi": "Maghanap gamit ang AI",
+    "runSystem": "Maghanap gamit ang algorithm ng system",
+    "progress": {
+      "title": "Naghahanap",
+      "doneTitle": "Tapos na ang paghahanap",
+      "starting": "Sinisimulan ang paghahanap",
+      "doneSummary": "{found, plural, one {Tapos na ang paghahanap — may nahanap na {foundLabel} tugma} other {Tapos na ang paghahanap — may nahanap na {foundLabel} na tugma}}",
+      "runningSummary": "{scanned, plural, one {Na-scan ang {scannedLabel} kandidato} other {Na-scan ang {scannedLabel} na kandidato}} — {found, plural, one {may nahanap na {foundLabel} tugma} other {may nahanap na {foundLabel} na tugma}}",
+      "showResults": "Tingnan ang mga resulta",
+      "stopAndShow": "Ihinto ang paghahanap at tingnan ang kasalukuyang resulta"
+    }
+  },
+  "matches": {
+    "title": "Mga resulta ng pagtutugma",
+    "summary": "{count, plural, one {{countLabel} kandidato, nakaayos ayon sa match score — nangungunang 20 bawat pahina.} other {{countLabel} na kandidato, nakaayos ayon sa match score — nangungunang 20 bawat pahina.}}",
+    "cannotSend": {
+      "title": "Hindi pa maaaring magpadala ng mga email ng nominasyon sa kliyenteng ito",
+      "description": "Naghihintay na pumili ang kliyente kung ipapakita ang kanyang larawan bago paganahin ang pagpapadala."
+    },
+    "statusFilter": "I-filter ayon sa status",
+    "status": {
+      "all": "Lahat",
+      "pending": "Sinusuri",
+      "accepted": "Tinanggap",
+      "rejected": "Tinanggihan"
+    },
+    "searchPlaceholder": "Maghanap ayon sa pangalan ng kandidato",
+    "source": "Pinagmulan",
+    "allSources": "Lahat ng pinagmulan",
+    "submitSearch": "Maghanap",
+    "selectAll": "Piliin lahat",
+    "bulk": {
+      "label": "Maramihang aksyon",
+      "clear": "I-clear ang pinili",
+      "reject": "Tanggihan ang pinili ({count})",
+      "accept": "Tanggapin ang pinili ({count})"
+    },
+    "empty": "Walang resulta ng pagtutugma sa kategoryang ito.",
+    "columns": {
+      "name": "Pangalan",
+      "score": "Match score",
+      "source": "Uri ng kahilingan",
+      "date": "Petsa",
+      "status": "Status",
+      "actions": "Mga aksyon"
+    },
+    "selectRow": "Piliin si {name}",
+    "viewProfile": "Tingnan ang profile",
+    "reject": "Tanggihan",
+    "accept": "Tanggapin",
+    "profileDialog": {
+      "title": "Profile ng kandidato"
+    }
+  },
+  "sent": {
+    "columns": {
+      "candidateName": "Pangalan ng kandidato",
+      "userType": "Uri ng user",
+      "sentAt": "Petsa ng pagpapadala",
+      "method": "Paraan ng pagpapadala",
+      "membership": "Uri ng membership",
+      "role": "Tungkulin ng user",
+      "actions": "Mga aksyon"
+    },
+    "method": {
+      "vipSearch": "VIP na paghahanap"
+    },
+    "membership": {
+      "vipMember": "VIP member"
+    },
+    "role": {
+      "candidate": "Kandidato"
+    },
+    "empty": "Wala pang naipadalang nominasyon sa kliyenteng ito."
+  }
+}

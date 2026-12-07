@@ -1,0 +1,25 @@
+{
+  "menu": "メニュー",
+  "expand": "メニューを展開",
+  "collapse": "メニューを折りたたむ",
+  "signOut": "ログアウト",
+  "lockedHint": "本人確認の完了後に利用できます",
+  "attention": "対応が必要",
+  "support": {
+    "home": "ホーム",
+    "clients": "VIP クライアント",
+    "nominations": "保留中の推薦",
+    "introductions": "紹介リクエスト",
+    "editRequests": "情報変更リクエスト"
+  },
+  "member": {
+    "home": "ホーム",
+    "profile": "プロフィール",
+    "verification": "本人確認",
+    "nominations": "あなたへの推薦",
+    "requests": "リクエスト",
+    "subscription": "サブスクリプション",
+    "support": "サポートに連絡",
+    "password": "パスワード変更"
+  }
+}

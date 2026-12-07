@@ -70,6 +70,33 @@ src/
   avoid raw hex values in components.
 - **The UI is RTL-first.** Use logical utilities (`ms-`, `pe-`, `start-`, `end-`), never `left`/`right`.
 
+## Languages
+
+The dashboard ships the same 33 languages as the Zefaaf website (`src/shared/i18n/config.ts`), with
+`use-intl` (next-intl's core) and ICU messages.
+
+- Messages: `src/locales/<locale>/<namespace>.json`, one file per feature. **Arabic is the source of
+  truth** and types every key; English is the fallback for missing keys.
+- Arabic, Persian, Urdu and Pashto render right-to-left; the rest left-to-right. Use logical Tailwind
+  utilities and `<Icon mirrored>` for direction-bearing icons.
+- Dates, numbers and percentages: `useFormat()`. Countries: `useLookups().countryName` (from `Intl`).
+- Brand: "زفاف" in Arabic only, "Zefaaf" everywhere else (enforced by `messages.test.ts`).
+- `?lang=xx` opens the app in a language; the choice is remembered.
+
+Adding a string: add it to `src/locales/ar/<ns>.json`, then to every other locale —
+`pnpm test` fails until all 33 have the key with the same ICU arguments.
+
+## Loading states
+
+Initial data loads show skeletons with the content's footprint (`Skeleton`, `LoadingRegion`,
+`StatCard loading`, `PersonRowSkeleton`, `DataTable isLoading`). Spinners are only for pending actions.
+
+## End-to-end tests
+
+`pnpm e2e` builds the app with the mock API and runs Playwright: every screen in Arabic and English
+(no console errors, correct direction), language switching, and skeletons. Screenshots for design
+review land in `e2e/__screens__/<locale>/` (run `pnpm exec playwright install chromium` once).
+
 ## Connecting the real API
 
 Set `VITE_API_URL` and `VITE_ENABLE_MOCKS=false`. The endpoint contracts the UI expects are the

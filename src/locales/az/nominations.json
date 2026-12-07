@@ -1,0 +1,30 @@
+{
+  "title": "Gözləyən təkliflər",
+  "stats": {
+    "clientsAwaiting": {
+      "title": "Yoxlama gözləyən VIP müştərilər",
+      "subtitle": "Xidmətin bütün müştəriləri"
+    },
+    "totalPending": {
+      "title": "Ümumi gözləyən namizədlər",
+      "subtitle": "Xidmətin bütün müştəriləri"
+    },
+    "averagePerClient": {
+      "title": "Müştəri başına orta",
+      "subtitle": "Xidmətin bütün müştəriləri"
+    }
+  },
+  "sort": {
+    "label": "Sıralama",
+    "count": "Gözləyən namizədlərin sayı",
+    "oldest": "Ən köhnə gözləyən təklif",
+    "match": "Ən yaxşı uyğunluq"
+  },
+  "empty": "Gözləyən təklif yoxdur.",
+  "card": {
+    "pendingCount": "{count, plural, one {{countLabel} gözləyən namizəd} other {{countLabel} gözləyən namizəd}}",
+    "oldestPending": "Ən köhnə gözləyən təklif: {time}",
+    "bestMatch": "Ən yaxşı uyğunluq: {match}",
+    "review": "{name} üçün təklifləri yoxla"
+  }
+}

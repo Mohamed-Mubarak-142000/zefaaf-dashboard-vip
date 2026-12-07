@@ -1,0 +1,35 @@
+{
+  "title": "Laman utama",
+  "stats": {
+    "totalVip": {
+      "title": "Jumlah pelanggan VIP",
+      "subtitle": "Semua pelanggan perkhidmatan"
+    },
+    "activeService": {
+      "title": "Perkhidmatan aktif",
+      "subtitle": "Permohonan sedang diuruskan"
+    },
+    "pendingIdentity": {
+      "title": "Menunggu pengesahan identiti",
+      "subtitle": "Pengesahan tidak lengkap"
+    },
+    "pendingNominations": {
+      "title": "Pencalonan belum disemak",
+      "subtitle": "Menunggu semakan"
+    },
+    "pendingIntroductions": {
+      "title": "Permohonan perkenalan belum dijawab",
+      "subtitle": "Menunggu jawapan"
+    }
+  },
+  "awaitingReview": {
+    "title": "Pelanggan yang menunggu semakan pencalonan",
+    "bestMatch": "Padanan terbaik: {match}",
+    "empty": "Tiada pelanggan yang menunggu semakan."
+  },
+  "pendingIntroductions": {
+    "title": "Permohonan perkenalan yang menunggu semakan",
+    "meta": "{candidate} · {time}",
+    "empty": "Tiada permohonan perkenalan yang belum disemak."
+  }
+}

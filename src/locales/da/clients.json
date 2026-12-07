@@ -1,0 +1,106 @@
+{
+  "list": {
+    "title": "VIP-kunder",
+    "stats": {
+      "total": {
+        "title": "VIP-kunder i alt",
+        "subtitle": "Alle servicens kunder"
+      },
+      "active": {
+        "title": "Aktiv service",
+        "subtitle": "Igangværende sager"
+      },
+      "pendingIdentity": {
+        "title": "Afventer identitetsverificering",
+        "subtitle": "Ufuldstændig verificering"
+      },
+      "searching": {
+        "title": "Søgning i gang",
+        "subtitle": "Søger"
+      }
+    },
+    "filters": {
+      "identity": {
+        "label": "Identitetsstatus",
+        "options": {
+          "all": "Alle statusser",
+          "verified": "Verificeret",
+          "in_review": "Under gennemgang",
+          "unverified": "Ikke verificeret"
+        }
+      },
+      "service": {
+        "label": "Servicestatus",
+        "options": {
+          "all": "Alle statusser",
+          "active": "Aktiv",
+          "awaiting_nomination": "Afventer nominering",
+          "not_started": "Ikke startet endnu"
+        }
+      },
+      "range": {
+        "label": "Seneste"
+      }
+    },
+    "addClient": "Tilføj kunde manuelt",
+    "columns": {
+      "name": "Brugernavn",
+      "contact": "Kontakt",
+      "country": "Land",
+      "identity": "Identitet",
+      "service": "Service",
+      "createdAt": "Oprettet",
+      "actions": "Handlinger"
+    },
+    "empty": {
+      "noResults": "Ingen resultater for \"{query}\".",
+      "noClients": "Ingen kunder endnu."
+    }
+  },
+  "search": {
+    "placeholder": "Søg efter kunder her"
+  },
+  "addDialog": {
+    "title": "Tilføj VIP-kunde manuelt",
+    "notice": "Brug dette til at tilføje en kunde, der tidligere er blevet kontaktet via WhatsApp og allerede har betalt for servicen — der kræves ingen lokal agentkode. Der oprettes en konto, og loginoplysningerne sendes til kundens e-mail.",
+    "fields": {
+      "name": {
+        "label": "Fulde navn",
+        "placeholder": "Indtast det fulde navn"
+      },
+      "email": {
+        "label": "E-mail",
+        "placeholder": "Indtast e-mailadresse"
+      },
+      "dialCode": {
+        "label": "Landekode"
+      },
+      "phone": {
+        "label": "Telefon",
+        "placeholder": "Indtast telefonnummer"
+      },
+      "gender": {
+        "label": "Køn"
+      },
+      "country": {
+        "label": "Land"
+      },
+      "nationality": {
+        "label": "Nationalitet"
+      },
+      "serviceStartAt": {
+        "label": "Servicens startdato",
+        "hint": "Den faktiske betalingsdato via WhatsApp — servicen løber i tre måneder fra denne dato.",
+        "placeholder": "Indtast servicens startdato"
+      }
+    },
+    "submit": "Opret konto og send loginoplysninger"
+  },
+  "toasts": {
+    "clientCreated": "Kontoen er oprettet, og loginoplysningerne er sendt",
+    "profileSaved": "Profilen er gemt",
+    "documentsUploaded": "Fotos uploadet og identitet verificeret",
+    "preferencesSaved": "Oplysninger og præferencer er gemt",
+    "matchesReviewed": "{decision, select, accepted {Accepterede} other {Afviste}} kandidater: {count, plural, =1 {1} one {{countLabel}} other {{countLabel}}}"
+  }
+}

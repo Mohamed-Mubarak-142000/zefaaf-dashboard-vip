@@ -1,0 +1,151 @@
+{
+  "title": "Kunduppgifter",
+  "viewAsClient": "Visa som kundkonto",
+  "notFound": "Kunden kunde inte hittas.",
+  "tabs": {
+    "profile": "Profil och identitet",
+    "preferences": "Uppgifter och preferenser",
+    "search": "Kandidatsökning",
+    "matches": "Matchningsresultat",
+    "sent": "Skickade nomineringar"
+  },
+  "header": {
+    "showPassword": "Visa lösenord",
+    "copyEmail": "Kopiera e-post",
+    "emailCopied": "E-postadressen har kopierats",
+    "documents": {
+      "submitted": "Inskickade",
+      "notSubmitted": "Inte inskickade"
+    }
+  },
+  "credentials": {
+    "title": "Inloggningsuppgifter",
+    "email": "E-post",
+    "password": "Lösenord"
+  },
+  "identity": {
+    "title": "Identitetsverifiering",
+    "description": "Om kunden har skickat sina foton via WhatsApp kan du ladda upp dem här å kundens vägnar — identiteten markeras som verifierad direkt efter uppladdningen.",
+    "formats": "Format som stöds: JPG, PNG och WEBP, högst {max} MB per bild.",
+    "submit": "Ladda upp och verifiera identitet"
+  },
+  "profile": {
+    "title": "Profil",
+    "sections": {
+      "contact": "Kontaktuppgifter",
+      "location": "Plats och kön",
+      "service": "Tjänsteperiod"
+    },
+    "fields": {
+      "name": "Fullständigt namn",
+      "email": "E-post",
+      "dialCode": "Landsnummer",
+      "phone": "Telefon",
+      "gender": "Kön",
+      "country": "Land",
+      "nationality": "Nationalitet",
+      "governorate": "Provins",
+      "serviceStartAt": "Tjänstens startdatum",
+      "serviceEndAt": "Tjänstens slutdatum"
+    },
+    "submit": "Spara profil"
+  },
+  "preferences": {
+    "account": {
+      "title": "Kontoinnehavarens uppgifter",
+      "description": "Beskriver VIP-kontoinnehavaren själv ({gender})."
+    },
+    "partner": {
+      "title": "Partnerpreferenser",
+      "description": "Vad kontoinnehavaren söker hos en livspartner — lämna ett fält tomt för att hoppa över det filtret."
+    },
+    "submit": "Spara uppgifter och preferenser"
+  },
+  "search": {
+    "title": "Hitta kandidater",
+    "description": "Sök efter nya kandidater på plattformen utifrån de partnerpreferenser som sparats ovan. Kandidater som redan har granskats visas inte igen. Sökningen körs i bakgrunden i omgångar om 20 kandidater — resultaten visas automatiskt när den är klar.",
+    "lastRunLabel": "Senaste sökning",
+    "lastRun": "Senaste sökning ({engine})",
+    "scanned": "{count, plural, one {{countLabel} kandidat genomsökt} other {{countLabel} kandidater genomsökta}}",
+    "found": "{count, plural, one {{countLabel} matchning hittad} other {{countLabel} matchningar hittade}}",
+    "engines": {
+      "ai": "AI",
+      "system": "Systemalgoritm"
+    },
+    "systemHint": "Använd systemalgoritmen om AI-tjänsten inte går att nå (till exempel vid lokalt arbete utan internet). Den matchar de sparade preferenserna direkt mot databasen utan någon extern tjänst.",
+    "runAi": "Sök med AI",
+    "runSystem": "Sök med systemalgoritmen",
+    "progress": {
+      "title": "Söker",
+      "doneTitle": "Sökningen är klar",
+      "starting": "Startar sökningen",
+      "doneSummary": "{found, plural, one {Sökningen är klar — {foundLabel} matchning hittad} other {Sökningen är klar — {foundLabel} matchningar hittade}}",
+      "runningSummary": "{scanned, plural, one {{scannedLabel} kandidat genomsökt} other {{scannedLabel} kandidater genomsökta}} — {found, plural, one {{foundLabel} matchning hittad} other {{foundLabel} matchningar hittade}}",
+      "showResults": "Visa resultat",
+      "stopAndShow": "Stoppa sökningen och visa aktuella resultat"
+    }
+  },
+  "matches": {
+    "title": "Matchningsresultat",
+    "summary": "{count, plural, one {{countLabel} kandidat, sorterad efter matchningsgrad — topp 20 per sida.} other {{countLabel} kandidater, sorterade efter matchningsgrad — topp 20 per sida.}}",
+    "cannotSend": {
+      "title": "Nomineringsmejl kan inte skickas till den här kunden än",
+      "description": "Inväntar att kunden väljer om fotot ska visas innan utskick aktiveras."
+    },
+    "statusFilter": "Filtrera efter status",
+    "status": {
+      "all": "Alla",
+      "pending": "Granskas",
+      "accepted": "Godkända",
+      "rejected": "Avvisade"
+    },
+    "searchPlaceholder": "Sök på kandidatens namn",
+    "source": "Källa",
+    "allSources": "Alla källor",
+    "submitSearch": "Sök",
+    "selectAll": "Markera alla",
+    "bulk": {
+      "label": "Massåtgärder",
+      "clear": "Rensa markering",
+      "reject": "Avvisa markerade ({count})",
+      "accept": "Godkänn markerade ({count})"
+    },
+    "empty": "Inga matchningsresultat i den här kategorin.",
+    "columns": {
+      "name": "Namn",
+      "score": "Matchningsgrad",
+      "source": "Typ av förfrågan",
+      "date": "Datum",
+      "status": "Status",
+      "actions": "Åtgärder"
+    },
+    "selectRow": "Markera {name}",
+    "viewProfile": "Visa profil",
+    "reject": "Avvisa",
+    "accept": "Godkänn",
+    "profileDialog": {
+      "title": "Kandidatprofil"
+    }
+  },
+  "sent": {
+    "columns": {
+      "candidateName": "Kandidatens namn",
+      "userType": "Användartyp",
+      "sentAt": "Skickad",
+      "method": "Utskicksmetod",
+      "membership": "Medlemskapstyp",
+      "role": "Användarroll",
+      "actions": "Åtgärder"
+    },
+    "method": {
+      "vipSearch": "VIP-sökning"
+    },
+    "membership": {
+      "vipMember": "VIP-medlem"
+    },
+    "role": {
+      "candidate": "Kandidat"
+    },
+    "empty": "Inga nomineringar har skickats till den här kunden än."
+  }
+}

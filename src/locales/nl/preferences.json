@@ -1,0 +1,140 @@
+{
+  "fields": {
+    "age": "Leeftijd",
+    "maritalStatus": "Burgerlijke staat",
+    "education": "Opleidingsniveau",
+    "jobLevel": "Functieniveau",
+    "height": "Lengte",
+    "weight": "Gewicht",
+    "health": "Gezondheid",
+    "religiosity": "Religieuze toewijding",
+    "smoking": "Roken",
+    "alcohol": "Alcohol",
+    "alcoholConsumption": "Alcoholgebruik",
+    "skinColor": "Huidskleur",
+    "marriageReadiness": "Klaar voor het huwelijk",
+    "relocation": "Plannen om elders te gaan wonen",
+    "relocationPlans": "Verhuis- & woonplannen",
+    "traits": "Persoonlijkheidskenmerken",
+    "interests": "Persoonlijke interesses",
+    "housing": "Woonsituatie",
+    "income": "Maandinkomen",
+    "dowry": "Bruidsgave (mahr)",
+    "gold": "Goud",
+    "jobStability": "Werkzekerheid",
+    "maxAge": "Maximumleeftijd",
+    "minAge": "Minimumleeftijd",
+    "countries": "Landen",
+    "nationalities": "Nationaliteiten",
+    "excludedNationalities": "Uitgesloten nationaliteiten",
+    "marriageType": "Type huwelijk",
+    "familyPlans": "Gezinsplannen",
+    "minHeight": "Minimale lengte",
+    "maxHeight": "Maximale lengte"
+  },
+  "units": {
+    "cm": "cm",
+    "kg": "kg"
+  },
+  "options": {
+    "maritalStatus": {
+      "single": "Ongehuwd",
+      "divorced": "Gescheiden",
+      "widowed": "Weduwe / weduwnaar"
+    },
+    "education": {
+      "highSchool": "Middelbare school",
+      "diploma": "Diploma",
+      "bachelor": "Bachelor",
+      "master": "Master",
+      "doctorate": "Doctoraat"
+    },
+    "jobLevel": {
+      "student": "Student",
+      "employee": "Werknemer",
+      "manager": "Manager",
+      "businessOwner": "Ondernemer",
+      "unemployed": "Werkt niet"
+    },
+    "health": {
+      "healthy": "Gezond",
+      "chronicIllness": "Chronische ziekte",
+      "disability": "Beperking"
+    },
+    "religiosity": {
+      "veryCommitted": "Zeer praktiserend",
+      "committed": "Praktiserend",
+      "moderate": "Gematigd praktiserend"
+    },
+    "frequency": {
+      "yes": "Ja",
+      "no": "Nee",
+      "sometimes": "Soms"
+    },
+    "skinColor": {
+      "fair": "Licht",
+      "wheatish": "Tarwekleurig",
+      "tan": "Getint",
+      "dark": "Donker"
+    },
+    "marriageReadiness": {
+      "immediately": "Direct",
+      "withinSixMonths": "Binnen 6 maanden",
+      "withinYear": "Binnen een jaar",
+      "undecided": "Nog niet bepaald"
+    },
+    "relocation": {
+      "willing": "Bereid te verhuizen",
+      "notWilling": "Niet bereid",
+      "depends": "Afhankelijk van omstandigheden"
+    },
+    "traits": {
+      "calm": "Rustig",
+      "social": "Sociaal",
+      "ambitious": "Ambitieus",
+      "cheerful": "Opgewekt"
+    },
+    "interests": {
+      "reading": "Lezen",
+      "travel": "Reizen",
+      "sports": "Sport",
+      "arts": "Kunst"
+    },
+    "housing": {
+      "owned": "Koopwoning",
+      "rented": "Huurwoning",
+      "withFamily": "Bij familie"
+    },
+    "income": {
+      "under1000": "Minder dan $ 1.000",
+      "from1000To3000": "$ 1.000 – $ 3.000",
+      "from3000To6000": "$ 3.000 – $ 6.000",
+      "over6000": "Meer dan $ 6.000"
+    },
+    "dowry": {
+      "symbolic": "Symbolisch",
+      "moderate": "Gemiddeld",
+      "negotiable": "In overleg"
+    },
+    "gold": {
+      "notRequired": "Niet vereist",
+      "symbolicSet": "Symbolische sieradenset",
+      "negotiable": "In overleg"
+    },
+    "jobStability": {
+      "stable": "Stabiel",
+      "unstable": "Onstabiel",
+      "freelance": "Freelance"
+    },
+    "marriageType": {
+      "traditional": "Traditioneel huwelijk",
+      "withResidence": "Huwelijk met verblijf",
+      "remote": "Huwelijk op afstand"
+    },
+    "familyPlans": {
+      "wantsChildren": "Wil kinderen",
+      "noChildren": "Wil geen kinderen",
+      "later": "Later"
+    }
+  }
+}

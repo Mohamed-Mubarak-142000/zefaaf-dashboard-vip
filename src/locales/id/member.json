@@ -1,0 +1,36 @@
+{
+  "comingSoon": {
+    "fallbackTitle": "Segera hadir",
+    "message": "Bagian ini sedang dikembangkan dan akan segera tersedia."
+  },
+  "home": {
+    "welcome": "Selamat datang kembali",
+    "intro": "Ini adalah dasbor utama Anda. Anda dapat memantau akun dan nominasi Anda dari sini.",
+    "verify": {
+      "title": "Satu langkah terakhir sebelum melihat nominasi Anda",
+      "body": "Untuk melihat nominasi yang dipilih tim kami untuk Anda, Anda perlu memverifikasi identitas terlebih dahulu. Ini langkah cepat dan rahasia untuk menjaga keamanan Anda dan seluruh anggota platform.",
+      "documentsMissing": "Identitas Anda belum diverifikasi. Silakan kirim foto Anda sekarang agar tim kami dapat mulai meninjaunya.",
+      "action": "Verifikasi identitas Anda sekarang"
+    },
+    "tiles": {
+      "nominations": "Total nominasi",
+      "identity": "Status verifikasi identitas",
+      "service": "Status layanan",
+      "serviceNotStarted": "Belum dimulai"
+    }
+  },
+  "subscription": {
+    "notStarted": {
+      "title": "Layanan Anda belum dimulai",
+      "body": "Masa layanan Anda (tiga bulan penuh) dimulai begitu Anda menerima nominasi pertama yang disetujui tim dukungan. Waktu untuk verifikasi identitas dan pencarian kandidat terbaik tidak dihitung dalam masa layanan Anda."
+    },
+    "serviceStatus": "Status layanan: {status}"
+  },
+  "photoConsent": {
+    "question": "Apakah Anda bersedia menampilkan foto profil Anda kepada kandidat laki-laki?",
+    "body": "Profil dengan foto mendapat lebih banyak kepercayaan dan perhatian dari kandidat, sehingga meningkatkan peluang diterima dan mendapat balasan. Pilih yang sesuai untuk Anda.",
+    "accept": "Ya, saya bersedia menampilkan foto saya",
+    "decline": "Tidak, saya lebih suka menyembunyikan foto saya",
+    "saved": "Pilihan Anda telah disimpan"
+  }
+}

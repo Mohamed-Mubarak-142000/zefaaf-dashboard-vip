@@ -1,0 +1,151 @@
+{
+  "title": "Kundeoplysninger",
+  "viewAsClient": "Vis som kundekonto",
+  "notFound": "Kunden kunne ikke findes.",
+  "tabs": {
+    "profile": "Profil og identitet",
+    "preferences": "Oplysninger og præferencer",
+    "search": "Kandidatsøgning",
+    "matches": "Matchresultater",
+    "sent": "Sendte nomineringer"
+  },
+  "header": {
+    "showPassword": "Vis adgangskode",
+    "copyEmail": "Kopiér e-mail",
+    "emailCopied": "E-mail kopieret",
+    "documents": {
+      "submitted": "Indsendt",
+      "notSubmitted": "Ikke indsendt"
+    }
+  },
+  "credentials": {
+    "title": "Loginoplysninger",
+    "email": "E-mail",
+    "password": "Adgangskode"
+  },
+  "identity": {
+    "title": "Identitetsverificering",
+    "description": "Hvis kunden har sendt sine fotos via WhatsApp, kan du uploade dem her på kundens vegne — identiteten markeres som verificeret straks efter upload.",
+    "formats": "Understøttede formater: JPG, PNG og WEBP, op til {max} MB pr. billede.",
+    "submit": "Upload og verificér identitet"
+  },
+  "profile": {
+    "title": "Profil",
+    "sections": {
+      "contact": "Kontaktoplysninger",
+      "location": "Placering og køn",
+      "service": "Serviceperiode"
+    },
+    "fields": {
+      "name": "Fulde navn",
+      "email": "E-mail",
+      "dialCode": "Landekode",
+      "phone": "Telefon",
+      "gender": "Køn",
+      "country": "Land",
+      "nationality": "Nationalitet",
+      "governorate": "Provins",
+      "serviceStartAt": "Servicens startdato",
+      "serviceEndAt": "Servicens slutdato"
+    },
+    "submit": "Gem profil"
+  },
+  "preferences": {
+    "account": {
+      "title": "Kontoindehaverens oplysninger",
+      "description": "Beskriver selve VIP-kontoindehaveren ({gender})."
+    },
+    "partner": {
+      "title": "Partnerpræferencer",
+      "description": "Hvad kontoindehaveren søger i en livspartner — lad et felt stå tomt for at springe filteret over."
+    },
+    "submit": "Gem oplysninger og præferencer"
+  },
+  "search": {
+    "title": "Find kandidater",
+    "description": "Søg efter nye kandidater på platformen ud fra de partnerpræferencer, der er gemt ovenfor. Kandidater, der allerede er gennemgået, vises ikke igen. Søgningen kører i baggrunden i portioner á 20 kandidater — resultaterne vises automatisk, når den er færdig.",
+    "lastRunLabel": "Seneste søgning",
+    "lastRun": "Seneste søgning ({engine})",
+    "scanned": "{count, plural, one {{countLabel} kandidat gennemsøgt} other {{countLabel} kandidater gennemsøgt}}",
+    "found": "{count, plural, one {{countLabel} match fundet} other {{countLabel} match fundet}}",
+    "engines": {
+      "ai": "AI",
+      "system": "Systemalgoritme"
+    },
+    "systemHint": "Brug systemalgoritmen, hvis AI-tjenesten ikke kan nås (for eksempel ved lokalt arbejde uden internet). Den matcher de gemte præferencer direkte mod databasen uden nogen ekstern tjeneste.",
+    "runAi": "Søg med AI",
+    "runSystem": "Søg med systemalgoritmen",
+    "progress": {
+      "title": "Søger",
+      "doneTitle": "Søgningen er færdig",
+      "starting": "Starter søgningen",
+      "doneSummary": "{found, plural, one {Søgningen er færdig — {foundLabel} match fundet} other {Søgningen er færdig — {foundLabel} match fundet}}",
+      "runningSummary": "{scanned, plural, one {{scannedLabel} kandidat gennemsøgt} other {{scannedLabel} kandidater gennemsøgt}} — {found, plural, one {{foundLabel} match fundet} other {{foundLabel} match fundet}}",
+      "showResults": "Vis resultater",
+      "stopAndShow": "Stop søgningen og vis aktuelle resultater"
+    }
+  },
+  "matches": {
+    "title": "Matchresultater",
+    "summary": "{count, plural, one {{countLabel} kandidat, sorteret efter matchscore — top 20 pr. side.} other {{countLabel} kandidater, sorteret efter matchscore — top 20 pr. side.}}",
+    "cannotSend": {
+      "title": "Der kan endnu ikke sendes nomineringsmails til denne kunde",
+      "description": "Afventer, at kunden vælger, om fotoet skal vises, før afsendelse aktiveres."
+    },
+    "statusFilter": "Filtrér efter status",
+    "status": {
+      "all": "Alle",
+      "pending": "Under gennemgang",
+      "accepted": "Accepteret",
+      "rejected": "Afvist"
+    },
+    "searchPlaceholder": "Søg efter kandidatens navn",
+    "source": "Kilde",
+    "allSources": "Alle kilder",
+    "submitSearch": "Søg",
+    "selectAll": "Vælg alle",
+    "bulk": {
+      "label": "Massehandlinger",
+      "clear": "Ryd valg",
+      "reject": "Afvis valgte ({count})",
+      "accept": "Acceptér valgte ({count})"
+    },
+    "empty": "Ingen matchresultater i denne kategori.",
+    "columns": {
+      "name": "Navn",
+      "score": "Matchscore",
+      "source": "Anmodningstype",
+      "date": "Dato",
+      "status": "Status",
+      "actions": "Handlinger"
+    },
+    "selectRow": "Vælg {name}",
+    "viewProfile": "Vis profil",
+    "reject": "Afvis",
+    "accept": "Acceptér",
+    "profileDialog": {
+      "title": "Kandidatprofil"
+    }
+  },
+  "sent": {
+    "columns": {
+      "candidateName": "Kandidatens navn",
+      "userType": "Brugertype",
+      "sentAt": "Sendt",
+      "method": "Afsendelsesmetode",
+      "membership": "Medlemskabstype",
+      "role": "Brugerrolle",
+      "actions": "Handlinger"
+    },
+    "method": {
+      "vipSearch": "VIP-søgning"
+    },
+    "membership": {
+      "vipMember": "VIP-medlem"
+    },
+    "role": {
+      "candidate": "Kandidat"
+    },
+    "empty": "Der er endnu ikke sendt nogen nomineringer til denne kunde."
+  }
+}

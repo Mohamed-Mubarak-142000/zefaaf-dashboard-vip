@@ -1,0 +1,151 @@
+{
+  "title": "Detail klien",
+  "viewAsClient": "Lihat sebagai akun klien",
+  "notFound": "Klien ini tidak ditemukan.",
+  "tabs": {
+    "profile": "Profil & identitas",
+    "preferences": "Data & preferensi",
+    "search": "Pencarian kandidat",
+    "matches": "Hasil kecocokan",
+    "sent": "Nominasi terkirim"
+  },
+  "header": {
+    "showPassword": "Tampilkan kata sandi",
+    "copyEmail": "Salin email",
+    "emailCopied": "Email disalin",
+    "documents": {
+      "submitted": "Sudah diserahkan",
+      "notSubmitted": "Belum diserahkan"
+    }
+  },
+  "credentials": {
+    "title": "Data login",
+    "email": "Email",
+    "password": "Kata sandi"
+  },
+  "identity": {
+    "title": "Verifikasi identitas",
+    "description": "Jika klien mengirim fotonya melalui WhatsApp, Anda dapat mengunggahnya di sini atas namanya — identitas akan langsung dianggap terverifikasi setelah diunggah.",
+    "formats": "Format yang didukung: JPG, PNG, dan WEBP, maksimal {max} MB per gambar.",
+    "submit": "Unggah & verifikasi identitas"
+  },
+  "profile": {
+    "title": "Profil",
+    "sections": {
+      "contact": "Detail kontak",
+      "location": "Lokasi & jenis kelamin",
+      "service": "Masa layanan"
+    },
+    "fields": {
+      "name": "Nama lengkap",
+      "email": "Email",
+      "dialCode": "Kode telepon",
+      "phone": "Telepon",
+      "gender": "Jenis kelamin",
+      "country": "Negara",
+      "nationality": "Kewarganegaraan",
+      "governorate": "Provinsi",
+      "serviceStartAt": "Tanggal mulai layanan",
+      "serviceEndAt": "Tanggal berakhir layanan"
+    },
+    "submit": "Simpan profil"
+  },
+  "preferences": {
+    "account": {
+      "title": "Data pemilik akun",
+      "description": "Menjelaskan pemilik akun VIP itu sendiri ({gender})."
+    },
+    "partner": {
+      "title": "Preferensi pasangan",
+      "description": "Apa yang dicari pemilik akun pada pasangan hidup — kosongkan kolom mana pun untuk melewati filter tersebut."
+    },
+    "submit": "Simpan data & preferensi"
+  },
+  "search": {
+    "title": "Cari kandidat",
+    "description": "Cari kandidat baru di platform berdasarkan preferensi pasangan yang disimpan di atas. Kandidat yang sudah ditinjau tidak akan muncul lagi. Pencarian berjalan di latar belakang dalam kelompok 20 kandidat — hasil akan muncul otomatis setelah selesai.",
+    "lastRunLabel": "Pencarian terakhir",
+    "lastRun": "Pencarian terakhir ({engine})",
+    "scanned": "{count, plural, other {{countLabel} kandidat dipindai}}",
+    "found": "{count, plural, other {{countLabel} kecocokan ditemukan}}",
+    "engines": {
+      "ai": "AI",
+      "system": "Algoritma sistem"
+    },
+    "systemHint": "Gunakan algoritma sistem jika layanan AI tidak dapat dijangkau (misalnya saat bekerja secara lokal tanpa internet). Algoritma ini mencocokkan preferensi yang disimpan langsung dengan basis data tanpa layanan eksternal apa pun.",
+    "runAi": "Cari dengan AI",
+    "runSystem": "Cari dengan algoritma sistem",
+    "progress": {
+      "title": "Sedang mencari",
+      "doneTitle": "Pencarian selesai",
+      "starting": "Memulai pencarian",
+      "doneSummary": "{found, plural, other {Pencarian selesai — {foundLabel} kecocokan ditemukan}}",
+      "runningSummary": "{scanned, plural, other {{scannedLabel} kandidat dipindai}} — {found, plural, other {{foundLabel} kecocokan ditemukan}}",
+      "showResults": "Lihat hasil",
+      "stopAndShow": "Hentikan pencarian & lihat hasil saat ini"
+    }
+  },
+  "matches": {
+    "title": "Hasil kecocokan",
+    "summary": "{count, plural, other {{countLabel} kandidat, diurutkan menurut skor kecocokan — 20 teratas per halaman.}}",
+    "cannotSend": {
+      "title": "Email nominasi belum dapat dikirim ke klien ini",
+      "description": "Menunggu klien memilih apakah fotonya ditampilkan sebelum pengiriman diaktifkan."
+    },
+    "statusFilter": "Filter menurut status",
+    "status": {
+      "all": "Semua",
+      "pending": "Sedang ditinjau",
+      "accepted": "Diterima",
+      "rejected": "Ditolak"
+    },
+    "searchPlaceholder": "Cari menurut nama kandidat",
+    "source": "Sumber",
+    "allSources": "Semua sumber",
+    "submitSearch": "Cari",
+    "selectAll": "Pilih semua",
+    "bulk": {
+      "label": "Tindakan massal",
+      "clear": "Hapus pilihan",
+      "reject": "Tolak yang dipilih ({count})",
+      "accept": "Terima yang dipilih ({count})"
+    },
+    "empty": "Tidak ada hasil kecocokan dalam kategori ini.",
+    "columns": {
+      "name": "Nama",
+      "score": "Skor kecocokan",
+      "source": "Jenis permintaan",
+      "date": "Tanggal",
+      "status": "Status",
+      "actions": "Tindakan"
+    },
+    "selectRow": "Pilih {name}",
+    "viewProfile": "Lihat profil",
+    "reject": "Tolak",
+    "accept": "Terima",
+    "profileDialog": {
+      "title": "Profil kandidat"
+    }
+  },
+  "sent": {
+    "columns": {
+      "candidateName": "Nama kandidat",
+      "userType": "Jenis pengguna",
+      "sentAt": "Tanggal dikirim",
+      "method": "Metode pengiriman",
+      "membership": "Jenis keanggotaan",
+      "role": "Peran pengguna",
+      "actions": "Tindakan"
+    },
+    "method": {
+      "vipSearch": "Pencarian VIP"
+    },
+    "membership": {
+      "vipMember": "Anggota VIP"
+    },
+    "role": {
+      "candidate": "Kandidat"
+    },
+    "empty": "Belum ada nominasi yang dikirim ke klien ini."
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "title": "Kërkesa për njohje",
+  "stats": {
+    "pending": {
+      "title": "Kërkesa në pritje",
+      "subtitle": "Të gjitha kërkesat në pritje"
+    },
+    "accepted": {
+      "title": "Kërkesa të pranuara",
+      "subtitle": "Të gjitha kërkesat e pranuara"
+    },
+    "rejected": {
+      "title": "Kërkesa të refuzuara",
+      "subtitle": "Të gjitha kërkesat e refuzuara"
+    }
+  },
+  "filters": {
+    "status": "Statusi i kërkesës",
+    "source": "Lloji i kërkesës",
+    "date": "Data e kërkesës",
+    "allStatuses": "Të gjitha statuset",
+    "allSources": "Të gjitha"
+  },
+  "columns": {
+    "requester": "Kërkuesi",
+    "candidate": "Kandidati",
+    "source": "Lloji i kërkesës",
+    "createdAt": "Data e kërkesës",
+    "status": "Statusi i kërkesës",
+    "actions": "Veprime"
+  },
+  "detailsSoon": "Detajet e kërkesës do të jenë të disponueshme së shpejti",
+  "empty": {
+    "all": "Asnjë kërkesë për njohje.",
+    "pending": "Asnjë kërkesë për njohje në pritje.",
+    "accepted": "Asnjë kërkesë për njohje e pranuar.",
+    "rejected": "Asnjë kërkesë për njohje e refuzuar."
+  }
+}

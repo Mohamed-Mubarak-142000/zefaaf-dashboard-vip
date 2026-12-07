@@ -1,0 +1,140 @@
+{
+  "fields": {
+    "age": "বয়স",
+    "maritalStatus": "বৈবাহিক অবস্থা",
+    "education": "শিক্ষাগত যোগ্যতা",
+    "jobLevel": "চাকরির স্তর",
+    "height": "উচ্চতা",
+    "weight": "ওজন",
+    "health": "স্বাস্থ্যের অবস্থা",
+    "religiosity": "ধর্মীয় অনুশীলন",
+    "smoking": "ধূমপান",
+    "alcohol": "অ্যালকোহল",
+    "alcoholConsumption": "অ্যালকোহল গ্রহণ",
+    "skinColor": "গায়ের রং",
+    "marriageReadiness": "বিয়ের প্রস্তুতি",
+    "relocation": "অন্যত্র বসবাসের পরিকল্পনা",
+    "relocationPlans": "স্থানান্তর ও বসবাসের পরিকল্পনা",
+    "traits": "ব্যক্তিত্বের বৈশিষ্ট্য",
+    "interests": "ব্যক্তিগত আগ্রহ",
+    "housing": "আবাসনের অবস্থা",
+    "income": "মাসিক আয়",
+    "dowry": "মোহর",
+    "gold": "স্বর্ণ",
+    "jobStability": "চাকরির স্থিতিশীলতা",
+    "maxAge": "সর্বোচ্চ বয়স",
+    "minAge": "সর্বনিম্ন বয়স",
+    "countries": "দেশসমূহ",
+    "nationalities": "জাতীয়তাসমূহ",
+    "excludedNationalities": "বাদ দেওয়া জাতীয়তা",
+    "marriageType": "বিয়ের ধরন",
+    "familyPlans": "পরিবার গঠনের পরিকল্পনা",
+    "minHeight": "সর্বনিম্ন উচ্চতা",
+    "maxHeight": "সর্বোচ্চ উচ্চতা"
+  },
+  "units": {
+    "cm": "সেমি",
+    "kg": "কেজি"
+  },
+  "options": {
+    "maritalStatus": {
+      "single": "অবিবাহিত",
+      "divorced": "তালাকপ্রাপ্ত",
+      "widowed": "বিধবা / বিপত্নীক"
+    },
+    "education": {
+      "highSchool": "উচ্চ মাধ্যমিক",
+      "diploma": "ডিপ্লোমা",
+      "bachelor": "স্নাতক",
+      "master": "স্নাতকোত্তর",
+      "doctorate": "ডক্টরেট"
+    },
+    "jobLevel": {
+      "student": "শিক্ষার্থী",
+      "employee": "কর্মচারী",
+      "manager": "ব্যবস্থাপক",
+      "businessOwner": "ব্যবসার মালিক",
+      "unemployed": "কর্মরত নন"
+    },
+    "health": {
+      "healthy": "সুস্থ",
+      "chronicIllness": "দীর্ঘস্থায়ী রোগ",
+      "disability": "প্রতিবন্ধিতা"
+    },
+    "religiosity": {
+      "veryCommitted": "অত্যন্ত ধর্মপরায়ণ",
+      "committed": "ধর্মপরায়ণ",
+      "moderate": "মাঝারি ধর্মপরায়ণ"
+    },
+    "frequency": {
+      "yes": "হ্যাঁ",
+      "no": "না",
+      "sometimes": "মাঝে মাঝে"
+    },
+    "skinColor": {
+      "fair": "ফর্সা",
+      "wheatish": "উজ্জ্বল শ্যামলা",
+      "tan": "শ্যামলা",
+      "dark": "কালো"
+    },
+    "marriageReadiness": {
+      "immediately": "এখনই",
+      "withinSixMonths": "৬ মাসের মধ্যে",
+      "withinYear": "এক বছরের মধ্যে",
+      "undecided": "অনির্ধারিত"
+    },
+    "relocation": {
+      "willing": "স্থানান্তরে ইচ্ছুক",
+      "notWilling": "ইচ্ছুক নন",
+      "depends": "পরিস্থিতির উপর নির্ভর করে"
+    },
+    "traits": {
+      "calm": "শান্ত",
+      "social": "মিশুক",
+      "ambitious": "উচ্চাকাঙ্ক্ষী",
+      "cheerful": "প্রাণবন্ত"
+    },
+    "interests": {
+      "reading": "পড়া",
+      "travel": "ভ্রমণ",
+      "sports": "খেলাধুলা",
+      "arts": "শিল্পকলা"
+    },
+    "housing": {
+      "owned": "নিজস্ব",
+      "rented": "ভাড়া",
+      "withFamily": "পরিবারের সাথে"
+    },
+    "income": {
+      "under1000": "1000$-এর কম",
+      "from1000To3000": "1000$ - 3000$",
+      "from3000To6000": "3000$ - 6000$",
+      "over6000": "6000$-এর বেশি"
+    },
+    "dowry": {
+      "symbolic": "প্রতীকী",
+      "moderate": "মাঝারি",
+      "negotiable": "আলোচনা সাপেক্ষে"
+    },
+    "gold": {
+      "notRequired": "প্রয়োজন নেই",
+      "symbolicSet": "প্রতীকী গয়না",
+      "negotiable": "আলোচনা সাপেক্ষে"
+    },
+    "jobStability": {
+      "stable": "স্থিতিশীল",
+      "unstable": "অস্থিতিশীল",
+      "freelance": "ফ্রিল্যান্স"
+    },
+    "marriageType": {
+      "traditional": "প্রচলিত বিবাহ",
+      "withResidence": "একসাথে বসবাসসহ বিবাহ",
+      "remote": "দূরবর্তী বিবাহ"
+    },
+    "familyPlans": {
+      "wantsChildren": "সন্তান চান",
+      "noChildren": "সন্তান চান না",
+      "later": "পরে"
+    }
+  }
+}

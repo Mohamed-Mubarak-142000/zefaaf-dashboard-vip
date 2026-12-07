@@ -1,0 +1,151 @@
+{
+  "title": "Kundendetails",
+  "viewAsClient": "Als Kundenkonto anzeigen",
+  "notFound": "Dieser Kunde wurde nicht gefunden.",
+  "tabs": {
+    "profile": "Profil & Identität",
+    "preferences": "Angaben & Präferenzen",
+    "search": "Kandidatensuche",
+    "matches": "Übereinstimmungen",
+    "sent": "Gesendete Vorschläge"
+  },
+  "header": {
+    "showPassword": "Passwort anzeigen",
+    "copyEmail": "E-Mail kopieren",
+    "emailCopied": "E-Mail kopiert",
+    "documents": {
+      "submitted": "Dokumente eingereicht",
+      "notSubmitted": "Dokumente nicht eingereicht"
+    }
+  },
+  "credentials": {
+    "title": "Zugangsdaten",
+    "email": "E-Mail",
+    "password": "Passwort"
+  },
+  "identity": {
+    "title": "Identitätsprüfung",
+    "description": "Wenn der Kunde seine Fotos über WhatsApp gesendet hat, können Sie sie hier in seinem Namen hochladen – die Identität gilt direkt nach dem Hochladen als verifiziert.",
+    "formats": "Unterstützte Formate: JPG, PNG und WEBP, bis zu {max} MB pro Bild.",
+    "submit": "Hochladen & Identität verifizieren"
+  },
+  "profile": {
+    "title": "Profil",
+    "sections": {
+      "contact": "Kontaktdaten",
+      "location": "Standort & Geschlecht",
+      "service": "Servicezeitraum"
+    },
+    "fields": {
+      "name": "Vollständiger Name",
+      "email": "E-Mail",
+      "dialCode": "Vorwahl",
+      "phone": "Telefon",
+      "gender": "Geschlecht",
+      "country": "Land",
+      "nationality": "Staatsangehörigkeit",
+      "governorate": "Gouvernement",
+      "serviceStartAt": "Startdatum des Service",
+      "serviceEndAt": "Enddatum des Service"
+    },
+    "submit": "Profil speichern"
+  },
+  "preferences": {
+    "account": {
+      "title": "Angaben zum Kontoinhaber",
+      "description": "Beschreibt den VIP-Kontoinhaber ({gender})."
+    },
+    "partner": {
+      "title": "Partnerpräferenzen",
+      "description": "Was der Kontoinhaber bei einem Lebenspartner sucht – lassen Sie ein Feld leer, um diesen Filter zu überspringen."
+    },
+    "submit": "Angaben & Präferenzen speichern"
+  },
+  "search": {
+    "title": "Kandidaten suchen",
+    "description": "Durchsuchen Sie die Plattform nach neuen Kandidaten anhand der oben gespeicherten Partnerpräferenzen. Bereits geprüfte Kandidaten werden nicht erneut angezeigt. Die Suche läuft im Hintergrund in Stapeln von 20 Kandidaten – die Ergebnisse erscheinen automatisch, sobald sie abgeschlossen ist.",
+    "lastRunLabel": "Letzte Suche",
+    "lastRun": "Letzte Suche ({engine})",
+    "scanned": "{count, plural, one {{countLabel} Kandidat geprüft} other {{countLabel} Kandidaten geprüft}}",
+    "found": "{count, plural, one {{countLabel} Übereinstimmung gefunden} other {{countLabel} Übereinstimmungen gefunden}}",
+    "engines": {
+      "ai": "KI",
+      "system": "Systemalgorithmus"
+    },
+    "systemHint": "Verwenden Sie den Systemalgorithmus, wenn der KI-Dienst nicht erreichbar ist (z. B. bei lokaler Arbeit ohne Internet). Er gleicht die gespeicherten Präferenzen direkt mit der Datenbank ab – ganz ohne externen Dienst.",
+    "runAi": "Mit KI suchen",
+    "runSystem": "Mit Systemalgorithmus suchen",
+    "progress": {
+      "title": "Suche läuft",
+      "doneTitle": "Suche abgeschlossen",
+      "starting": "Suche wird gestartet",
+      "doneSummary": "{found, plural, one {Suche abgeschlossen — {foundLabel} Übereinstimmung gefunden} other {Suche abgeschlossen — {foundLabel} Übereinstimmungen gefunden}}",
+      "runningSummary": "{scanned, plural, one {{scannedLabel} Kandidat geprüft} other {{scannedLabel} Kandidaten geprüft}} — {found, plural, one {{foundLabel} Übereinstimmung gefunden} other {{foundLabel} Übereinstimmungen gefunden}}",
+      "showResults": "Ergebnisse anzeigen",
+      "stopAndShow": "Suche stoppen & aktuelle Ergebnisse anzeigen"
+    }
+  },
+  "matches": {
+    "title": "Übereinstimmungen",
+    "summary": "{count, plural, one {{countLabel} Kandidat, sortiert nach Übereinstimmung — die besten 20 pro Seite.} other {{countLabel} Kandidaten, sortiert nach Übereinstimmung — die besten 20 pro Seite.}}",
+    "cannotSend": {
+      "title": "An diesen Kunden können noch keine Vorschlags-E-Mails gesendet werden",
+      "description": "Der Versand wird aktiviert, sobald der Kunde festgelegt hat, ob sein Foto angezeigt wird."
+    },
+    "statusFilter": "Nach Status filtern",
+    "status": {
+      "all": "Alle",
+      "pending": "In Prüfung",
+      "accepted": "Angenommen",
+      "rejected": "Abgelehnt"
+    },
+    "searchPlaceholder": "Nach Kandidatenname suchen",
+    "source": "Quelle",
+    "allSources": "Alle Quellen",
+    "submitSearch": "Suchen",
+    "selectAll": "Alle auswählen",
+    "bulk": {
+      "label": "Sammelaktionen",
+      "clear": "Auswahl aufheben",
+      "reject": "Auswahl ablehnen ({count})",
+      "accept": "Auswahl annehmen ({count})"
+    },
+    "empty": "Keine Übereinstimmungen in dieser Kategorie.",
+    "columns": {
+      "name": "Name",
+      "score": "Übereinstimmung",
+      "source": "Anfragetyp",
+      "date": "Datum",
+      "status": "Status",
+      "actions": "Aktionen"
+    },
+    "selectRow": "{name} auswählen",
+    "viewProfile": "Profil anzeigen",
+    "reject": "Ablehnen",
+    "accept": "Annehmen",
+    "profileDialog": {
+      "title": "Kandidatenprofil"
+    }
+  },
+  "sent": {
+    "columns": {
+      "candidateName": "Kandidatenname",
+      "userType": "Benutzertyp",
+      "sentAt": "Gesendet am",
+      "method": "Versandart",
+      "membership": "Mitgliedschaft",
+      "role": "Benutzerrolle",
+      "actions": "Aktionen"
+    },
+    "method": {
+      "vipSearch": "VIP-Suche"
+    },
+    "membership": {
+      "vipMember": "VIP-Mitglied"
+    },
+    "role": {
+      "candidate": "Kandidat"
+    },
+    "empty": "Diesem Kunden wurden noch keine Vorschläge gesendet."
+  }
+}

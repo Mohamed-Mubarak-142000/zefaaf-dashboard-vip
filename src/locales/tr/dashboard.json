@@ -1,0 +1,35 @@
+{
+  "title": "Ana sayfa",
+  "stats": {
+    "totalVip": {
+      "title": "Toplam VIP müşteri",
+      "subtitle": "Tüm hizmet müşterileri"
+    },
+    "activeService": {
+      "title": "Aktif hizmet",
+      "subtitle": "Takip edilen talepler"
+    },
+    "pendingIdentity": {
+      "title": "Kimlik doğrulaması bekleyenler",
+      "subtitle": "Doğrulama tamamlanmadı"
+    },
+    "pendingNominations": {
+      "title": "Bekleyen öneriler",
+      "subtitle": "İnceleme bekliyor"
+    },
+    "pendingIntroductions": {
+      "title": "Bekleyen tanışma talepleri",
+      "subtitle": "Yanıt bekliyor"
+    }
+  },
+  "awaitingReview": {
+    "title": "Öneri incelemesi bekleyen müşteriler",
+    "bestMatch": "En iyi eşleşme: {match}",
+    "empty": "İnceleme bekleyen müşteri yok."
+  },
+  "pendingIntroductions": {
+    "title": "İnceleme bekleyen tanışma talepleri",
+    "meta": "{candidate} · {time}",
+    "empty": "Bekleyen tanışma talebi yok."
+  }
+}

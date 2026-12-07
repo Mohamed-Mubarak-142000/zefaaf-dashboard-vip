@@ -1,0 +1,50 @@
+{
+  "gender": {
+    "female": "Donna",
+    "male": "Uomo"
+  },
+  "governorate": {
+    "cairo": "Il Cairo",
+    "giza": "Giza",
+    "alex": "Alessandria",
+    "riyadh": "Riad",
+    "jeddah": "Gedda"
+  },
+  "reviewStatus": {
+    "accepted": "Accettato",
+    "pending": "In attesa",
+    "rejected": "Rifiutato"
+  },
+  "requestSource": {
+    "smart": "Matrimonio intelligente",
+    "web": "Richiesta di matrimonio (web)",
+    "app": "Utente dell'app"
+  },
+  "dateRange": {
+    "all": "Tutto",
+    "today": "Oggi",
+    "week": "Ultimi 7 giorni",
+    "month": "Ultimi 30 giorni"
+  },
+  "identityStatus": {
+    "verified": "Verificata",
+    "in_review": "In revisione",
+    "unverified": "Non verificata"
+  },
+  "serviceStatus": {
+    "active": "Attivo",
+    "awaiting_nomination": "In attesa di proposta",
+    "not_started": "Servizio non ancora iniziato"
+  },
+  "identitySlot": {
+    "id_front": "Documento d'identità (fronte)",
+    "id_back": "Documento d'identità (retro)",
+    "photo_1": "Foto personale 1",
+    "photo_2": "Foto personale 2"
+  },
+  "photoVisibility": {
+    "shown": "Foto visibile",
+    "hidden": "Foto nascosta",
+    "unset": "Visibilità foto non impostata"
+  }
+}

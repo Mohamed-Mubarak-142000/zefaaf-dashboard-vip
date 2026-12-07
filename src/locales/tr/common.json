@@ -1,0 +1,43 @@
+{
+  "appTitle": "Destek Paneli — Zefaaf",
+  "brand": "Zefaaf",
+  "supportPanel": "Destek Paneli",
+  "actions": {
+    "view": "Görüntüle",
+    "viewItem": "{name} görüntüle",
+    "close": "Kapat",
+    "backHome": "Ana sayfaya dön",
+    "increase": "Artır",
+    "decrease": "Azalt",
+    "replaceItem": "{label} değiştir",
+    "uploadItem": "{label} yükle"
+  },
+  "placeholders": {
+    "select": "Seçin",
+    "search": "Ara",
+    "date": "Tarih seçin"
+  },
+  "status": {
+    "loading": "Yükleniyor"
+  },
+  "pagination": {
+    "label": "Sayfalama",
+    "previous": "Önceki sayfa",
+    "next": "Sonraki sayfa",
+    "zoomIn": "Yakınlaştır",
+    "zoomOut": "Uzaklaştır"
+  },
+  "errors": {
+    "unexpected": "Beklenmeyen bir hata oluştu. Lütfen tekrar deneyin.",
+    "notFound": "Sayfa bulunamadı.",
+    "pageLoad": "Sayfa yüklenirken beklenmeyen bir hata oluştu."
+  },
+  "upload": {
+    "unsupportedType": "Desteklenmeyen biçim. JPG, PNG veya WEBP kullanın.",
+    "tooLarge": "Görsel boyutu {max} MB sınırını aşıyor."
+  },
+  "language": {
+    "label": "Dil",
+    "change": "Dili değiştir"
+  }
+}

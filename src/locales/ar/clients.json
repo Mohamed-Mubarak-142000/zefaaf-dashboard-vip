@@ -1,0 +1,106 @@
+{
+  "list": {
+    "title": "عملاء VIP",
+    "stats": {
+      "total": {
+        "title": "اجمالى عملاء VIP",
+        "subtitle": "جميع عملاء الخدمة"
+      },
+      "active": {
+        "title": "خدمة نشطة",
+        "subtitle": "طلبات قيد المتابعة"
+      },
+      "pendingIdentity": {
+        "title": "بانتظار توثيق الهوية",
+        "subtitle": "توثيق غير مكتمل"
+      },
+      "searching": {
+        "title": "بحث قيد التنفيذ",
+        "subtitle": "جاري البحث"
+      }
+    },
+    "filters": {
+      "identity": {
+        "label": "حالة الهوية",
+        "options": {
+          "all": "جميع الحالات",
+          "verified": "موثق",
+          "in_review": "قيد المراجعة",
+          "unverified": "غير موثق"
+        }
+      },
+      "service": {
+        "label": "حالات الخدمة",
+        "options": {
+          "all": "جميع الحالات",
+          "active": "نشطة",
+          "awaiting_nomination": "بانتظار الترشيح",
+          "not_started": "لم تبدأ بعد"
+        }
+      },
+      "range": {
+        "label": "الاحدث"
+      }
+    },
+    "addClient": "إضافة عميل يدويا",
+    "columns": {
+      "name": "اسم المستخدم",
+      "contact": "التواصل",
+      "country": "الدولة",
+      "identity": "الهوية",
+      "service": "الخدمة",
+      "createdAt": "تاريخ الإنشاء",
+      "actions": "الإجراءات"
+    },
+    "empty": {
+      "noResults": "لا توجد نتائج لـ \"{query}\".",
+      "noClients": "لا يوجد عملاء بعد."
+    }
+  },
+  "search": {
+    "placeholder": "ابحث هنا عن العملاء"
+  },
+  "addDialog": {
+    "title": "إضافة عميل VIP يدوياً",
+    "notice": "لإضافة عميل كان يتم التواصل معه سابقاً عبر واتساب وقد دفع بالفعل مقابل الخدمة — لا يحتاج إلى كود وكيل محلي. سيتم إنشاء حساب له وإرسال بيانات الدخول على بريده الإلكتروني",
+    "fields": {
+      "name": {
+        "label": "الاسم الكامل",
+        "placeholder": "ادخل الاسم الكامل"
+      },
+      "email": {
+        "label": "البريد الالكتروني",
+        "placeholder": "ادخل البريد الالكتروني"
+      },
+      "dialCode": {
+        "label": "مفتاح الاتصال"
+      },
+      "phone": {
+        "label": "الهاتف",
+        "placeholder": "ادخل رقم الهاتف"
+      },
+      "gender": {
+        "label": "الجنس"
+      },
+      "country": {
+        "label": "الدولة"
+      },
+      "nationality": {
+        "label": "الجنسية"
+      },
+      "serviceStartAt": {
+        "label": "تاريخ بداية الخدمة",
+        "hint": "تاريخ الدفع الفعلي عبر واتساب — تُحسب مدة الخدمة ثلاثة أشهر من هذا التاريخ.",
+        "placeholder": "ادخل تاريخ بداية الخدمة"
+      }
+    },
+    "submit": "إنشاء الحساب وإرسال بيانات الدخول"
+  },
+  "toasts": {
+    "clientCreated": "تم إنشاء الحساب وإرسال بيانات الدخول",
+    "profileSaved": "تم حفظ الملف الشخصي",
+    "documentsUploaded": "تم رفع الصور وتوثيق الهوية",
+    "preferencesSaved": "تم حفظ البيانات و التفضيلات",
+    "matchesReviewed": "تم {decision, select, accepted {قبول} other {رفض}} {count, plural, =1 {المرشح} other {{countLabel} مرشحين}}"
+  }
+}

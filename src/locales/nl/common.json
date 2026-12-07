@@ -1,0 +1,43 @@
+{
+  "appTitle": "Supportdashboard — Zefaaf",
+  "brand": "Zefaaf",
+  "supportPanel": "Supportdashboard",
+  "actions": {
+    "view": "Bekijken",
+    "viewItem": "{name} bekijken",
+    "close": "Sluiten",
+    "backHome": "Terug naar home",
+    "increase": "Verhogen",
+    "decrease": "Verlagen",
+    "replaceItem": "{label} vervangen",
+    "uploadItem": "{label} uploaden"
+  },
+  "placeholders": {
+    "select": "Selecteren",
+    "search": "Zoeken",
+    "date": "Kies een datum"
+  },
+  "status": {
+    "loading": "Laden"
+  },
+  "pagination": {
+    "label": "Paginering",
+    "previous": "Vorige pagina",
+    "next": "Volgende pagina",
+    "zoomIn": "Inzoomen",
+    "zoomOut": "Uitzoomen"
+  },
+  "errors": {
+    "unexpected": "Er is een onverwachte fout opgetreden. Probeer het opnieuw.",
+    "notFound": "Pagina niet gevonden.",
+    "pageLoad": "Er is een onverwachte fout opgetreden bij het laden van de pagina."
+  },
+  "upload": {
+    "unsupportedType": "Niet-ondersteund formaat. Gebruik JPG, PNG of WEBP.",
+    "tooLarge": "De afbeelding is groter dan {max} MB."
+  },
+  "language": {
+    "label": "Taal",
+    "change": "Taal wijzigen"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "title": "정보 수정 요청",
+  "empty": "이 범주에 요청이 없습니다.",
+  "tabs": {
+    "label": "요청 상태",
+    "pending": "대기 중",
+    "accepted": "수락됨",
+    "rejected": "거절됨"
+  },
+  "kind": {
+    "profile": "개인 정보 수정",
+    "identity_photos": "신원 사진 수정"
+  },
+  "status": {
+    "pending": "검토 중"
+  },
+  "columns": {
+    "name": "이름",
+    "email": "이메일",
+    "kind": "요청 유형",
+    "createdAt": "요청일",
+    "status": "상태",
+    "actions": "작업"
+  },
+  "dialog": {
+    "title": "수정 요청 상세 정보",
+    "kindTitle": {
+      "profile": "프로필 수정 요청",
+      "identity_photos": "신원 사진 수정 요청"
+    },
+    "info": {
+      "status": "요청 상태",
+      "createdAt": "요청일",
+      "decidedBy": "결정자",
+      "decidedAt": "결정일"
+    },
+    "changesTitle": "변경 사항",
+    "changes": {
+      "field": "항목",
+      "previous": "이전 정보",
+      "next": "새 정보",
+      "actions": "작업"
+    },
+    "identityPhoto": "신원 사진",
+    "previousIdentityPhoto": "이전 신원 사진",
+    "newIdentityPhoto": "새 신원 사진",
+    "save": "저장"
+  },
+  "fields": {
+    "age": "나이",
+    "job": "직업"
+  },
+  "decision": {
+    "accept": "수락",
+    "reject": "거절",
+    "accepted": "수락됨",
+    "rejected": "거절됨",
+    "acceptItem": "{label} 수락",
+    "rejectItem": "{label} 거절",
+    "undoItem": "{label} 결정 취소"
+  },
+  "rejectDialog": {
+    "title": "수정 요청 거절",
+    "description": "수정을 거절하는 사유를 입력하세요. 사용자에게 사유가 통지됩니다.",
+    "reasonLabel": "거절 사유",
+    "reasonPlaceholder": "여기에 거절 사유를 입력하세요...",
+    "submit": "보내기"
+  },
+  "toast": {
+    "saved": "수정 요청 결정이 저장되었습니다"
+  }
+}

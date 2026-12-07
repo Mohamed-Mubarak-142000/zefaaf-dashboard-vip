@@ -1,0 +1,43 @@
+{
+  "appTitle": "サポート管理画面 — Zefaaf",
+  "brand": "Zefaaf",
+  "supportPanel": "サポート管理画面",
+  "actions": {
+    "view": "表示",
+    "viewItem": "{name}を表示",
+    "close": "閉じる",
+    "backHome": "ホームに戻る",
+    "increase": "増やす",
+    "decrease": "減らす",
+    "replaceItem": "{label}を差し替え",
+    "uploadItem": "{label}をアップロード"
+  },
+  "placeholders": {
+    "select": "選択",
+    "search": "検索",
+    "date": "日付を選択"
+  },
+  "status": {
+    "loading": "読み込み中"
+  },
+  "pagination": {
+    "label": "ページ送り",
+    "previous": "前のページ",
+    "next": "次のページ",
+    "zoomIn": "拡大",
+    "zoomOut": "縮小"
+  },
+  "errors": {
+    "unexpected": "予期しないエラーが発生しました。もう一度お試しください。",
+    "notFound": "ページが見つかりません。",
+    "pageLoad": "ページの読み込み中に予期しないエラーが発生しました。"
+  },
+  "upload": {
+    "unsupportedType": "サポートされていない形式です。JPG、PNG、WEBP を使用してください。",
+    "tooLarge": "画像サイズが {max} MB を超えています。"
+  },
+  "language": {
+    "label": "言語",
+    "change": "言語を変更"
+  }
+}

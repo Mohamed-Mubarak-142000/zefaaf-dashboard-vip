@@ -1,12 +1,13 @@
-import { labelOf, requestSourceOptions } from '@/shared/config/lookups'
-import { formatDateTime, formatPercent } from '@/shared/lib/format'
+import { useTranslations } from 'use-intl'
+
+import { reviewStatusTone } from '@/shared/config/lookups'
+import { useFormat } from '@/shared/i18n'
 import { Avatar } from '@/shared/ui/avatar'
 import { StatusBadge } from '@/shared/ui/badge'
 import { Button } from '@/shared/ui/button'
 import { Dialog, DialogBody, DialogContent, DialogFooter } from '@/shared/ui/dialog'
 
 import type { MatchResult } from '../model'
-import { matchStatusMeta } from './matches-columns'
 
 interface MatchProfileDialogProps {
   match: MatchResult | null
@@ -17,27 +18,29 @@ interface MatchProfileDialogProps {
 
 /** Quick look at a candidate before accepting/rejecting them. */
 export function MatchProfileDialog({ match, onOpenChange, onDecide, busy }: MatchProfileDialogProps) {
+  const t = useTranslations('clientDetails.matches')
+  const tSource = useTranslations('lookups.requestSource')
+  const format = useFormat()
+
   return (
     <Dialog open={match !== null} onOpenChange={onOpenChange}>
       {match ? (
-        <DialogContent size="sm" title="ملف المرشح">
+        <DialogContent size="sm" title={t('profileDialog.title')}>
           <DialogBody>
             <div className="flex items-center gap-3 rounded-panel border border-line p-4">
               <Avatar name={match.matchName} size="lg" />
               <p className="text-heading text-ink">{match.matchName}</p>
             </div>
             <dl className="grid grid-cols-2 gap-y-3 text-body">
-              <dt className="text-ink-muted">نسبة التطابق</dt>
-              <dd>{formatPercent(match.score)}</dd>
-              <dt className="text-ink-muted">نوع الطلب</dt>
-              <dd>{labelOf(requestSourceOptions, match.source)}</dd>
-              <dt className="text-ink-muted">التاريخ</dt>
-              <dd>{formatDateTime(match.createdAt)}</dd>
-              <dt className="text-ink-muted">الحالة</dt>
+              <dt className="text-ink-muted">{t('columns.score')}</dt>
+              <dd>{format.percent(match.score)}</dd>
+              <dt className="text-ink-muted">{t('columns.source')}</dt>
+              <dd>{tSource(match.source)}</dd>
+              <dt className="text-ink-muted">{t('columns.date')}</dt>
+              <dd>{format.dateTime(match.createdAt)}</dd>
+              <dt className="text-ink-muted">{t('columns.status')}</dt>
               <dd>
-                <StatusBadge tone={matchStatusMeta[match.status].tone}>
-                  {matchStatusMeta[match.status].label}
-                </StatusBadge>
+                <StatusBadge tone={reviewStatusTone[match.status]}>{t(`status.${match.status}`)}</StatusBadge>
               </dd>
             </dl>
           </DialogBody>
@@ -48,7 +51,7 @@ export function MatchProfileDialog({ match, onOpenChange, onDecide, busy }: Matc
               disabled={busy || match.status === 'rejected'}
               onClick={() => onDecide('rejected')}
             >
-              رفض
+              {t('reject')}
             </Button>
             <Button
               variant="positive"
@@ -56,7 +59,7 @@ export function MatchProfileDialog({ match, onOpenChange, onDecide, busy }: Matc
               disabled={busy || match.status === 'accepted'}
               onClick={() => onDecide('accepted')}
             >
-              قبول
+              {t('accept')}
             </Button>
           </DialogFooter>
         </DialogContent>

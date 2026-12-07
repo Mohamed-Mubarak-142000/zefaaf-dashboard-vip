@@ -1,0 +1,140 @@
+{
+  "fields": {
+    "age": "عمر",
+    "maritalStatus": "ازدواجی حیثیت",
+    "education": "تعلیمی سطح",
+    "jobLevel": "ملازمت کا درجہ",
+    "height": "قد",
+    "weight": "وزن",
+    "health": "صحت کی حالت",
+    "religiosity": "دینی رجحان",
+    "smoking": "تمباکو نوشی",
+    "alcohol": "شراب",
+    "alcoholConsumption": "شراب نوشی",
+    "skinColor": "رنگت",
+    "marriageReadiness": "شادی کے لیے تیاری",
+    "relocation": "کسی اور جگہ منتقل ہو کر رہنے کا ارادہ",
+    "relocationPlans": "منتقلی اور رہائش کے منصوبے",
+    "traits": "شخصی خصوصیات",
+    "interests": "ذاتی دلچسپیاں",
+    "housing": "رہائش کی صورتحال",
+    "income": "ماہانہ آمدنی",
+    "dowry": "حق مہر",
+    "gold": "سونا",
+    "jobStability": "ملازمت کا استحکام",
+    "maxAge": "زیادہ سے زیادہ عمر",
+    "minAge": "کم از کم عمر",
+    "countries": "ممالک",
+    "nationalities": "قومیتیں",
+    "excludedNationalities": "خارج شدہ قومیتیں",
+    "marriageType": "شادی کی قسم",
+    "familyPlans": "خاندان بنانے کے منصوبے",
+    "minHeight": "کم از کم قد",
+    "maxHeight": "زیادہ سے زیادہ قد"
+  },
+  "units": {
+    "cm": "سینٹی میٹر",
+    "kg": "کلوگرام"
+  },
+  "options": {
+    "maritalStatus": {
+      "single": "غیر شادی شدہ",
+      "divorced": "طلاق یافتہ",
+      "widowed": "بیوہ / رنڈوا"
+    },
+    "education": {
+      "highSchool": "ہائی اسکول",
+      "diploma": "ڈپلومہ",
+      "bachelor": "بیچلرز",
+      "master": "ماسٹرز",
+      "doctorate": "ڈاکٹریٹ"
+    },
+    "jobLevel": {
+      "student": "طالب علم",
+      "employee": "ملازم",
+      "manager": "مینیجر",
+      "businessOwner": "کاروبار کا مالک",
+      "unemployed": "بے روزگار"
+    },
+    "health": {
+      "healthy": "صحت مند",
+      "chronicIllness": "دائمی بیماری",
+      "disability": "معذوری"
+    },
+    "religiosity": {
+      "veryCommitted": "بہت پابند",
+      "committed": "پابند",
+      "moderate": "معتدل"
+    },
+    "frequency": {
+      "yes": "ہاں",
+      "no": "نہیں",
+      "sometimes": "کبھی کبھار"
+    },
+    "skinColor": {
+      "fair": "گوری",
+      "wheatish": "گندمی",
+      "tan": "سانولی",
+      "dark": "گہری"
+    },
+    "marriageReadiness": {
+      "immediately": "فوراً",
+      "withinSixMonths": "6 ماہ کے اندر",
+      "withinYear": "ایک سال کے اندر",
+      "undecided": "طے نہیں"
+    },
+    "relocation": {
+      "willing": "منتقل ہونے کو تیار",
+      "notWilling": "تیار نہیں",
+      "depends": "حالات پر منحصر"
+    },
+    "traits": {
+      "calm": "پرسکون",
+      "social": "ملنسار",
+      "ambitious": "پرعزم",
+      "cheerful": "خوش مزاج"
+    },
+    "interests": {
+      "reading": "مطالعہ",
+      "travel": "سفر",
+      "sports": "کھیل",
+      "arts": "فنون"
+    },
+    "housing": {
+      "owned": "ذاتی",
+      "rented": "کرائے پر",
+      "withFamily": "خاندان کے ساتھ"
+    },
+    "income": {
+      "under1000": "1000$ سے کم",
+      "from1000To3000": "1000$ - 3000$",
+      "from3000To6000": "3000$ - 6000$",
+      "over6000": "6000$ سے زیادہ"
+    },
+    "dowry": {
+      "symbolic": "علامتی",
+      "moderate": "درمیانہ",
+      "negotiable": "باہمی رضامندی سے"
+    },
+    "gold": {
+      "notRequired": "شرط نہیں",
+      "symbolicSet": "علامتی زیورات",
+      "negotiable": "باہمی رضامندی سے"
+    },
+    "jobStability": {
+      "stable": "مستحکم",
+      "unstable": "غیر مستحکم",
+      "freelance": "فری لانس"
+    },
+    "marriageType": {
+      "traditional": "روایتی شادی",
+      "withResidence": "رہائش کے ساتھ شادی",
+      "remote": "دور رہ کر شادی"
+    },
+    "familyPlans": {
+      "wantsChildren": "بچے چاہتے ہیں",
+      "noChildren": "بچے نہیں چاہتے",
+      "later": "بعد میں"
+    }
+  }
+}

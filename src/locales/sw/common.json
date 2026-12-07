@@ -1,0 +1,43 @@
+{
+  "appTitle": "Dashibodi ya Usaidizi — Zefaaf",
+  "brand": "Zefaaf",
+  "supportPanel": "Dashibodi ya Usaidizi",
+  "actions": {
+    "view": "Tazama",
+    "viewItem": "Tazama {name}",
+    "close": "Funga",
+    "backHome": "Rudi mwanzo",
+    "increase": "Ongeza",
+    "decrease": "Punguza",
+    "replaceItem": "Badilisha {label}",
+    "uploadItem": "Pakia {label}"
+  },
+  "placeholders": {
+    "select": "Chagua",
+    "search": "Tafuta",
+    "date": "Chagua tarehe"
+  },
+  "status": {
+    "loading": "Inapakia"
+  },
+  "pagination": {
+    "label": "Uelekezaji wa kurasa",
+    "previous": "Ukurasa uliotangulia",
+    "next": "Ukurasa unaofuata",
+    "zoomIn": "Kuza",
+    "zoomOut": "Punguza ukubwa"
+  },
+  "errors": {
+    "unexpected": "Hitilafu isiyotarajiwa imetokea. Tafadhali jaribu tena.",
+    "notFound": "Ukurasa haukupatikana.",
+    "pageLoad": "Hitilafu imetokea wakati wa kupakia ukurasa huu."
+  },
+  "upload": {
+    "unsupportedType": "Muundo hautumiki. Tumia JPG, PNG au WEBP.",
+    "tooLarge": "Ukubwa wa picha unazidi MB {max}."
+  },
+  "language": {
+    "label": "Lugha",
+    "change": "Badilisha lugha"
+  }
+}

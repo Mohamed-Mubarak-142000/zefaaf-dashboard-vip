@@ -1,0 +1,39 @@
+{
+  "title": "소개 요청",
+  "stats": {
+    "pending": {
+      "title": "대기 중인 요청",
+      "subtitle": "모든 대기 중인 요청"
+    },
+    "accepted": {
+      "title": "수락된 요청",
+      "subtitle": "모든 수락된 요청"
+    },
+    "rejected": {
+      "title": "거절된 요청",
+      "subtitle": "모든 거절된 요청"
+    }
+  },
+  "filters": {
+    "status": "요청 상태",
+    "source": "요청 유형",
+    "date": "요청일",
+    "allStatuses": "모든 상태",
+    "allSources": "전체"
+  },
+  "columns": {
+    "requester": "요청자",
+    "candidate": "후보자",
+    "source": "요청 유형",
+    "createdAt": "요청일",
+    "status": "요청 상태",
+    "actions": "작업"
+  },
+  "detailsSoon": "요청 상세 정보는 곧 제공될 예정입니다",
+  "empty": {
+    "all": "소개 요청이 없습니다.",
+    "pending": "대기 중인 소개 요청이 없습니다.",
+    "accepted": "수락된 소개 요청이 없습니다.",
+    "rejected": "거절된 소개 요청이 없습니다."
+  }
+}

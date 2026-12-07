@@ -1,0 +1,151 @@
+{
+  "title": "Client details",
+  "viewAsClient": "View as client account",
+  "notFound": "This client could not be found.",
+  "tabs": {
+    "profile": "Profile & identity",
+    "preferences": "Details & preferences",
+    "search": "Candidate search",
+    "matches": "Match results",
+    "sent": "Sent nominations"
+  },
+  "header": {
+    "showPassword": "Show password",
+    "copyEmail": "Copy email",
+    "emailCopied": "Email copied",
+    "documents": {
+      "submitted": "Documents submitted",
+      "notSubmitted": "Documents not submitted"
+    }
+  },
+  "credentials": {
+    "title": "Login credentials",
+    "email": "Email",
+    "password": "Password"
+  },
+  "identity": {
+    "title": "Identity verification",
+    "description": "If the client sent their photos via WhatsApp, you can upload them here on their behalf — the identity will be marked as verified right after the upload.",
+    "formats": "Supported formats: JPG, PNG and WEBP, up to {max} MB per image.",
+    "submit": "Upload & verify identity"
+  },
+  "profile": {
+    "title": "Profile",
+    "sections": {
+      "contact": "Contact details",
+      "location": "Location & gender",
+      "service": "Service period"
+    },
+    "fields": {
+      "name": "Full name",
+      "email": "Email",
+      "dialCode": "Dial code",
+      "phone": "Phone",
+      "gender": "Gender",
+      "country": "Country",
+      "nationality": "Nationality",
+      "governorate": "Governorate",
+      "serviceStartAt": "Service start date",
+      "serviceEndAt": "Service end date"
+    },
+    "submit": "Save profile"
+  },
+  "preferences": {
+    "account": {
+      "title": "Account holder details",
+      "description": "Describes the VIP account holder ({gender})."
+    },
+    "partner": {
+      "title": "Partner preferences",
+      "description": "What the account holder is looking for in a life partner — leave any field empty to skip that filter."
+    },
+    "submit": "Save details & preferences"
+  },
+  "search": {
+    "title": "Find candidates",
+    "description": "Search the platform for new candidates based on the partner preferences saved above. Candidates who were already reviewed will not appear again. The search runs in the background in batches of 20 candidates — results appear automatically once it finishes.",
+    "lastRunLabel": "Last search",
+    "lastRun": "Last search ({engine})",
+    "scanned": "{count, plural, one {Scanned {countLabel} candidate} other {Scanned {countLabel} candidates}}",
+    "found": "{count, plural, one {Found {countLabel} match} other {Found {countLabel} matches}}",
+    "engines": {
+      "ai": "AI",
+      "system": "System algorithm"
+    },
+    "systemHint": "Use the system algorithm if the AI service is unreachable (for example, when working locally without internet). It matches the saved preferences directly against the database without any external service.",
+    "runAi": "Search with AI",
+    "runSystem": "Search with system algorithm",
+    "progress": {
+      "title": "Searching",
+      "doneTitle": "Search complete",
+      "starting": "Starting search",
+      "doneSummary": "{found, plural, one {Search complete — found {foundLabel} match} other {Search complete — found {foundLabel} matches}}",
+      "runningSummary": "{scanned, plural, one {Scanned {scannedLabel} candidate} other {Scanned {scannedLabel} candidates}} — {found, plural, one {found {foundLabel} match} other {found {foundLabel} matches}}",
+      "showResults": "View results",
+      "stopAndShow": "Stop search & view current results"
+    }
+  },
+  "matches": {
+    "title": "Match results",
+    "summary": "{count, plural, one {{countLabel} candidate, sorted by match score — top 20 per page.} other {{countLabel} candidates, sorted by match score — top 20 per page.}}",
+    "cannotSend": {
+      "title": "Nomination emails can't be sent to this client yet",
+      "description": "Waiting for the client to choose whether to show their photo before sending is enabled."
+    },
+    "statusFilter": "Filter by status",
+    "status": {
+      "all": "All",
+      "pending": "In review",
+      "accepted": "Accepted",
+      "rejected": "Rejected"
+    },
+    "searchPlaceholder": "Search by candidate name",
+    "source": "Source",
+    "allSources": "All sources",
+    "submitSearch": "Search",
+    "selectAll": "Select all",
+    "bulk": {
+      "label": "Bulk actions",
+      "clear": "Clear selection",
+      "reject": "Reject selected ({count})",
+      "accept": "Accept selected ({count})"
+    },
+    "empty": "No match results in this category.",
+    "columns": {
+      "name": "Name",
+      "score": "Match score",
+      "source": "Request type",
+      "date": "Date",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "selectRow": "Select {name}",
+    "viewProfile": "View profile",
+    "reject": "Reject",
+    "accept": "Accept",
+    "profileDialog": {
+      "title": "Candidate profile"
+    }
+  },
+  "sent": {
+    "columns": {
+      "candidateName": "Candidate name",
+      "userType": "User type",
+      "sentAt": "Sent on",
+      "method": "Sending method",
+      "membership": "Membership type",
+      "role": "User role",
+      "actions": "Actions"
+    },
+    "method": {
+      "vipSearch": "VIP search"
+    },
+    "membership": {
+      "vipMember": "VIP member"
+    },
+    "role": {
+      "candidate": "Candidate"
+    },
+    "empty": "No nominations have been sent to this client yet."
+  }
+}

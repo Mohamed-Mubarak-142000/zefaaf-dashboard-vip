@@ -1,0 +1,43 @@
+{
+  "appTitle": "Qoʻllab-quvvatlash paneli — Zefaaf",
+  "brand": "Zefaaf",
+  "supportPanel": "Qoʻllab-quvvatlash paneli",
+  "actions": {
+    "view": "Koʻrish",
+    "viewItem": "{name} — koʻrish",
+    "close": "Yopish",
+    "backHome": "Bosh sahifaga qaytish",
+    "increase": "Oshirish",
+    "decrease": "Kamaytirish",
+    "replaceItem": "Almashtirish: {label}",
+    "uploadItem": "Yuklash: {label}"
+  },
+  "placeholders": {
+    "select": "Tanlang",
+    "search": "Qidirish",
+    "date": "Sanani tanlang"
+  },
+  "status": {
+    "loading": "Yuklanmoqda"
+  },
+  "pagination": {
+    "label": "Sahifalash",
+    "previous": "Oldingi sahifa",
+    "next": "Keyingi sahifa",
+    "zoomIn": "Kattalashtirish",
+    "zoomOut": "Kichiklashtirish"
+  },
+  "errors": {
+    "unexpected": "Kutilmagan xatolik yuz berdi. Qaytadan urinib koʻring.",
+    "notFound": "Sahifa topilmadi.",
+    "pageLoad": "Sahifani yuklashda kutilmagan xatolik yuz berdi."
+  },
+  "upload": {
+    "unsupportedType": "Format qoʻllab-quvvatlanmaydi. JPG, PNG yoki WEBP dan foydalaning.",
+    "tooLarge": "Rasm hajmi {max} MB dan oshadi."
+  },
+  "language": {
+    "label": "Til",
+    "change": "Tilni oʻzgartirish"
+  }
+}

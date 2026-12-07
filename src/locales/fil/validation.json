@@ -1,0 +1,13 @@
+{
+  "required": "Kinakailangan ang field na ito",
+  "fullName": "Ilagay ang buong pangalan",
+  "email": "Hindi wastong email address",
+  "phone": "Hindi wastong numero ng telepono",
+  "dialCode": "Pumili ng dial code",
+  "gender": "Pumili ng kasarian",
+  "country": "Pumili ng bansa",
+  "nationality": "Pumili ng nasyonalidad",
+  "serviceStartAt": "Ilagay ang petsa ng pagsisimula ng serbisyo",
+  "rejectReason": "Isulat ang dahilan ng pagtanggi (hindi bababa sa 5 character)",
+  "tooLong": "Masyadong mahaba ang teksto"
+}

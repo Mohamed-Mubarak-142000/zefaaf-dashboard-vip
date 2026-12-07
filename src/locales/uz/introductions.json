@@ -1,0 +1,39 @@
+{
+  "title": "Tanishuv soʻrovlari",
+  "stats": {
+    "pending": {
+      "title": "Kutilayotgan soʻrovlar",
+      "subtitle": "Barcha kutilayotgan soʻrovlar"
+    },
+    "accepted": {
+      "title": "Qabul qilingan soʻrovlar",
+      "subtitle": "Barcha qabul qilingan soʻrovlar"
+    },
+    "rejected": {
+      "title": "Rad etilgan soʻrovlar",
+      "subtitle": "Barcha rad etilgan soʻrovlar"
+    }
+  },
+  "filters": {
+    "status": "Soʻrov holati",
+    "source": "Soʻrov turi",
+    "date": "Soʻrov sanasi",
+    "allStatuses": "Barcha holatlar",
+    "allSources": "Barchasi"
+  },
+  "columns": {
+    "requester": "Soʻrov yuboruvchi",
+    "candidate": "Nomzod",
+    "source": "Soʻrov turi",
+    "createdAt": "Soʻrov sanasi",
+    "status": "Soʻrov holati",
+    "actions": "Amallar"
+  },
+  "detailsSoon": "Soʻrov tafsilotlari tez orada mavjud boʻladi",
+  "empty": {
+    "all": "Tanishuv soʻrovlari yoʻq.",
+    "pending": "Kutilayotgan tanishuv soʻrovlari yoʻq.",
+    "accepted": "Qabul qilingan tanishuv soʻrovlari yoʻq.",
+    "rejected": "Rad etilgan tanishuv soʻrovlari yoʻq."
+  }
+}

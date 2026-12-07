@@ -1,0 +1,13 @@
+{
+  "required": "Dit veld is verplicht",
+  "fullName": "Voer de volledige naam in",
+  "email": "Ongeldig e-mailadres",
+  "phone": "Ongeldig telefoonnummer",
+  "dialCode": "Selecteer een landcode",
+  "gender": "Selecteer een geslacht",
+  "country": "Selecteer een land",
+  "nationality": "Selecteer een nationaliteit",
+  "serviceStartAt": "Voer de startdatum van de dienst in",
+  "rejectReason": "Geef een reden voor de afwijzing op (minimaal 5 tekens)",
+  "tooLong": "De tekst is te lang"
+}

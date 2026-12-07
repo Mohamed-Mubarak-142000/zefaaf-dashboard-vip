@@ -1,0 +1,72 @@
+{
+  "title": "Kërkesa për ndryshim të të dhënave",
+  "empty": "Nuk ka kërkesa në këtë kategori.",
+  "tabs": {
+    "label": "Statusi i kërkesave",
+    "pending": "Në pritje",
+    "accepted": "Të pranuara",
+    "rejected": "Të refuzuara"
+  },
+  "kind": {
+    "profile": "Ndryshim i të dhënave personale",
+    "identity_photos": "Ndryshim i fotove të identitetit"
+  },
+  "status": {
+    "pending": "Në shqyrtim"
+  },
+  "columns": {
+    "name": "Emri",
+    "email": "E-mail",
+    "kind": "Lloji i kërkesës",
+    "createdAt": "Data e kërkesës",
+    "status": "Statusi",
+    "actions": "Veprime"
+  },
+  "dialog": {
+    "title": "Detajet e kërkesës për ndryshim",
+    "kindTitle": {
+      "profile": "Kërkesë për ndryshim të profilit",
+      "identity_photos": "Kërkesë për ndryshim të fotove të identitetit"
+    },
+    "info": {
+      "status": "Statusi i kërkesës",
+      "createdAt": "Data e kërkesës",
+      "decidedBy": "Vendosur nga",
+      "decidedAt": "Data e vendimit"
+    },
+    "changesTitle": "Ndryshimet",
+    "changes": {
+      "field": "Fusha",
+      "previous": "Vlera e mëparshme",
+      "next": "Vlera e re",
+      "actions": "Veprime"
+    },
+    "identityPhoto": "Foto e identitetit",
+    "previousIdentityPhoto": "Foto e mëparshme e identitetit",
+    "newIdentityPhoto": "Foto e re e identitetit",
+    "save": "Ruaj"
+  },
+  "fields": {
+    "age": "Mosha",
+    "job": "Profesioni"
+  },
+  "decision": {
+    "accept": "Prano",
+    "reject": "Refuzo",
+    "accepted": "Pranuar",
+    "rejected": "Refuzuar",
+    "acceptItem": "Prano {label}",
+    "rejectItem": "Refuzo {label}",
+    "undoItem": "Anulo vendimin për {label}"
+  },
+  "rejectDialog": {
+    "title": "Refuzo kërkesën për ndryshim",
+    "description": "Ju lutemi shpjegoni pse u refuzua ndryshimi. Përdoruesi do të njoftohet për arsyen.",
+    "reasonLabel": "Arsyeja e refuzimit",
+    "reasonPlaceholder": "Shkruani arsyen e refuzimit këtu...",
+    "submit": "Dërgo"
+  },
+  "toast": {
+    "saved": "Vendimi për kërkesën e ndryshimit u ruajt"
+  }
+}

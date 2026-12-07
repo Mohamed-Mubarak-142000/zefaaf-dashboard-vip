@@ -1,0 +1,36 @@
+{
+  "comingSoon": {
+    "fallbackTitle": "Próximamente",
+    "message": "Esta sección está en desarrollo y estará disponible pronto."
+  },
+  "home": {
+    "welcome": "Bienvenido de nuevo",
+    "intro": "Este es su panel principal. Desde aquí puede seguir su cuenta y sus propuestas.",
+    "verify": {
+      "title": "Un último paso antes de ver sus propuestas",
+      "body": "Para ver las propuestas que nuestro equipo ha seleccionado para usted, primero debe verificar su identidad. Es un paso rápido y confidencial que ayuda a proteger su seguridad y la de todos los miembros de la plataforma.",
+      "documentsMissing": "Su identidad aún no ha sido verificada. Envíe sus fotos ahora para que nuestro equipo pueda empezar a revisarlas.",
+      "action": "Verifique su identidad ahora"
+    },
+    "tiles": {
+      "nominations": "Total de propuestas",
+      "identity": "Estado de verificación de identidad",
+      "service": "Estado del servicio",
+      "serviceNotStarted": "Aún no iniciado"
+    }
+  },
+  "subscription": {
+    "notStarted": {
+      "title": "Su servicio aún no ha comenzado",
+      "body": "Su período de servicio (tres meses completos) comienza en cuanto reciba su primera propuesta aprobada por el equipo de soporte. El tiempo dedicado a verificar su identidad y a buscar a los mejores candidatos no cuenta dentro de su período de servicio."
+    },
+    "serviceStatus": "Estado del servicio: {status}"
+  },
+  "photoConsent": {
+    "question": "¿Acepta mostrar su foto de perfil a los candidatos varones?",
+    "body": "Los perfiles con foto generan más confianza e interés entre los candidatos, lo que aumenta las posibilidades de aceptación y de recibir respuestas. Elija lo que le convenga.",
+    "accept": "Sí, acepto mostrar mi foto",
+    "decline": "No, prefiero ocultar mi foto",
+    "saved": "Su elección se ha guardado"
+  }
+}

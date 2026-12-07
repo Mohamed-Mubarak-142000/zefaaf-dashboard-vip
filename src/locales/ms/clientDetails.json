@@ -1,0 +1,151 @@
+{
+  "title": "Butiran pelanggan",
+  "viewAsClient": "Lihat sebagai akaun pelanggan",
+  "notFound": "Pelanggan ini tidak ditemui.",
+  "tabs": {
+    "profile": "Profil & identiti",
+    "preferences": "Butiran & pilihan",
+    "search": "Carian calon",
+    "matches": "Hasil padanan",
+    "sent": "Pencalonan dihantar"
+  },
+  "header": {
+    "showPassword": "Tunjukkan kata laluan",
+    "copyEmail": "Salin e-mel",
+    "emailCopied": "E-mel disalin",
+    "documents": {
+      "submitted": "Telah dihantar",
+      "notSubmitted": "Belum dihantar"
+    }
+  },
+  "credentials": {
+    "title": "Butiran log masuk",
+    "email": "E-mel",
+    "password": "Kata laluan"
+  },
+  "identity": {
+    "title": "Pengesahan identiti",
+    "description": "Jika pelanggan menghantar fotonya melalui WhatsApp, anda boleh memuat naiknya di sini bagi pihaknya — identiti akan dianggap disahkan sebaik sahaja dimuat naik.",
+    "formats": "Format yang disokong: JPG, PNG dan WEBP, maksimum {max} MB setiap imej.",
+    "submit": "Muat naik & sahkan identiti"
+  },
+  "profile": {
+    "title": "Profil",
+    "sections": {
+      "contact": "Butiran hubungan",
+      "location": "Lokasi & jantina",
+      "service": "Tempoh perkhidmatan"
+    },
+    "fields": {
+      "name": "Nama penuh",
+      "email": "E-mel",
+      "dialCode": "Kod dail",
+      "phone": "Telefon",
+      "gender": "Jantina",
+      "country": "Negara",
+      "nationality": "Kewarganegaraan",
+      "governorate": "Wilayah",
+      "serviceStartAt": "Tarikh mula perkhidmatan",
+      "serviceEndAt": "Tarikh tamat perkhidmatan"
+    },
+    "submit": "Simpan profil"
+  },
+  "preferences": {
+    "account": {
+      "title": "Butiran pemilik akaun",
+      "description": "Menerangkan pemilik akaun VIP itu sendiri ({gender})."
+    },
+    "partner": {
+      "title": "Pilihan pasangan",
+      "description": "Apa yang dicari oleh pemilik akaun dalam pasangan hidup — biarkan mana-mana medan kosong untuk melangkau penapis itu."
+    },
+    "submit": "Simpan butiran & pilihan"
+  },
+  "search": {
+    "title": "Cari calon",
+    "description": "Cari calon baharu di platform berdasarkan pilihan pasangan yang disimpan di atas. Calon yang telah disemak tidak akan muncul lagi. Carian berjalan di latar belakang dalam kelompok 20 calon — hasil akan muncul secara automatik sebaik sahaja selesai.",
+    "lastRunLabel": "Carian terakhir",
+    "lastRun": "Carian terakhir ({engine})",
+    "scanned": "{count, plural, other {{countLabel} calon diimbas}}",
+    "found": "{count, plural, other {{countLabel} padanan ditemui}}",
+    "engines": {
+      "ai": "AI",
+      "system": "Algoritma sistem"
+    },
+    "systemHint": "Gunakan algoritma sistem jika perkhidmatan AI tidak dapat dicapai (contohnya semasa bekerja secara setempat tanpa internet). Ia memadankan pilihan yang disimpan terus daripada pangkalan data tanpa sebarang perkhidmatan luaran.",
+    "runAi": "Cari dengan AI",
+    "runSystem": "Cari dengan algoritma sistem",
+    "progress": {
+      "title": "Sedang mencari",
+      "doneTitle": "Carian selesai",
+      "starting": "Memulakan carian",
+      "doneSummary": "{found, plural, other {Carian selesai — {foundLabel} padanan ditemui}}",
+      "runningSummary": "{scanned, plural, other {{scannedLabel} calon diimbas}} — {found, plural, other {{foundLabel} padanan ditemui}}",
+      "showResults": "Lihat hasil",
+      "stopAndShow": "Hentikan carian & lihat hasil semasa"
+    }
+  },
+  "matches": {
+    "title": "Hasil padanan",
+    "summary": "{count, plural, other {{countLabel} calon, disusun mengikut skor padanan — 20 teratas setiap halaman.}}",
+    "cannotSend": {
+      "title": "E-mel pencalonan belum boleh dihantar kepada pelanggan ini",
+      "description": "Menunggu pelanggan memilih sama ada untuk memaparkan fotonya sebelum penghantaran diaktifkan."
+    },
+    "statusFilter": "Tapis mengikut status",
+    "status": {
+      "all": "Semua",
+      "pending": "Sedang disemak",
+      "accepted": "Diterima",
+      "rejected": "Ditolak"
+    },
+    "searchPlaceholder": "Cari mengikut nama calon",
+    "source": "Sumber",
+    "allSources": "Semua sumber",
+    "submitSearch": "Cari",
+    "selectAll": "Pilih semua",
+    "bulk": {
+      "label": "Tindakan pukal",
+      "clear": "Kosongkan pilihan",
+      "reject": "Tolak yang dipilih ({count})",
+      "accept": "Terima yang dipilih ({count})"
+    },
+    "empty": "Tiada hasil padanan dalam kategori ini.",
+    "columns": {
+      "name": "Nama",
+      "score": "Skor padanan",
+      "source": "Jenis permohonan",
+      "date": "Tarikh",
+      "status": "Status",
+      "actions": "Tindakan"
+    },
+    "selectRow": "Pilih {name}",
+    "viewProfile": "Lihat profil",
+    "reject": "Tolak",
+    "accept": "Terima",
+    "profileDialog": {
+      "title": "Profil calon"
+    }
+  },
+  "sent": {
+    "columns": {
+      "candidateName": "Nama calon",
+      "userType": "Jenis pengguna",
+      "sentAt": "Tarikh dihantar",
+      "method": "Kaedah penghantaran",
+      "membership": "Jenis keahlian",
+      "role": "Peranan pengguna",
+      "actions": "Tindakan"
+    },
+    "method": {
+      "vipSearch": "Carian VIP"
+    },
+    "membership": {
+      "vipMember": "Ahli VIP"
+    },
+    "role": {
+      "candidate": "Calon"
+    },
+    "empty": "Belum ada pencalonan dihantar kepada pelanggan ini."
+  }
+}

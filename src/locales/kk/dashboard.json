@@ -1,0 +1,35 @@
+{
+  "title": "Басты бет",
+  "stats": {
+    "totalVip": {
+      "title": "Барлық VIP клиенттер",
+      "subtitle": "Қызметтің барлық клиенттері"
+    },
+    "activeService": {
+      "title": "Белсенді қызмет",
+      "subtitle": "Орындалып жатқан өтініштер"
+    },
+    "pendingIdentity": {
+      "title": "Жеке басты растауды күтуде",
+      "subtitle": "Растау аяқталмаған"
+    },
+    "pendingNominations": {
+      "title": "Күтудегі ұсыныстар",
+      "subtitle": "Тексеруді күтуде"
+    },
+    "pendingIntroductions": {
+      "title": "Күтудегі танысу өтініштері",
+      "subtitle": "Жауап күтуде"
+    }
+  },
+  "awaitingReview": {
+    "title": "Ұсыныстарды тексеруді күтіп отырған клиенттер",
+    "bestMatch": "Ең жақсы сәйкестік: {match}",
+    "empty": "Тексеруді күтіп отырған клиенттер жоқ."
+  },
+  "pendingIntroductions": {
+    "title": "Тексеруді күтіп отырған танысу өтініштері",
+    "meta": "{candidate} · {time}",
+    "empty": "Күтудегі танысу өтініштері жоқ."
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "list": {
+    "title": "VIP müştərilər",
+    "stats": {
+      "total": {
+        "title": "Ümumi VIP müştərilər",
+        "subtitle": "Xidmətin bütün müştəriləri"
+      },
+      "active": {
+        "title": "Aktiv xidmət",
+        "subtitle": "İcrada olan sorğular"
+      },
+      "pendingIdentity": {
+        "title": "Şəxsiyyət təsdiqini gözləyənlər",
+        "subtitle": "Təsdiq tamamlanmayıb"
+      },
+      "searching": {
+        "title": "Axtarış davam edir",
+        "subtitle": "Axtarılır"
+      }
+    },
+    "filters": {
+      "identity": {
+        "label": "Şəxsiyyət statusu",
+        "options": {
+          "all": "Bütün statuslar",
+          "verified": "Təsdiqlənib",
+          "in_review": "Yoxlanılır",
+          "unverified": "Təsdiqlənməyib"
+        }
+      },
+      "service": {
+        "label": "Xidmət statusu",
+        "options": {
+          "all": "Bütün statuslar",
+          "active": "Aktiv",
+          "awaiting_nomination": "Təklif gözlənilir",
+          "not_started": "Hələ başlamayıb"
+        }
+      },
+      "range": {
+        "label": "Ən yenilər"
+      }
+    },
+    "addClient": "Müştərini əl ilə əlavə et",
+    "columns": {
+      "name": "İstifadəçi adı",
+      "contact": "Əlaqə",
+      "country": "Ölkə",
+      "identity": "Şəxsiyyət",
+      "service": "Xidmət",
+      "createdAt": "Yaradılma tarixi",
+      "actions": "Əməliyyatlar"
+    },
+    "empty": {
+      "noResults": "\"{query}\" üzrə nəticə yoxdur.",
+      "noClients": "Hələ müştəri yoxdur."
+    }
+  },
+  "search": {
+    "placeholder": "Müştəriləri burada axtarın"
+  },
+  "addDialog": {
+    "title": "VIP müştərini əl ilə əlavə et",
+    "notice": "Bundan əvvəl WhatsApp vasitəsilə əlaqə saxlanılmış və xidmətin haqqını artıq ödəmiş müştərini əlavə etmək üçün istifadə edin — yerli agent kodu tələb olunmur. Müştəri üçün hesab yaradılacaq və giriş məlumatları onun e-poçtuna göndəriləcək.",
+    "fields": {
+      "name": {
+        "label": "Tam ad",
+        "placeholder": "Tam adı daxil edin"
+      },
+      "email": {
+        "label": "E-poçt",
+        "placeholder": "E-poçt ünvanını daxil edin"
+      },
+      "dialCode": {
+        "label": "Ölkə kodu"
+      },
+      "phone": {
+        "label": "Telefon",
+        "placeholder": "Telefon nömrəsini daxil edin"
+      },
+      "gender": {
+        "label": "Cins"
+      },
+      "country": {
+        "label": "Ölkə"
+      },
+      "nationality": {
+        "label": "Vətəndaşlıq"
+      },
+      "serviceStartAt": {
+        "label": "Xidmətin başlama tarixi",
+        "hint": "WhatsApp vasitəsilə faktiki ödəniş tarixi — xidmət bu tarixdən etibarən üç ay davam edir.",
+        "placeholder": "Xidmətin başlama tarixini daxil edin"
+      }
+    },
+    "submit": "Hesab yarat və giriş məlumatlarını göndər"
+  },
+  "toasts": {
+    "clientCreated": "Hesab yaradıldı və giriş məlumatları göndərildi",
+    "profileSaved": "Profil yadda saxlanıldı",
+    "documentsUploaded": "Fotolar yükləndi və şəxsiyyət təsdiqləndi",
+    "preferencesSaved": "Məlumatlar və üstünlüklər yadda saxlanıldı",
+    "matchesReviewed": "{count, plural, =1 {Namizəd} other {{countLabel} namizəd}} {decision, select, accepted {qəbul edildi} other {rədd edildi}}"
+  }
+}

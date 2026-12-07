@@ -1,0 +1,30 @@
+{
+  "title": "Nominasi tertunda",
+  "stats": {
+    "clientsAwaiting": {
+      "title": "Klien VIP menunggu tinjauan",
+      "subtitle": "Semua klien layanan"
+    },
+    "totalPending": {
+      "title": "Total kandidat tertunda",
+      "subtitle": "Semua klien layanan"
+    },
+    "averagePerClient": {
+      "title": "Rata-rata per klien",
+      "subtitle": "Semua klien layanan"
+    }
+  },
+  "sort": {
+    "label": "Urutkan menurut",
+    "count": "Jumlah kandidat tertunda",
+    "oldest": "Nominasi tertunda terlama",
+    "match": "Kecocokan terbaik"
+  },
+  "empty": "Tidak ada nominasi tertunda.",
+  "card": {
+    "pendingCount": "{count, plural, other {{countLabel} kandidat tertunda}}",
+    "oldestPending": "Nominasi tertunda terlama: {time}",
+    "bestMatch": "Kecocokan terbaik: {match}",
+    "review": "Tinjau nominasi {name}"
+  }
+}

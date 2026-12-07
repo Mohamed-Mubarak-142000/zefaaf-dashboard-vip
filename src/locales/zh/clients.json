@@ -1,0 +1,106 @@
+{
+  "list": {
+    "title": "VIP 客户",
+    "stats": {
+      "total": {
+        "title": "VIP 客户总数",
+        "subtitle": "全部服务客户"
+      },
+      "active": {
+        "title": "服务进行中",
+        "subtitle": "跟进中的请求"
+      },
+      "pendingIdentity": {
+        "title": "等待身份验证",
+        "subtitle": "验证未完成"
+      },
+      "searching": {
+        "title": "搜索进行中",
+        "subtitle": "正在搜索"
+      }
+    },
+    "filters": {
+      "identity": {
+        "label": "身份状态",
+        "options": {
+          "all": "全部状态",
+          "verified": "已验证",
+          "in_review": "审核中",
+          "unverified": "未验证"
+        }
+      },
+      "service": {
+        "label": "服务状态",
+        "options": {
+          "all": "全部状态",
+          "active": "进行中",
+          "awaiting_nomination": "等待推荐",
+          "not_started": "尚未开始"
+        }
+      },
+      "range": {
+        "label": "最新"
+      }
+    },
+    "addClient": "手动添加客户",
+    "columns": {
+      "name": "用户名",
+      "contact": "联系方式",
+      "country": "国家",
+      "identity": "身份",
+      "service": "服务",
+      "createdAt": "创建日期",
+      "actions": "操作"
+    },
+    "empty": {
+      "noResults": "没有与“{query}”相关的结果。",
+      "noClients": "暂无客户。"
+    }
+  },
+  "search": {
+    "placeholder": "在此搜索客户"
+  },
+  "addDialog": {
+    "title": "手动添加 VIP 客户",
+    "notice": "用于添加此前通过 WhatsApp 联系并已支付服务费用的客户——无需本地代理代码。系统将为其创建账户，并将登录信息发送至其电子邮箱。",
+    "fields": {
+      "name": {
+        "label": "全名",
+        "placeholder": "输入全名"
+      },
+      "email": {
+        "label": "电子邮箱",
+        "placeholder": "输入电子邮箱"
+      },
+      "dialCode": {
+        "label": "国际区号"
+      },
+      "phone": {
+        "label": "电话",
+        "placeholder": "输入电话号码"
+      },
+      "gender": {
+        "label": "性别"
+      },
+      "country": {
+        "label": "国家"
+      },
+      "nationality": {
+        "label": "国籍"
+      },
+      "serviceStartAt": {
+        "label": "服务开始日期",
+        "hint": "通过 WhatsApp 实际付款的日期——服务期自该日起计算三个月。",
+        "placeholder": "输入服务开始日期"
+      }
+    },
+    "submit": "创建账户并发送登录信息"
+  },
+  "toasts": {
+    "clientCreated": "账户已创建，登录信息已发送",
+    "profileSaved": "个人资料已保存",
+    "documentsUploaded": "照片已上传，身份已验证",
+    "preferencesSaved": "资料和偏好已保存",
+    "matchesReviewed": "已{decision, select, accepted {接受} other {拒绝}}{count, plural, =1 {该候选人} other {{countLabel} 位候选人}}"
+  }
+}

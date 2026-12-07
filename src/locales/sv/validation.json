@@ -1,0 +1,13 @@
+{
+  "required": "Det här fältet är obligatoriskt",
+  "fullName": "Ange fullständigt namn",
+  "email": "Ogiltig e-postadress",
+  "phone": "Ogiltigt telefonnummer",
+  "dialCode": "Välj landsnummer",
+  "gender": "Välj kön",
+  "country": "Välj land",
+  "nationality": "Välj nationalitet",
+  "serviceStartAt": "Ange tjänstens startdatum",
+  "rejectReason": "Skriv en anledning till avslaget (minst 5 tecken)",
+  "tooLong": "Texten är för lång"
+}

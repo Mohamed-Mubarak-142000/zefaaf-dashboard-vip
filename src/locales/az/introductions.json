@@ -1,0 +1,39 @@
+{
+  "title": "Tanışlıq sorğuları",
+  "stats": {
+    "pending": {
+      "title": "Gözləyən sorğular",
+      "subtitle": "Bütün gözləyən sorğular"
+    },
+    "accepted": {
+      "title": "Qəbul edilmiş sorğular",
+      "subtitle": "Bütün qəbul edilmiş sorğular"
+    },
+    "rejected": {
+      "title": "Rədd edilmiş sorğular",
+      "subtitle": "Bütün rədd edilmiş sorğular"
+    }
+  },
+  "filters": {
+    "status": "Sorğunun statusu",
+    "source": "Sorğu növü",
+    "date": "Sorğu tarixi",
+    "allStatuses": "Bütün statuslar",
+    "allSources": "Hamısı"
+  },
+  "columns": {
+    "requester": "Sorğu göndərən",
+    "candidate": "Namizəd",
+    "source": "Sorğu növü",
+    "createdAt": "Sorğu tarixi",
+    "status": "Sorğunun statusu",
+    "actions": "Əməliyyatlar"
+  },
+  "detailsSoon": "Sorğu təfərrüatları tezliklə əlçatan olacaq",
+  "empty": {
+    "all": "Tanışlıq sorğusu yoxdur.",
+    "pending": "Gözləyən tanışlıq sorğusu yoxdur.",
+    "accepted": "Qəbul edilmiş tanışlıq sorğusu yoxdur.",
+    "rejected": "Rədd edilmiş tanışlıq sorğusu yoxdur."
+  }
+}

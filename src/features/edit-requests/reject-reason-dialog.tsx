@@ -1,13 +1,15 @@
 import { zodResolver } from '@hookform/resolvers/zod'
 import { useForm } from 'react-hook-form'
+import { useTranslations } from 'use-intl'
 import { z } from 'zod'
 
 import { Button } from '@/shared/ui/button'
 import { Dialog, DialogBody, DialogContent, DialogFooter } from '@/shared/ui/dialog'
 import { Field, Textarea } from '@/shared/ui/form'
 
+// Messages are keys of `locales/<lang>/validation.json`, translated by <Field>.
 const schema = z.object({
-  reason: z.string().trim().min(5, 'يرجى كتابة سبب الرفض (5 أحرف على الأقل)').max(500),
+  reason: z.string().trim().min(5, 'rejectReason').max(500, 'tooLong'),
 })
 
 interface RejectReasonDialogProps {
@@ -18,6 +20,7 @@ interface RejectReasonDialogProps {
 }
 
 export function RejectReasonDialog({ open, onOpenChange, onSubmit, submitting }: RejectReasonDialogProps) {
+  const t = useTranslations('editRequests.rejectDialog')
   const form = useForm<z.infer<typeof schema>>({
     resolver: zodResolver(schema),
     defaultValues: { reason: '' },
@@ -31,19 +34,17 @@ export function RejectReasonDialog({ open, onOpenChange, onSubmit, submitting }:
         onOpenChange(next)
       }}
     >
-      <DialogContent size="sm" title="رفض طلب التعديل">
+      <DialogContent size="sm" title={t('title')}>
         <form onSubmit={form.handleSubmit(({ reason }) => onSubmit(reason))} noValidate className="contents">
           <DialogBody className="gap-6 pt-6">
-            <p className="text-caption text-ink-strong">
-              يرجى توضيح سبب رفض التعديل، وسيتم إشعار المستخدم بالسبب.
-            </p>
-            <Field label="سبب الرفض" size="sm" error={form.formState.errors.reason?.message}>
-              <Textarea placeholder="اكتب سبب الرفض هنا..." {...form.register('reason')} />
+            <p className="text-caption text-ink-strong">{t('description')}</p>
+            <Field label={t('reasonLabel')} size="sm" error={form.formState.errors.reason?.message}>
+              <Textarea placeholder={t('reasonPlaceholder')} {...form.register('reason')} />
             </Field>
           </DialogBody>
           <DialogFooter>
             <Button type="submit" size="md" className="w-[104px]" loading={submitting}>
-              ارسال
+              {t('submit')}
             </Button>
           </DialogFooter>
         </form>

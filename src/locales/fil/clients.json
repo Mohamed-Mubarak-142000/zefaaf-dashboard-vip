@@ -1,0 +1,106 @@
+{
+  "list": {
+    "title": "Mga VIP na Kliyente",
+    "stats": {
+      "total": {
+        "title": "Kabuuang VIP na kliyente",
+        "subtitle": "Lahat ng kliyente ng serbisyo"
+      },
+      "active": {
+        "title": "Aktibong serbisyo",
+        "subtitle": "Mga kahilingang isinasagawa"
+      },
+      "pendingIdentity": {
+        "title": "Naghihintay ng beripikasyon ng pagkakakilanlan",
+        "subtitle": "Hindi kumpleto ang beripikasyon"
+      },
+      "searching": {
+        "title": "Isinasagawa ang paghahanap",
+        "subtitle": "Naghahanap"
+      }
+    },
+    "filters": {
+      "identity": {
+        "label": "Status ng pagkakakilanlan",
+        "options": {
+          "all": "Lahat ng status",
+          "verified": "Na-verify",
+          "in_review": "Sinusuri",
+          "unverified": "Hindi pa na-verify"
+        }
+      },
+      "service": {
+        "label": "Status ng serbisyo",
+        "options": {
+          "all": "Lahat ng status",
+          "active": "Aktibo",
+          "awaiting_nomination": "Naghihintay ng nominasyon",
+          "not_started": "Hindi pa nagsisimula"
+        }
+      },
+      "range": {
+        "label": "Pinakabago"
+      }
+    },
+    "addClient": "Magdagdag ng kliyente nang manwal",
+    "columns": {
+      "name": "Pangalan ng user",
+      "contact": "Contact",
+      "country": "Bansa",
+      "identity": "Pagkakakilanlan",
+      "service": "Serbisyo",
+      "createdAt": "Petsa ng paggawa",
+      "actions": "Mga aksyon"
+    },
+    "empty": {
+      "noResults": "Walang resulta para sa \"{query}\".",
+      "noClients": "Wala pang kliyente."
+    }
+  },
+  "search": {
+    "placeholder": "Maghanap ng kliyente dito"
+  },
+  "addDialog": {
+    "title": "Magdagdag ng VIP na kliyente nang manwal",
+    "notice": "Para magdagdag ng kliyenteng dati nang nakausap sa WhatsApp at nakapagbayad na para sa serbisyo — hindi kailangan ng code ng lokal na ahente. Gagawan siya ng account at ipapadala sa kanyang email ang mga detalye sa pag-login.",
+    "fields": {
+      "name": {
+        "label": "Buong pangalan",
+        "placeholder": "Ilagay ang buong pangalan"
+      },
+      "email": {
+        "label": "Email",
+        "placeholder": "Ilagay ang email address"
+      },
+      "dialCode": {
+        "label": "Dial code"
+      },
+      "phone": {
+        "label": "Telepono",
+        "placeholder": "Ilagay ang numero ng telepono"
+      },
+      "gender": {
+        "label": "Kasarian"
+      },
+      "country": {
+        "label": "Bansa"
+      },
+      "nationality": {
+        "label": "Nasyonalidad"
+      },
+      "serviceStartAt": {
+        "label": "Petsa ng pagsisimula ng serbisyo",
+        "hint": "Ang aktuwal na petsa ng pagbabayad sa WhatsApp — tatagal ang serbisyo nang tatlong buwan mula sa petsang ito.",
+        "placeholder": "Ilagay ang petsa ng pagsisimula ng serbisyo"
+      }
+    },
+    "submit": "Gumawa ng account at ipadala ang mga detalye sa pag-login"
+  },
+  "toasts": {
+    "clientCreated": "Nagawa ang account at naipadala ang mga detalye sa pag-login",
+    "profileSaved": "Na-save ang profile",
+    "documentsUploaded": "Na-upload ang mga larawan at na-verify ang pagkakakilanlan",
+    "preferencesSaved": "Na-save ang mga detalye at kagustuhan",
+    "matchesReviewed": "{decision, select, accepted {Tinanggap} other {Tinanggihan}} ang {count, plural, =1 {kandidato} one {{countLabel} kandidato} other {{countLabel} na kandidato}}"
+  }
+}

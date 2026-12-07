@@ -1,0 +1,43 @@
+{
+  "appTitle": "지원 대시보드 — Zefaaf",
+  "brand": "Zefaaf",
+  "supportPanel": "지원 대시보드",
+  "actions": {
+    "view": "보기",
+    "viewItem": "{name} 보기",
+    "close": "닫기",
+    "backHome": "홈으로 돌아가기",
+    "increase": "늘리기",
+    "decrease": "줄이기",
+    "replaceItem": "{label} 교체",
+    "uploadItem": "{label} 업로드"
+  },
+  "placeholders": {
+    "select": "선택",
+    "search": "검색",
+    "date": "날짜 선택"
+  },
+  "status": {
+    "loading": "로드 중"
+  },
+  "pagination": {
+    "label": "페이지 이동",
+    "previous": "이전 페이지",
+    "next": "다음 페이지",
+    "zoomIn": "확대",
+    "zoomOut": "축소"
+  },
+  "errors": {
+    "unexpected": "예기치 않은 오류가 발생했습니다. 다시 시도해 주세요.",
+    "notFound": "페이지를 찾을 수 없습니다.",
+    "pageLoad": "페이지를 로드하는 중 예기치 않은 오류가 발생했습니다."
+  },
+  "upload": {
+    "unsupportedType": "지원되지 않는 형식입니다. JPG, PNG 또는 WEBP를 사용하세요.",
+    "tooLarge": "이미지 크기가 {max}MB를 초과합니다."
+  },
+  "language": {
+    "label": "언어",
+    "change": "언어 변경"
+  }
+}

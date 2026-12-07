@@ -1,0 +1,13 @@
+{
+  "required": "Bu sahə mütləqdir",
+  "fullName": "Tam adı daxil edin",
+  "email": "E-poçt ünvanı yanlışdır",
+  "phone": "Telefon nömrəsi yanlışdır",
+  "dialCode": "Ölkə kodunu seçin",
+  "gender": "Cinsi seçin",
+  "country": "Ölkəni seçin",
+  "nationality": "Vətəndaşlığı seçin",
+  "serviceStartAt": "Xidmətin başlama tarixini daxil edin",
+  "rejectReason": "Rədd səbəbini yazın (ən azı 5 simvol)",
+  "tooLong": "Mətn çox uzundur"
+}

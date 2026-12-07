@@ -1,0 +1,72 @@
+{
+  "title": "درخواست‌های ویرایش اطلاعات",
+  "empty": "در این دسته درخواستی وجود ندارد.",
+  "tabs": {
+    "label": "وضعیت درخواست‌ها",
+    "pending": "در انتظار",
+    "accepted": "پذیرفته‌شده",
+    "rejected": "ردشده"
+  },
+  "kind": {
+    "profile": "ویرایش اطلاعات شخصی",
+    "identity_photos": "ویرایش تصاویر هویتی"
+  },
+  "status": {
+    "pending": "در حال بررسی"
+  },
+  "columns": {
+    "name": "نام",
+    "email": "ایمیل",
+    "kind": "نوع درخواست",
+    "createdAt": "تاریخ درخواست",
+    "status": "وضعیت",
+    "actions": "اقدامات"
+  },
+  "dialog": {
+    "title": "جزئیات درخواست ویرایش",
+    "kindTitle": {
+      "profile": "درخواست ویرایش پروفایل",
+      "identity_photos": "درخواست ویرایش تصاویر هویتی"
+    },
+    "info": {
+      "status": "وضعیت درخواست",
+      "createdAt": "تاریخ درخواست",
+      "decidedBy": "تصمیم‌گیرنده",
+      "decidedAt": "تاریخ تصمیم"
+    },
+    "changesTitle": "ویرایش",
+    "changes": {
+      "field": "فیلد",
+      "previous": "اطلاعات قبلی",
+      "next": "اطلاعات جدید",
+      "actions": "اقدامات"
+    },
+    "identityPhoto": "تصویر هویتی",
+    "previousIdentityPhoto": "تصویر هویتی قبلی",
+    "newIdentityPhoto": "تصویر هویتی جدید",
+    "save": "ذخیره"
+  },
+  "fields": {
+    "age": "سن",
+    "job": "شغل"
+  },
+  "decision": {
+    "accept": "پذیرش",
+    "reject": "رد",
+    "accepted": "پذیرفته شد",
+    "rejected": "رد شد",
+    "acceptItem": "پذیرش {label}",
+    "rejectItem": "رد {label}",
+    "undoItem": "لغو تصمیم دربارهٔ {label}"
+  },
+  "rejectDialog": {
+    "title": "رد درخواست ویرایش",
+    "description": "لطفاً دلیل رد ویرایش را توضیح دهید؛ این دلیل به اطلاع کاربر خواهد رسید.",
+    "reasonLabel": "دلیل رد",
+    "reasonPlaceholder": "دلیل رد را اینجا بنویسید...",
+    "submit": "ارسال"
+  },
+  "toast": {
+    "saved": "تصمیم درخواست ویرایش ذخیره شد"
+  }
+}

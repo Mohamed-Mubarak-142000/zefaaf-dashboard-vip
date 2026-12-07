@@ -1,33 +1,35 @@
 import { useQuery } from '@tanstack/react-query'
+import { useTranslations } from 'use-intl'
 
-import { serviceStatusLabel } from '@/features/clients/model'
 import { Panel } from '@/shared/ui/panel'
-import { Spinner } from '@/shared/ui/spinner'
+import { LoadingRegion } from '@/shared/ui/skeleton'
 
 import { memberOverviewQuery } from './api'
-import { MemberHero } from './member-hero'
+import { MemberHero, MemberHeroSkeleton } from './member-hero'
 import { MemberPageHeader } from './member-page-header'
 
 export function SubscriptionPage() {
+  const t = useTranslations('member.subscription')
+  const tNav = useTranslations('nav')
+  const tLookups = useTranslations('lookups.serviceStatus')
   const { data: overview, isPending } = useQuery(memberOverviewQuery())
 
   return (
     <>
-      <MemberPageHeader title="الاشتراك" />
-      {isPending ? (
-        <Spinner className="mx-auto mt-10 size-8 text-brand" />
-      ) : overview?.serviceStatus === 'not_started' ? (
-        <MemberHero title="لم تبدأ خدمتك بعد">
-          <p className="leading-6">
-            ستبدأ مدة خدمتك (ثلاثة أشهر كاملة) بمجرد استلامك أول ترشيح معتمد من فريق الدعم – الوقت الذي
-            يستغرقه التحقق من الهوية والبحث عن أفضل المرشحين لا يُحتسب ضمن مدة خدمتك.
-          </p>
-        </MemberHero>
-      ) : overview ? (
-        <Panel>
-          <p className="text-heading text-ink">حالة الخدمة: {serviceStatusLabel[overview.serviceStatus]}</p>
-        </Panel>
-      ) : null}
+      <MemberPageHeader title={tNav('member.subscription')} />
+      <LoadingRegion loading={isPending} skeleton={<MemberHeroSkeleton />}>
+        {overview?.serviceStatus === 'not_started' ? (
+          <MemberHero title={t('notStarted.title')}>
+            <p className="leading-6">{t('notStarted.body')}</p>
+          </MemberHero>
+        ) : overview ? (
+          <Panel>
+            <p className="text-heading text-ink">
+              {t('serviceStatus', { status: tLookups(overview.serviceStatus) })}
+            </p>
+          </Panel>
+        ) : null}
+      </LoadingRegion>
     </>
   )
 }

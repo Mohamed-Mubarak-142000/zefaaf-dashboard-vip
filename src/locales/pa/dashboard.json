@@ -1,0 +1,35 @@
+{
+  "title": "ਮੁੱਖ ਪੰਨਾ",
+  "stats": {
+    "totalVip": {
+      "title": "ਕੁੱਲ VIP ਕਲਾਇੰਟ",
+      "subtitle": "ਸੇਵਾ ਦੇ ਸਾਰੇ ਕਲਾਇੰਟ"
+    },
+    "activeService": {
+      "title": "ਸਰਗਰਮ ਸੇਵਾ",
+      "subtitle": "ਪੈਰਵੀ ਅਧੀਨ ਬੇਨਤੀਆਂ"
+    },
+    "pendingIdentity": {
+      "title": "ਪਛਾਣ ਦੀ ਤਸਦੀਕ ਦੀ ਉਡੀਕ",
+      "subtitle": "ਅਧੂਰੀ ਤਸਦੀਕ"
+    },
+    "pendingNominations": {
+      "title": "ਬਕਾਇਆ ਨਾਮਜ਼ਦਗੀਆਂ",
+      "subtitle": "ਸਮੀਖਿਆ ਦੀ ਉਡੀਕ"
+    },
+    "pendingIntroductions": {
+      "title": "ਬਕਾਇਆ ਜਾਣ-ਪਛਾਣ ਬੇਨਤੀਆਂ",
+      "subtitle": "ਜਵਾਬ ਦੀ ਉਡੀਕ"
+    }
+  },
+  "awaitingReview": {
+    "title": "ਨਾਮਜ਼ਦਗੀਆਂ ਦੀ ਸਮੀਖਿਆ ਦੀ ਉਡੀਕ ਕਰ ਰਹੇ ਕਲਾਇੰਟ",
+    "bestMatch": "ਸਭ ਤੋਂ ਵਧੀਆ ਮੇਲ: {match}",
+    "empty": "ਕੋਈ ਕਲਾਇੰਟ ਸਮੀਖਿਆ ਦੀ ਉਡੀਕ ਵਿੱਚ ਨਹੀਂ ਹੈ।"
+  },
+  "pendingIntroductions": {
+    "title": "ਸਮੀਖਿਆ ਦੀ ਉਡੀਕ ਵਿੱਚ ਜਾਣ-ਪਛਾਣ ਬੇਨਤੀਆਂ",
+    "meta": "{candidate} · {time}",
+    "empty": "ਕੋਈ ਬਕਾਇਆ ਜਾਣ-ਪਛਾਣ ਬੇਨਤੀ ਨਹੀਂ ਹੈ।"
+  }
+}

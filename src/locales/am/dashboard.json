@@ -1,0 +1,35 @@
+{
+  "title": "መነሻ",
+  "stats": {
+    "totalVip": {
+      "title": "ጠቅላላ የVIP ደንበኞች",
+      "subtitle": "ሁሉም የአገልግሎቱ ደንበኞች"
+    },
+    "activeService": {
+      "title": "ንቁ አገልግሎት",
+      "subtitle": "በሂደት ላይ ያሉ ጥያቄዎች"
+    },
+    "pendingIdentity": {
+      "title": "የማንነት ማረጋገጫ በመጠባበቅ ላይ",
+      "subtitle": "ማረጋገጫው አልተጠናቀቀም"
+    },
+    "pendingNominations": {
+      "title": "በመጠባበቅ ላይ ያሉ ጥቆማዎች",
+      "subtitle": "ግምገማ በመጠባበቅ ላይ"
+    },
+    "pendingIntroductions": {
+      "title": "በመጠባበቅ ላይ ያሉ የትውውቅ ጥያቄዎች",
+      "subtitle": "ምላሽ በመጠባበቅ ላይ"
+    }
+  },
+  "awaitingReview": {
+    "title": "የጥቆማ ግምገማ የሚጠባበቁ ደንበኞች",
+    "bestMatch": "ምርጥ ተዛማጅነት፦ {match}",
+    "empty": "ግምገማ የሚጠባበቅ ደንበኛ የለም።"
+  },
+  "pendingIntroductions": {
+    "title": "ግምገማ የሚጠባበቁ የትውውቅ ጥያቄዎች",
+    "meta": "{candidate} · {time}",
+    "empty": "በመጠባበቅ ላይ ያለ የትውውቅ ጥያቄ የለም።"
+  }
+}

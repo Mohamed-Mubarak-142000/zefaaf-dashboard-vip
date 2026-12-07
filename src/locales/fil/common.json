@@ -1,0 +1,43 @@
+{
+  "appTitle": "Support Dashboard — Zefaaf",
+  "brand": "Zefaaf",
+  "supportPanel": "Support Dashboard",
+  "actions": {
+    "view": "Tingnan",
+    "viewItem": "Tingnan ang {name}",
+    "close": "Isara",
+    "backHome": "Bumalik sa home",
+    "increase": "Dagdagan",
+    "decrease": "Bawasan",
+    "replaceItem": "Palitan ang {label}",
+    "uploadItem": "I-upload ang {label}"
+  },
+  "placeholders": {
+    "select": "Pumili",
+    "search": "Maghanap",
+    "date": "Pumili ng petsa"
+  },
+  "status": {
+    "loading": "Naglo-load"
+  },
+  "pagination": {
+    "label": "Pagination",
+    "previous": "Nakaraang pahina",
+    "next": "Susunod na pahina",
+    "zoomIn": "Palakihin",
+    "zoomOut": "Paliitin"
+  },
+  "errors": {
+    "unexpected": "May hindi inaasahang error. Pakisubukang muli.",
+    "notFound": "Hindi nahanap ang pahina.",
+    "pageLoad": "May error habang nilo-load ang pahinang ito."
+  },
+  "upload": {
+    "unsupportedType": "Hindi suportado ang format. Gumamit ng JPG, PNG o WEBP.",
+    "tooLarge": "Lampas sa {max} MB ang laki ng larawan."
+  },
+  "language": {
+    "label": "Wika",
+    "change": "Palitan ang wika"
+  }
+}

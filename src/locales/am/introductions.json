@@ -1,0 +1,39 @@
+{
+  "title": "የትውውቅ ጥያቄዎች",
+  "stats": {
+    "pending": {
+      "title": "በመጠባበቅ ላይ ያሉ ጥያቄዎች",
+      "subtitle": "ሁሉም በመጠባበቅ ላይ ያሉ ጥያቄዎች"
+    },
+    "accepted": {
+      "title": "ተቀባይነት ያገኙ ጥያቄዎች",
+      "subtitle": "ሁሉም ተቀባይነት ያገኙ ጥያቄዎች"
+    },
+    "rejected": {
+      "title": "ውድቅ የተደረጉ ጥያቄዎች",
+      "subtitle": "ሁሉም ውድቅ የተደረጉ ጥያቄዎች"
+    }
+  },
+  "filters": {
+    "status": "የጥያቄ ሁኔታ",
+    "source": "የጥያቄ ዓይነት",
+    "date": "የጥያቄ ቀን",
+    "allStatuses": "ሁሉም ሁኔታዎች",
+    "allSources": "ሁሉም"
+  },
+  "columns": {
+    "requester": "ጠያቂ",
+    "candidate": "እጩ",
+    "source": "የጥያቄ ዓይነት",
+    "createdAt": "የጥያቄ ቀን",
+    "status": "የጥያቄ ሁኔታ",
+    "actions": "እርምጃዎች"
+  },
+  "detailsSoon": "የጥያቄው ዝርዝሮች በቅርቡ ይገኛሉ",
+  "empty": {
+    "all": "ምንም የትውውቅ ጥያቄ የለም።",
+    "pending": "በመጠባበቅ ላይ ያለ የትውውቅ ጥያቄ የለም።",
+    "accepted": "ተቀባይነት ያገኘ የትውውቅ ጥያቄ የለም።",
+    "rejected": "ውድቅ የተደረገ የትውውቅ ጥያቄ የለም።"
+  }
+}

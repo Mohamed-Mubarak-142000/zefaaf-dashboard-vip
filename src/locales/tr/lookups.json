@@ -1,0 +1,50 @@
+{
+  "gender": {
+    "female": "Kadın",
+    "male": "Erkek"
+  },
+  "governorate": {
+    "cairo": "Kahire",
+    "giza": "Gize",
+    "alex": "İskenderiye",
+    "riyadh": "Riyad",
+    "jeddah": "Cidde"
+  },
+  "reviewStatus": {
+    "accepted": "Kabul edildi",
+    "pending": "Beklemede",
+    "rejected": "Reddedildi"
+  },
+  "requestSource": {
+    "smart": "Akıllı evlilik",
+    "web": "Evlilik talebi (web)",
+    "app": "Uygulama kullanıcısı"
+  },
+  "dateRange": {
+    "all": "Tümü",
+    "today": "Bugün",
+    "week": "Son 7 gün",
+    "month": "Son 30 gün"
+  },
+  "identityStatus": {
+    "verified": "Doğrulandı",
+    "in_review": "İncelemede",
+    "unverified": "Doğrulanmadı"
+  },
+  "serviceStatus": {
+    "active": "Aktif",
+    "awaiting_nomination": "Öneri bekleniyor",
+    "not_started": "Hizmet henüz başlamadı"
+  },
+  "identitySlot": {
+    "id_front": "Kimlik kartı (ön yüz)",
+    "id_back": "Kimlik kartı (arka yüz)",
+    "photo_1": "Kişisel fotoğraf 1",
+    "photo_2": "Kişisel fotoğraf 2"
+  },
+  "photoVisibility": {
+    "shown": "Fotoğraf görünür",
+    "hidden": "Fotoğraf gizli",
+    "unset": "Fotoğraf görünürlüğü belirlenmedi"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "comingSoon": {
+    "fallbackTitle": "Akan datang",
+    "message": "Bahagian ini sedang dibangunkan dan akan tersedia tidak lama lagi."
+  },
+  "home": {
+    "welcome": "Selamat kembali",
+    "intro": "Ini papan pemuka utama anda. Anda boleh mengikuti akaun dan pencalonan anda dari sini.",
+    "verify": {
+      "title": "Satu langkah terakhir sebelum melihat pencalonan anda",
+      "body": "Untuk melihat pencalonan yang dipilih oleh pasukan kami untuk anda, anda perlu mengesahkan identiti anda terlebih dahulu. Ia langkah yang cepat dan sulit untuk menjaga keselamatan anda dan semua ahli platform.",
+      "documentsMissing": "Identiti anda belum disahkan. Sila hantar foto anda sekarang supaya pasukan kami boleh mula menyemaknya.",
+      "action": "Sahkan identiti anda sekarang"
+    },
+    "tiles": {
+      "nominations": "Jumlah pencalonan",
+      "identity": "Status pengesahan identiti",
+      "service": "Status perkhidmatan",
+      "serviceNotStarted": "Belum bermula"
+    }
+  },
+  "subscription": {
+    "notStarted": {
+      "title": "Perkhidmatan anda belum bermula",
+      "body": "Tempoh perkhidmatan anda (tiga bulan penuh) bermula sebaik sahaja anda menerima pencalonan pertama yang diluluskan oleh pasukan sokongan. Masa yang diambil untuk pengesahan identiti dan mencari calon terbaik tidak dikira dalam tempoh perkhidmatan anda."
+    },
+    "serviceStatus": "Status perkhidmatan: {status}"
+  },
+  "photoConsent": {
+    "question": "Adakah anda bersetuju untuk memaparkan foto profil anda kepada calon lelaki?",
+    "body": "Profil yang mempunyai foto mendapat lebih kepercayaan dan perhatian daripada calon, sekali gus meningkatkan peluang diterima dan mendapat balasan. Pilih yang sesuai untuk anda.",
+    "accept": "Ya, saya bersetuju memaparkan foto saya",
+    "decline": "Tidak, saya lebih suka menyembunyikan foto saya",
+    "saved": "Pilihan anda telah disimpan"
+  }
+}

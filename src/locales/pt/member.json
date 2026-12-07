@@ -1,0 +1,36 @@
+{
+  "comingSoon": {
+    "fallbackTitle": "Em breve",
+    "message": "Esta seção está em desenvolvimento e estará disponível em breve."
+  },
+  "home": {
+    "welcome": "Bem-vindo(a) de volta",
+    "intro": "Este é o seu painel principal. Aqui você acompanha sua conta e suas indicações.",
+    "verify": {
+      "title": "Um último passo antes de ver suas indicações",
+      "body": "Para ver as indicações que nossa equipe selecionou para você, primeiro é preciso verificar sua identidade. É um passo rápido e confidencial que ajuda a manter você e todos os membros da plataforma em segurança.",
+      "documentsMissing": "Sua identidade ainda não foi verificada. Envie suas fotos agora para que nossa equipe possa começar a analisá-las.",
+      "action": "Verificar minha identidade agora"
+    },
+    "tiles": {
+      "nominations": "Total de indicações",
+      "identity": "Status da verificação de identidade",
+      "service": "Status do serviço",
+      "serviceNotStarted": "Ainda não iniciado"
+    }
+  },
+  "subscription": {
+    "notStarted": {
+      "title": "Seu serviço ainda não começou",
+      "body": "O período do seu serviço (três meses completos) começa assim que você receber a primeira indicação aprovada pela equipe de suporte. O tempo gasto na verificação da identidade e na busca dos melhores candidatos não é contado no período do serviço."
+    },
+    "serviceStatus": "Status do serviço: {status}"
+  },
+  "photoConsent": {
+    "question": "Você aceita mostrar sua foto de perfil aos candidatos homens?",
+    "body": "Perfis com foto despertam mais confiança e interesse dos candidatos, o que aumenta as chances de aceitação e de receber respostas. Escolha o que for melhor para você.",
+    "accept": "Sim, aceito mostrar minha foto",
+    "decline": "Não, prefiro ocultar minha foto",
+    "saved": "Sua escolha foi salva"
+  }
+}

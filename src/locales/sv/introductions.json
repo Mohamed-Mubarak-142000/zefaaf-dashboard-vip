@@ -1,0 +1,39 @@
+{
+  "title": "Introduktionsförfrågningar",
+  "stats": {
+    "pending": {
+      "title": "Väntande förfrågningar",
+      "subtitle": "Alla väntande förfrågningar"
+    },
+    "accepted": {
+      "title": "Godkända förfrågningar",
+      "subtitle": "Alla godkända förfrågningar"
+    },
+    "rejected": {
+      "title": "Avvisade förfrågningar",
+      "subtitle": "Alla avvisade förfrågningar"
+    }
+  },
+  "filters": {
+    "status": "Förfrågans status",
+    "source": "Typ av förfrågan",
+    "date": "Datum för förfrågan",
+    "allStatuses": "Alla statusar",
+    "allSources": "Alla"
+  },
+  "columns": {
+    "requester": "Avsändare",
+    "candidate": "Kandidat",
+    "source": "Typ av förfrågan",
+    "createdAt": "Datum för förfrågan",
+    "status": "Förfrågans status",
+    "actions": "Åtgärder"
+  },
+  "detailsSoon": "Detaljer om förfrågan blir tillgängliga snart",
+  "empty": {
+    "all": "Inga introduktionsförfrågningar.",
+    "pending": "Inga väntande introduktionsförfrågningar.",
+    "accepted": "Inga godkända introduktionsförfrågningar.",
+    "rejected": "Inga avvisade introduktionsförfrågningar."
+  }
+}

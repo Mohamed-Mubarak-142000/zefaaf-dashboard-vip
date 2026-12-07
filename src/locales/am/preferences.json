@@ -1,0 +1,140 @@
+{
+  "fields": {
+    "age": "ዕድሜ",
+    "maritalStatus": "የጋብቻ ሁኔታ",
+    "education": "የትምህርት ደረጃ",
+    "jobLevel": "የሥራ ደረጃ",
+    "height": "ቁመት",
+    "weight": "ክብደት",
+    "health": "የጤና ሁኔታ",
+    "religiosity": "ሃይማኖታዊ ቁርጠኝነት",
+    "smoking": "ማጨስ",
+    "alcohol": "አልኮል",
+    "alcoholConsumption": "አልኮል መጠጣት",
+    "skinColor": "የቆዳ ቀለም",
+    "marriageReadiness": "ለጋብቻ ዝግጁነት",
+    "relocation": "ወደ ሌላ ቦታ የመዛወር ዕቅድ",
+    "relocationPlans": "የመዛወር እና የመኖሪያ ዕቅዶች",
+    "traits": "የባሕርይ መገለጫዎች",
+    "interests": "የግል ፍላጎቶች",
+    "housing": "የመኖሪያ ቤት ሁኔታ",
+    "income": "ወርሃዊ ገቢ",
+    "dowry": "መህር",
+    "gold": "ወርቅ",
+    "jobStability": "የሥራ መረጋጋት",
+    "maxAge": "ከፍተኛ ዕድሜ",
+    "minAge": "ዝቅተኛ ዕድሜ",
+    "countries": "አገሮች",
+    "nationalities": "ዜግነቶች",
+    "excludedNationalities": "የተገለሉ ዜግነቶች",
+    "marriageType": "የጋብቻ ዓይነት",
+    "familyPlans": "የቤተሰብ ዕቅዶች",
+    "minHeight": "ዝቅተኛ ቁመት",
+    "maxHeight": "ከፍተኛ ቁመት"
+  },
+  "units": {
+    "cm": "ሴ.ሜ",
+    "kg": "ኪ.ግ"
+  },
+  "options": {
+    "maritalStatus": {
+      "single": "ያላገባ/ች",
+      "divorced": "የተፋታ/ች",
+      "widowed": "የትዳር አጋሩን/ሯን በሞት ያጣ/ች"
+    },
+    "education": {
+      "highSchool": "ሁለተኛ ደረጃ",
+      "diploma": "ዲፕሎማ",
+      "bachelor": "የመጀመሪያ ዲግሪ",
+      "master": "ሁለተኛ ዲግሪ",
+      "doctorate": "ዶክትሬት"
+    },
+    "jobLevel": {
+      "student": "ተማሪ",
+      "employee": "ሠራተኛ",
+      "manager": "ሥራ አስኪያጅ",
+      "businessOwner": "የንግድ ባለቤት",
+      "unemployed": "አይሠራም"
+    },
+    "health": {
+      "healthy": "ጤነኛ",
+      "chronicIllness": "ሥር የሰደደ በሽታ",
+      "disability": "አካል ጉዳት"
+    },
+    "religiosity": {
+      "veryCommitted": "በጣም ቁርጠኛ",
+      "committed": "ቁርጠኛ",
+      "moderate": "መካከለኛ"
+    },
+    "frequency": {
+      "yes": "አዎ",
+      "no": "አይ",
+      "sometimes": "አንዳንድ ጊዜ"
+    },
+    "skinColor": {
+      "fair": "ነጣ ያለ",
+      "wheatish": "ቀይ ዳማ",
+      "tan": "ጠይም",
+      "dark": "ጥቁር"
+    },
+    "marriageReadiness": {
+      "immediately": "ወዲያውኑ",
+      "withinSixMonths": "በ6 ወራት ውስጥ",
+      "withinYear": "በአንድ ዓመት ውስጥ",
+      "undecided": "አልተወሰነም"
+    },
+    "relocation": {
+      "willing": "ለመዛወር ፈቃደኛ",
+      "notWilling": "ፈቃደኛ አይደለም",
+      "depends": "እንደ ሁኔታው"
+    },
+    "traits": {
+      "calm": "የተረጋጋ",
+      "social": "ተግባቢ",
+      "ambitious": "ባለ ራዕይ",
+      "cheerful": "ደስተኛ"
+    },
+    "interests": {
+      "reading": "ንባብ",
+      "travel": "ጉዞ",
+      "sports": "ስፖርት",
+      "arts": "ጥበብ"
+    },
+    "housing": {
+      "owned": "የግል",
+      "rented": "ኪራይ",
+      "withFamily": "ከቤተሰብ ጋር"
+    },
+    "income": {
+      "under1000": "ከ$1,000 በታች",
+      "from1000To3000": "$1,000 – $3,000",
+      "from3000To6000": "$3,000 – $6,000",
+      "over6000": "ከ$6,000 በላይ"
+    },
+    "dowry": {
+      "symbolic": "ምሳሌያዊ",
+      "moderate": "መካከለኛ",
+      "negotiable": "በስምምነት"
+    },
+    "gold": {
+      "notRequired": "አያስፈልግም",
+      "symbolicSet": "ምሳሌያዊ የጌጣጌጥ ስብስብ",
+      "negotiable": "በስምምነት"
+    },
+    "jobStability": {
+      "stable": "የተረጋጋ",
+      "unstable": "ያልተረጋጋ",
+      "freelance": "የግል ሥራ"
+    },
+    "marriageType": {
+      "traditional": "ባህላዊ ጋብቻ",
+      "withResidence": "አብሮ በመኖር ጋብቻ",
+      "remote": "የርቀት ጋብቻ"
+    },
+    "familyPlans": {
+      "wantsChildren": "ልጆች ይፈልጋል",
+      "noChildren": "ልጆች አይፈልግም",
+      "later": "በኋላ"
+    }
+  }
+}

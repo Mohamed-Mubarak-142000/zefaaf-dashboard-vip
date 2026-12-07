@@ -55,17 +55,27 @@ export function Button({
   type = 'button',
   ...props
 }: ButtonProps) {
-  const Comp = asChild ? Slot.Root : 'button'
+  const classes = cn(buttonVariants({ variant, size }), className)
+
+  // Slot needs exactly one child, so links rendered via `asChild` get no spinner slot.
+  if (asChild) {
+    return (
+      <Slot.Root className={classes} {...props}>
+        {children}
+      </Slot.Root>
+    )
+  }
+
   return (
-    <Comp
-      type={asChild ? undefined : type}
+    <button
+      type={type}
       disabled={disabled || loading}
       aria-busy={loading || undefined}
-      className={cn(buttonVariants({ variant, size }), className)}
+      className={classes}
       {...props}
     >
       {loading ? <Spinner className="size-4" /> : null}
       {children}
-    </Comp>
+    </button>
   )
 }

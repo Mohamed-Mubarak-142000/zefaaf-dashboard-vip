@@ -1,0 +1,140 @@
+{
+  "fields": {
+    "age": "आयु",
+    "maritalStatus": "वैवाहिक स्थिति",
+    "education": "शैक्षिक स्तर",
+    "jobLevel": "नौकरी का स्तर",
+    "height": "लंबाई",
+    "weight": "वज़न",
+    "health": "स्वास्थ्य स्थिति",
+    "religiosity": "धार्मिक प्रतिबद्धता",
+    "smoking": "धूम्रपान",
+    "alcohol": "शराब",
+    "alcoholConsumption": "शराब का सेवन",
+    "skinColor": "त्वचा का रंग",
+    "marriageReadiness": "विवाह के लिए तैयारी",
+    "relocation": "कहीं और बसने की योजना",
+    "relocationPlans": "स्थानांतरण और निवास की योजना",
+    "traits": "व्यक्तित्व के गुण",
+    "interests": "व्यक्तिगत रुचियाँ",
+    "housing": "आवास की स्थिति",
+    "income": "मासिक आय",
+    "dowry": "महर",
+    "gold": "सोना",
+    "jobStability": "नौकरी की स्थिरता",
+    "maxAge": "अधिकतम आयु",
+    "minAge": "न्यूनतम आयु",
+    "countries": "देश",
+    "nationalities": "राष्ट्रीयताएँ",
+    "excludedNationalities": "बाहर रखी गई राष्ट्रीयताएँ",
+    "marriageType": "विवाह का प्रकार",
+    "familyPlans": "परिवार की योजना",
+    "minHeight": "न्यूनतम लंबाई",
+    "maxHeight": "अधिकतम लंबाई"
+  },
+  "units": {
+    "cm": "सेमी",
+    "kg": "किग्रा"
+  },
+  "options": {
+    "maritalStatus": {
+      "single": "अविवाहित",
+      "divorced": "तलाकशुदा",
+      "widowed": "विधवा / विधुर"
+    },
+    "education": {
+      "highSchool": "हाई स्कूल",
+      "diploma": "डिप्लोमा",
+      "bachelor": "स्नातक",
+      "master": "स्नातकोत्तर",
+      "doctorate": "डॉक्टरेट"
+    },
+    "jobLevel": {
+      "student": "छात्र",
+      "employee": "कर्मचारी",
+      "manager": "प्रबंधक",
+      "businessOwner": "व्यवसाय स्वामी",
+      "unemployed": "कार्यरत नहीं"
+    },
+    "health": {
+      "healthy": "स्वस्थ",
+      "chronicIllness": "पुरानी बीमारी",
+      "disability": "विकलांगता"
+    },
+    "religiosity": {
+      "veryCommitted": "बहुत प्रतिबद्ध",
+      "committed": "प्रतिबद्ध",
+      "moderate": "मध्यम प्रतिबद्ध"
+    },
+    "frequency": {
+      "yes": "हाँ",
+      "no": "नहीं",
+      "sometimes": "कभी-कभी"
+    },
+    "skinColor": {
+      "fair": "गोरा",
+      "wheatish": "गेहुँआ",
+      "tan": "साँवला",
+      "dark": "गहरा"
+    },
+    "marriageReadiness": {
+      "immediately": "तुरंत",
+      "withinSixMonths": "6 महीने के भीतर",
+      "withinYear": "एक साल के भीतर",
+      "undecided": "तय नहीं"
+    },
+    "relocation": {
+      "willing": "स्थानांतरण के लिए तैयार",
+      "notWilling": "तैयार नहीं",
+      "depends": "परिस्थितियों पर निर्भर"
+    },
+    "traits": {
+      "calm": "शांत",
+      "social": "मिलनसार",
+      "ambitious": "महत्वाकांक्षी",
+      "cheerful": "खुशमिज़ाज"
+    },
+    "interests": {
+      "reading": "पढ़ना",
+      "travel": "यात्रा",
+      "sports": "खेल",
+      "arts": "कला"
+    },
+    "housing": {
+      "owned": "अपना",
+      "rented": "किराए का",
+      "withFamily": "परिवार के साथ"
+    },
+    "income": {
+      "under1000": "1000$ से कम",
+      "from1000To3000": "1000$ - 3000$",
+      "from3000To6000": "3000$ - 6000$",
+      "over6000": "6000$ से अधिक"
+    },
+    "dowry": {
+      "symbolic": "प्रतीकात्मक",
+      "moderate": "मध्यम",
+      "negotiable": "आपसी सहमति से"
+    },
+    "gold": {
+      "notRequired": "आवश्यक नहीं",
+      "symbolicSet": "प्रतीकात्मक आभूषण",
+      "negotiable": "आपसी सहमति से"
+    },
+    "jobStability": {
+      "stable": "स्थिर",
+      "unstable": "अस्थिर",
+      "freelance": "फ़्रीलांस"
+    },
+    "marriageType": {
+      "traditional": "पारंपरिक विवाह",
+      "withResidence": "साथ रहने वाला विवाह",
+      "remote": "दूरस्थ विवाह"
+    },
+    "familyPlans": {
+      "wantsChildren": "बच्चे चाहते हैं",
+      "noChildren": "बच्चे नहीं चाहते",
+      "later": "बाद में"
+    }
+  }
+}

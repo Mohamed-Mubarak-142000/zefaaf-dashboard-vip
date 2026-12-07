@@ -1,0 +1,151 @@
+{
+  "title": "تفاصيل العميل",
+  "viewAsClient": "عرض كحساب عميل",
+  "notFound": "تعذر العثور على هذا العميل.",
+  "tabs": {
+    "profile": "الملف و الهوية",
+    "preferences": "البيانات و التفضيلات",
+    "search": "البحث عن المرشحين",
+    "matches": "نتائج المطابقة",
+    "sent": "الترشيحات المرسلة"
+  },
+  "header": {
+    "showPassword": "عرض كلمة المرور",
+    "copyEmail": "نسخ البريد الإلكتروني",
+    "emailCopied": "تم نسخ البريد الإلكتروني",
+    "documents": {
+      "submitted": "تم التقديم",
+      "notSubmitted": "لم يُقدَّم"
+    }
+  },
+  "credentials": {
+    "title": "بيانات الدخول",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور"
+  },
+  "identity": {
+    "title": "التحقق من الهوية",
+    "description": "إذا أرسل العميل صوره عبر واتساب، يمكنك رفعها هنا نيابة عنه — سيتم اعتبار الهوية موثّقة مباشرة بعد الرفع.",
+    "formats": "الصيغ المدعومة: JPG وPNG وWEBP، بحد أقصى {max} ميجابايت للصورة.",
+    "submit": "رفع و توثيق الهوية"
+  },
+  "profile": {
+    "title": "الملف الشخصي",
+    "sections": {
+      "contact": "بيانات التواصل",
+      "location": "الموقع والجنس",
+      "service": "فترة الخدمة"
+    },
+    "fields": {
+      "name": "الاسم الكامل",
+      "email": "البريد الإلكتروني",
+      "dialCode": "مفتاح الاتصال",
+      "phone": "الهاتف",
+      "gender": "الجنس",
+      "country": "الدولة",
+      "nationality": "الجنسية",
+      "governorate": "المحافظة",
+      "serviceStartAt": "تاريخ بدء الخدمة",
+      "serviceEndAt": "تاريخ انتهاء الخدمة"
+    },
+    "submit": "حفظ الملف الشخصي"
+  },
+  "preferences": {
+    "account": {
+      "title": "بيانات صاحب الحساب",
+      "description": "تصف حساب VIP نفسه ({gender})."
+    },
+    "partner": {
+      "title": "تفضيلات الشريك",
+      "description": "ما الذي يبحث عنه صاحب الحساب في شريك الحياة — اترك أي حقل فارغاً لتخطي هذا الفلتر."
+    },
+    "submit": "حفظ البيانات و التفضيلات"
+  },
+  "search": {
+    "title": "البحث عن مرشحين",
+    "description": "ابحث في المنصة عن مرشحين جدد بناءً على تفضيلات الشريك المحفوظة أعلاه. المرشحون الذين تمت مراجعتهم سابقاً لن يظهروا مرة أخرى. يعمل البحث في الخلفية على دفعات من 20 مرشحاً — ستظهر النتائج تلقائياً بمجرد الانتهاء.",
+    "lastRunLabel": "آخر بحث",
+    "lastRun": "آخر بحث ({engine})",
+    "scanned": "{count, plural, other {فُحص {countLabel} مرشح}}",
+    "found": "{count, plural, other {وُجد {countLabel} تطابق}}",
+    "engines": {
+      "ai": "الذكاء الاصطناعي",
+      "system": "خوارزمية النظام"
+    },
+    "systemHint": "استخدم خوارزمية النظام إذا تعذّر الوصول إلى خدمة الذكاء الاصطناعي (مثلاً أثناء العمل محلياً بدون إنترنت) — تعتمد على مطابقة التفضيلات المحفوظة مباشرة من قاعدة البيانات دون الحاجة لأي خدمة خارجية.",
+    "runAi": "البحث بالذكاء الاصطناعي",
+    "runSystem": "البحث بخوارزمية النظام",
+    "progress": {
+      "title": "جاري البحث",
+      "doneTitle": "اكتمل البحث",
+      "starting": "جار بدء البحث",
+      "doneSummary": "{found, plural, other {اكتمل البحث — وُجد {foundLabel} تطابق}}",
+      "runningSummary": "{scanned, plural, other {فُحص {scannedLabel} مرشح}} — {found, plural, other {وُجد {foundLabel} تطابق}}",
+      "showResults": "عرض النتائج",
+      "stopAndShow": "ايقاف البحث و عرض النتائج الحالية"
+    }
+  },
+  "matches": {
+    "title": "نتائج المطابقة",
+    "summary": "{count, plural, other {{countLabel} مرشح، مرتّبون حسب نسبة التطابق — أفضل 20 في كل صفحة.}}",
+    "cannotSend": {
+      "title": "لا يمكن إرسال إيميلات الترشيح لهذا العميل بعد",
+      "description": "بانتظار تحديد العميل خيار إظهار صورته لتفعيل الإرسال."
+    },
+    "statusFilter": "تصفية حسب الحالة",
+    "status": {
+      "all": "الكل",
+      "pending": "قيد المراجعة",
+      "accepted": "مقبول",
+      "rejected": "مرفوض"
+    },
+    "searchPlaceholder": "ابحث باسم المرشح",
+    "source": "المصدر",
+    "allSources": "كل المصادر",
+    "submitSearch": "بحث",
+    "selectAll": "تحديد الكل",
+    "bulk": {
+      "label": "إجراءات المحدد",
+      "clear": "إلغاء التحديد",
+      "reject": "رفض المحدد ({count})",
+      "accept": "قبول المحدد ({count})"
+    },
+    "empty": "لا توجد نتائج مطابقة في هذه الفئة.",
+    "columns": {
+      "name": "الاسم",
+      "score": "نسبة التطابق",
+      "source": "نوع الطلب",
+      "date": "التاريخ",
+      "status": "الحالة",
+      "actions": "الإجراءات"
+    },
+    "selectRow": "تحديد {name}",
+    "viewProfile": "عرض الملف",
+    "reject": "رفض",
+    "accept": "قبول",
+    "profileDialog": {
+      "title": "ملف المرشح"
+    }
+  },
+  "sent": {
+    "columns": {
+      "candidateName": "اسم المرشح",
+      "userType": "نوع المستخدم",
+      "sentAt": "تاريخ الإرسال",
+      "method": "طريقة الإرسال",
+      "membership": "نوع العضوية",
+      "role": "صفة المستخدم",
+      "actions": "الإجراءات"
+    },
+    "method": {
+      "vipSearch": "Vip search"
+    },
+    "membership": {
+      "vipMember": "عضو ال vip"
+    },
+    "role": {
+      "candidate": "مرشح"
+    },
+    "empty": "لم يتم إرسال أي ترشيحات لهذا العميل بعد."
+  }
+}

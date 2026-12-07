@@ -1,0 +1,72 @@
+{
+  "title": "Bilgi Düzenleme Talepleri",
+  "empty": "Bu kategoride talep yok.",
+  "tabs": {
+    "label": "Talep durumu",
+    "pending": "Bekleyen",
+    "accepted": "Kabul edilen",
+    "rejected": "Reddedilen"
+  },
+  "kind": {
+    "profile": "Kişisel bilgi güncellemesi",
+    "identity_photos": "Kimlik fotoğrafı güncellemesi"
+  },
+  "status": {
+    "pending": "İncelemede"
+  },
+  "columns": {
+    "name": "Ad",
+    "email": "E-posta",
+    "kind": "Talep türü",
+    "createdAt": "Talep tarihi",
+    "status": "Durum",
+    "actions": "İşlemler"
+  },
+  "dialog": {
+    "title": "Düzenleme talebi ayrıntıları",
+    "kindTitle": {
+      "profile": "Profil düzenleme talebi",
+      "identity_photos": "Kimlik fotoğrafı düzenleme talebi"
+    },
+    "info": {
+      "status": "Talep durumu",
+      "createdAt": "Talep tarihi",
+      "decidedBy": "Karar veren",
+      "decidedAt": "Karar tarihi"
+    },
+    "changesTitle": "Değişiklikler",
+    "changes": {
+      "field": "Alan",
+      "previous": "Önceki değer",
+      "next": "Yeni değer",
+      "actions": "İşlemler"
+    },
+    "identityPhoto": "Kimlik fotoğrafı",
+    "previousIdentityPhoto": "Önceki kimlik fotoğrafı",
+    "newIdentityPhoto": "Yeni kimlik fotoğrafı",
+    "save": "Kaydet"
+  },
+  "fields": {
+    "age": "Yaş",
+    "job": "Meslek"
+  },
+  "decision": {
+    "accept": "Kabul et",
+    "reject": "Reddet",
+    "accepted": "Kabul edildi",
+    "rejected": "Reddedildi",
+    "acceptItem": "{label} kabul et",
+    "rejectItem": "{label} reddet",
+    "undoItem": "{label} kararını geri al"
+  },
+  "rejectDialog": {
+    "title": "Düzenleme talebini reddet",
+    "description": "Lütfen değişikliğin neden reddedildiğini açıklayın. Kullanıcıya bu neden bildirilecektir.",
+    "reasonLabel": "Ret nedeni",
+    "reasonPlaceholder": "Ret nedenini buraya yazın...",
+    "submit": "Gönder"
+  },
+  "toast": {
+    "saved": "Düzenleme talebi kararı kaydedildi"
+  }
+}

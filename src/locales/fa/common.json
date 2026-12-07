@@ -1,0 +1,43 @@
+{
+  "appTitle": "پنل پشتیبانی — Zefaaf",
+  "brand": "Zefaaf",
+  "supportPanel": "پنل پشتیبانی",
+  "actions": {
+    "view": "مشاهده",
+    "viewItem": "مشاهدهٔ {name}",
+    "close": "بستن",
+    "backHome": "بازگشت به صفحهٔ اصلی",
+    "increase": "افزایش",
+    "decrease": "کاهش",
+    "replaceItem": "جایگزینی {label}",
+    "uploadItem": "بارگذاری {label}"
+  },
+  "placeholders": {
+    "select": "انتخاب کنید",
+    "search": "جست‌وجو",
+    "date": "تاریخ را انتخاب کنید"
+  },
+  "status": {
+    "loading": "در حال بارگذاری"
+  },
+  "pagination": {
+    "label": "پیمایش صفحات",
+    "previous": "صفحهٔ قبل",
+    "next": "صفحهٔ بعد",
+    "zoomIn": "بزرگ‌نمایی",
+    "zoomOut": "کوچک‌نمایی"
+  },
+  "errors": {
+    "unexpected": "خطای غیرمنتظره‌ای رخ داد، لطفاً دوباره تلاش کنید.",
+    "notFound": "صفحه پیدا نشد.",
+    "pageLoad": "هنگام بارگذاری صفحه خطای غیرمنتظره‌ای رخ داد."
+  },
+  "upload": {
+    "unsupportedType": "این قالب پشتیبانی نمی‌شود. از JPG، PNG یا WEBP استفاده کنید.",
+    "tooLarge": "حجم تصویر بیش از {max} مگابایت است."
+  },
+  "language": {
+    "label": "زبان",
+    "change": "تغییر زبان"
+  }
+}

@@ -3,7 +3,12 @@ import { z } from 'zod'
 
 import { http } from '@/shared/api/http'
 import { DEFAULT_PAGE_SIZE, type Paginated } from '@/shared/api/types'
-import type { RequestSource, ReviewStatus } from '@/shared/config/lookups'
+import {
+  dateRangeValues,
+  requestSourceValues,
+  type RequestSource,
+  type ReviewStatus,
+} from '@/shared/config/lookups'
 
 export interface IntroductionRequest {
   id: string
@@ -20,11 +25,18 @@ export interface IntroductionStats {
   rejected: number
 }
 
+/** Status filter values; `all` disables the filter. */
+export const introductionStatusFilterValues = ['all', 'pending', 'accepted', 'rejected'] as const
+export type IntroductionStatusFilter = (typeof introductionStatusFilterValues)[number]
+
 export const introductionParamsSchema = z.object({
   page: z.coerce.number().int().min(1).catch(1).default(1),
-  status: z.enum(['all', 'pending', 'accepted', 'rejected']).catch('all').default('all'),
-  source: z.enum(['all', 'smart', 'web', 'app']).catch('all').default('all'),
-  range: z.enum(['all', 'today', 'week', 'month']).catch('all').default('all'),
+  status: z.enum(introductionStatusFilterValues).catch('all').default('all'),
+  source: z
+    .enum(['all', ...requestSourceValues])
+    .catch('all')
+    .default('all'),
+  range: z.enum(dateRangeValues).catch('all').default('all'),
 })
 
 export type IntroductionParams = z.infer<typeof introductionParamsSchema>

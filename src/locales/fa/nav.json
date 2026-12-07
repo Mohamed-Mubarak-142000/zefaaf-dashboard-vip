@@ -1,0 +1,25 @@
+{
+  "menu": "منو",
+  "expand": "باز کردن منو",
+  "collapse": "جمع کردن منو",
+  "signOut": "خروج",
+  "lockedHint": "پس از احراز هویت شما در دسترس خواهد بود",
+  "attention": "اقدام لازم",
+  "support": {
+    "home": "صفحهٔ اصلی",
+    "clients": "مشتریان VIP",
+    "nominations": "پیشنهادهای در انتظار",
+    "introductions": "درخواست‌های آشنایی",
+    "editRequests": "درخواست‌های ویرایش اطلاعات"
+  },
+  "member": {
+    "home": "صفحهٔ اصلی",
+    "profile": "پروفایل",
+    "verification": "احراز هویت",
+    "nominations": "پیشنهادهای شما",
+    "requests": "درخواست‌ها",
+    "subscription": "اشتراک",
+    "support": "تماس با پشتیبانی",
+    "password": "تغییر رمز عبور"
+  }
+}

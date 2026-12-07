@@ -1,0 +1,35 @@
+{
+  "title": "کور پاڼه",
+  "stats": {
+    "totalVip": {
+      "title": "ټول VIP مشتریان",
+      "subtitle": "د خدمت ټول مشتریان"
+    },
+    "activeService": {
+      "title": "فعال خدمت",
+      "subtitle": "د تعقیب لاندې غوښتنې"
+    },
+    "pendingIdentity": {
+      "title": "د پېژندنې د تصدیق په تمه",
+      "subtitle": "نابشپړ تصدیق"
+    },
+    "pendingNominations": {
+      "title": "پاتې وړاندیزونه",
+      "subtitle": "د کتنې په تمه"
+    },
+    "pendingIntroductions": {
+      "title": "پاتې د پېژندګلوۍ غوښتنې",
+      "subtitle": "د ځواب په تمه"
+    }
+  },
+  "awaitingReview": {
+    "title": "هغه مشتریان چې د وړاندیزونو د کتنې په تمه دي",
+    "bestMatch": "غوره سمون: {match}",
+    "empty": "هېڅ مشتري د کتنې په تمه نه دی."
+  },
+  "pendingIntroductions": {
+    "title": "د کتنې په تمه د پېژندګلوۍ غوښتنې",
+    "meta": "{candidate} · {time}",
+    "empty": "د پېژندګلوۍ هېڅ پاتې غوښتنه نشته."
+  }
+}

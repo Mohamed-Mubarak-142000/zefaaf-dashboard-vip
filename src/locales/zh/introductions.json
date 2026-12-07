@@ -1,0 +1,39 @@
+{
+  "title": "相识请求",
+  "stats": {
+    "pending": {
+      "title": "待处理请求",
+      "subtitle": "全部待处理请求"
+    },
+    "accepted": {
+      "title": "已接受请求",
+      "subtitle": "全部已接受请求"
+    },
+    "rejected": {
+      "title": "已拒绝请求",
+      "subtitle": "全部已拒绝请求"
+    }
+  },
+  "filters": {
+    "status": "请求状态",
+    "source": "请求类型",
+    "date": "请求日期",
+    "allStatuses": "全部状态",
+    "allSources": "全部"
+  },
+  "columns": {
+    "requester": "申请人",
+    "candidate": "候选人",
+    "source": "请求类型",
+    "createdAt": "请求日期",
+    "status": "请求状态",
+    "actions": "操作"
+  },
+  "detailsSoon": "请求详情即将上线",
+  "empty": {
+    "all": "暂无相识请求。",
+    "pending": "暂无待处理的相识请求。",
+    "accepted": "暂无已接受的相识请求。",
+    "rejected": "暂无已拒绝的相识请求。"
+  }
+}

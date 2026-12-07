@@ -1,0 +1,151 @@
+{
+  "title": "Müşteri ayrıntıları",
+  "viewAsClient": "Müşteri hesabı olarak görüntüle",
+  "notFound": "Bu müşteri bulunamadı.",
+  "tabs": {
+    "profile": "Profil ve kimlik",
+    "preferences": "Bilgiler ve tercihler",
+    "search": "Aday arama",
+    "matches": "Eşleşme sonuçları",
+    "sent": "Gönderilen öneriler"
+  },
+  "header": {
+    "showPassword": "Şifreyi göster",
+    "copyEmail": "E-postayı kopyala",
+    "emailCopied": "E-posta kopyalandı",
+    "documents": {
+      "submitted": "Belgeler gönderildi",
+      "notSubmitted": "Belgeler gönderilmedi"
+    }
+  },
+  "credentials": {
+    "title": "Giriş bilgileri",
+    "email": "E-posta",
+    "password": "Şifre"
+  },
+  "identity": {
+    "title": "Kimlik doğrulama",
+    "description": "Müşteri fotoğraflarını WhatsApp üzerinden gönderdiyse, bunları onun adına buradan yükleyebilirsiniz — kimlik, yüklemenin hemen ardından doğrulanmış sayılır.",
+    "formats": "Desteklenen biçimler: JPG, PNG ve WEBP; görsel başına en fazla {max} MB.",
+    "submit": "Yükle ve kimliği doğrula"
+  },
+  "profile": {
+    "title": "Profil",
+    "sections": {
+      "contact": "İletişim bilgileri",
+      "location": "Konum ve cinsiyet",
+      "service": "Hizmet süresi"
+    },
+    "fields": {
+      "name": "Ad soyad",
+      "email": "E-posta",
+      "dialCode": "Ülke kodu",
+      "phone": "Telefon",
+      "gender": "Cinsiyet",
+      "country": "Ülke",
+      "nationality": "Uyruk",
+      "governorate": "Bölge",
+      "serviceStartAt": "Hizmet başlangıç tarihi",
+      "serviceEndAt": "Hizmet bitiş tarihi"
+    },
+    "submit": "Profili kaydet"
+  },
+  "preferences": {
+    "account": {
+      "title": "Hesap sahibinin bilgileri",
+      "description": "VIP hesap sahibinin kendisini tanımlar ({gender})."
+    },
+    "partner": {
+      "title": "Eş tercihleri",
+      "description": "Hesap sahibinin hayat arkadaşında aradıkları — bir filtreyi atlamak için ilgili alanı boş bırakın."
+    },
+    "submit": "Bilgileri ve tercihleri kaydet"
+  },
+  "search": {
+    "title": "Aday bul",
+    "description": "Yukarıda kaydedilen eş tercihlerine göre platformda yeni adaylar arayın. Daha önce incelenen adaylar tekrar görünmez. Arama arka planda 20 adaylık gruplar halinde çalışır — sonuçlar tamamlandığında otomatik olarak görünür.",
+    "lastRunLabel": "Son arama",
+    "lastRun": "Son arama ({engine})",
+    "scanned": "{count, plural, one {{countLabel} aday tarandı} other {{countLabel} aday tarandı}}",
+    "found": "{count, plural, one {{countLabel} eşleşme bulundu} other {{countLabel} eşleşme bulundu}}",
+    "engines": {
+      "ai": "Yapay zekâ",
+      "system": "Sistem algoritması"
+    },
+    "systemHint": "Yapay zekâ hizmetine erişilemiyorsa (örneğin internetsiz yerel çalışırken) sistem algoritmasını kullanın. Kaydedilen tercihleri herhangi bir harici hizmete ihtiyaç duymadan doğrudan veritabanıyla eşleştirir.",
+    "runAi": "Yapay zekâ ile ara",
+    "runSystem": "Sistem algoritmasıyla ara",
+    "progress": {
+      "title": "Aranıyor",
+      "doneTitle": "Arama tamamlandı",
+      "starting": "Arama başlatılıyor",
+      "doneSummary": "{found, plural, one {Arama tamamlandı — {foundLabel} eşleşme bulundu} other {Arama tamamlandı — {foundLabel} eşleşme bulundu}}",
+      "runningSummary": "{scanned, plural, one {{scannedLabel} aday tarandı} other {{scannedLabel} aday tarandı}} — {found, plural, one {{foundLabel} eşleşme bulundu} other {{foundLabel} eşleşme bulundu}}",
+      "showResults": "Sonuçları görüntüle",
+      "stopAndShow": "Aramayı durdur ve mevcut sonuçları görüntüle"
+    }
+  },
+  "matches": {
+    "title": "Eşleşme sonuçları",
+    "summary": "{count, plural, one {{countLabel} aday, eşleşme oranına göre sıralı — sayfa başına en iyi 20.} other {{countLabel} aday, eşleşme oranına göre sıralı — sayfa başına en iyi 20.}}",
+    "cannotSend": {
+      "title": "Bu müşteriye henüz öneri e-postası gönderilemez",
+      "description": "Gönderimin etkinleşmesi için müşterinin fotoğrafını gösterip göstermeyeceğini seçmesi bekleniyor."
+    },
+    "statusFilter": "Duruma göre filtrele",
+    "status": {
+      "all": "Tümü",
+      "pending": "İncelemede",
+      "accepted": "Kabul edildi",
+      "rejected": "Reddedildi"
+    },
+    "searchPlaceholder": "Aday adına göre ara",
+    "source": "Kaynak",
+    "allSources": "Tüm kaynaklar",
+    "submitSearch": "Ara",
+    "selectAll": "Tümünü seç",
+    "bulk": {
+      "label": "Toplu işlemler",
+      "clear": "Seçimi temizle",
+      "reject": "Seçilenleri reddet ({count})",
+      "accept": "Seçilenleri kabul et ({count})"
+    },
+    "empty": "Bu kategoride eşleşme sonucu yok.",
+    "columns": {
+      "name": "Ad",
+      "score": "Eşleşme oranı",
+      "source": "Talep türü",
+      "date": "Tarih",
+      "status": "Durum",
+      "actions": "İşlemler"
+    },
+    "selectRow": "{name} seç",
+    "viewProfile": "Profili görüntüle",
+    "reject": "Reddet",
+    "accept": "Kabul et",
+    "profileDialog": {
+      "title": "Aday profili"
+    }
+  },
+  "sent": {
+    "columns": {
+      "candidateName": "Aday adı",
+      "userType": "Kullanıcı türü",
+      "sentAt": "Gönderim tarihi",
+      "method": "Gönderim yöntemi",
+      "membership": "Üyelik türü",
+      "role": "Kullanıcı rolü",
+      "actions": "İşlemler"
+    },
+    "method": {
+      "vipSearch": "VIP arama"
+    },
+    "membership": {
+      "vipMember": "VIP üye"
+    },
+    "role": {
+      "candidate": "Aday"
+    },
+    "empty": "Bu müşteriye henüz öneri gönderilmedi."
+  }
+}

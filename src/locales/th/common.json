@@ -1,0 +1,43 @@
+{
+  "appTitle": "แดชบอร์ดฝ่ายสนับสนุน — Zefaaf",
+  "brand": "Zefaaf",
+  "supportPanel": "แดชบอร์ดฝ่ายสนับสนุน",
+  "actions": {
+    "view": "ดู",
+    "viewItem": "ดู {name}",
+    "close": "ปิด",
+    "backHome": "กลับหน้าหลัก",
+    "increase": "เพิ่ม",
+    "decrease": "ลด",
+    "replaceItem": "แทนที่ {label}",
+    "uploadItem": "อัปโหลด {label}"
+  },
+  "placeholders": {
+    "select": "เลือก",
+    "search": "ค้นหา",
+    "date": "เลือกวันที่"
+  },
+  "status": {
+    "loading": "กำลังโหลด"
+  },
+  "pagination": {
+    "label": "การแบ่งหน้า",
+    "previous": "หน้าก่อนหน้า",
+    "next": "หน้าถัดไป",
+    "zoomIn": "ขยาย",
+    "zoomOut": "ย่อ"
+  },
+  "errors": {
+    "unexpected": "เกิดข้อผิดพลาดที่ไม่คาดคิด โปรดลองอีกครั้ง",
+    "notFound": "ไม่พบหน้านี้",
+    "pageLoad": "เกิดข้อผิดพลาดที่ไม่คาดคิดขณะโหลดหน้านี้"
+  },
+  "upload": {
+    "unsupportedType": "ไม่รองรับรูปแบบนี้ โปรดใช้ JPG, PNG หรือ WEBP",
+    "tooLarge": "ขนาดรูปภาพเกิน {max} MB"
+  },
+  "language": {
+    "label": "ภาษา",
+    "change": "เปลี่ยนภาษา"
+  }
+}

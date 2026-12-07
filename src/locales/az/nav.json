@@ -1,0 +1,25 @@
+{
+  "menu": "Menyu",
+  "expand": "Menyunu genişləndir",
+  "collapse": "Menyunu yığ",
+  "signOut": "Çıxış",
+  "lockedHint": "Şəxsiyyətiniz təsdiqləndikdən sonra əlçatan olacaq",
+  "attention": "Addım tələb olunur",
+  "support": {
+    "home": "Ana səhifə",
+    "clients": "VIP müştərilər",
+    "nominations": "Gözləyən təkliflər",
+    "introductions": "Tanışlıq sorğuları",
+    "editRequests": "Məlumat dəyişikliyi sorğuları"
+  },
+  "member": {
+    "home": "Ana səhifə",
+    "profile": "Profil",
+    "verification": "Şəxsiyyətin təsdiqi",
+    "nominations": "Təklifləriniz",
+    "requests": "Sorğular",
+    "subscription": "Abunəlik",
+    "support": "Dəstəklə əlaqə",
+    "password": "Şifrəni dəyiş"
+  }
+}

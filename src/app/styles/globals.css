@@ -76,6 +76,18 @@
   --color-decided-reject: #cd4f46;
   --color-decided-reject-soft: rgb(205 79 70 / 0.3);
   --color-surface-subtle: #f4f4f4; /* detail table headers */
+  --color-skeleton: #ece8ec; /* loading placeholders (on white and on canvas) */
+  --color-skeleton-shine: #f7f4f7;
+
+  --animate-shimmer: shimmer 1.6s ease-in-out infinite;
+  @keyframes shimmer {
+    from {
+      background-position: 100% 0;
+    }
+    to {
+      background-position: -100% 0;
+    }
+  }
   --color-navy: #224974;
   --color-navy-soft: #d5e5fe;
 

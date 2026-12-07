@@ -2,6 +2,7 @@ import { CancelCircleIcon } from '@hugeicons/core-free-icons'
 import { cva, type VariantProps } from 'class-variance-authority'
 import { Dialog as DialogPrimitive } from 'radix-ui'
 import type { ComponentProps, ReactNode } from 'react'
+import { useTranslations } from 'use-intl'
 
 import { cn } from '@/shared/lib/cn'
 
@@ -43,6 +44,7 @@ export function DialogContent({
   children,
   ...props
 }: DialogContentProps) {
+  const t = useTranslations('common.actions')
   return (
     <DialogPrimitive.Portal>
       <DialogPrimitive.Overlay className="fixed inset-0 z-50 bg-black/60" />
@@ -57,7 +59,7 @@ export function DialogContent({
             {title}
           </DialogPrimitive.Title>
           <DialogPrimitive.Close
-            aria-label="إغلاق"
+            aria-label={t('close')}
             className="ms-auto cursor-pointer rounded-full text-ink outline-none focus-visible:ring-2 focus-visible:ring-brand/40"
           >
             <Icon icon={CancelCircleIcon} size={24} />

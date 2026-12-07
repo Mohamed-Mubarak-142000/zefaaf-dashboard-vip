@@ -1,0 +1,140 @@
+{
+  "fields": {
+    "age": "Yosh",
+    "maritalStatus": "Oilaviy holati",
+    "education": "Taʼlim darajasi",
+    "jobLevel": "Lavozim darajasi",
+    "height": "Boʻy",
+    "weight": "Vazn",
+    "health": "Sogʻliq holati",
+    "religiosity": "Diniy eʼtiqod darajasi",
+    "smoking": "Chekish",
+    "alcohol": "Spirtli ichimlik",
+    "alcoholConsumption": "Spirtli ichimlik isteʼmoli",
+    "skinColor": "Teri rangi",
+    "marriageReadiness": "Nikohga tayyorlik",
+    "relocation": "Boshqa joyga koʻchish rejalari",
+    "relocationPlans": "Koʻchish va yashash rejalari",
+    "traits": "Shaxsiy fazilatlar",
+    "interests": "Shaxsiy qiziqishlar",
+    "housing": "Uy-joy holati",
+    "income": "Oylik daromad",
+    "dowry": "Mahr",
+    "gold": "Oltin",
+    "jobStability": "Ish barqarorligi",
+    "maxAge": "Maksimal yosh",
+    "minAge": "Minimal yosh",
+    "countries": "Mamlakatlar",
+    "nationalities": "Fuqaroliklar",
+    "excludedNationalities": "Istisno qilingan fuqaroliklar",
+    "marriageType": "Nikoh turi",
+    "familyPlans": "Oila rejalari",
+    "minHeight": "Minimal boʻy",
+    "maxHeight": "Maksimal boʻy"
+  },
+  "units": {
+    "cm": "sm",
+    "kg": "kg"
+  },
+  "options": {
+    "maritalStatus": {
+      "single": "Turmush qurmagan",
+      "divorced": "Ajrashgan",
+      "widowed": "Beva"
+    },
+    "education": {
+      "highSchool": "Oʻrta maktab",
+      "diploma": "Oʻrta maxsus",
+      "bachelor": "Bakalavr",
+      "master": "Magistr",
+      "doctorate": "Doktorantura"
+    },
+    "jobLevel": {
+      "student": "Talaba",
+      "employee": "Xodim",
+      "manager": "Rahbar",
+      "businessOwner": "Biznes egasi",
+      "unemployed": "Ishlamaydi"
+    },
+    "health": {
+      "healthy": "Sogʻlom",
+      "chronicIllness": "Surunkali kasallik",
+      "disability": "Nogironlik"
+    },
+    "religiosity": {
+      "veryCommitted": "Juda dindor",
+      "committed": "Dindor",
+      "moderate": "Oʻrtacha dindor"
+    },
+    "frequency": {
+      "yes": "Ha",
+      "no": "Yoʻq",
+      "sometimes": "Baʼzan"
+    },
+    "skinColor": {
+      "fair": "Oq",
+      "wheatish": "Bugʻdoyrang",
+      "tan": "Qoramtir",
+      "dark": "Toʻq"
+    },
+    "marriageReadiness": {
+      "immediately": "Darhol",
+      "withinSixMonths": "6 oy ichida",
+      "withinYear": "Bir yil ichida",
+      "undecided": "Aniqlanmagan"
+    },
+    "relocation": {
+      "willing": "Koʻchishga tayyor",
+      "notWilling": "Tayyor emas",
+      "depends": "Vaziyatga bogʻliq"
+    },
+    "traits": {
+      "calm": "Xotirjam",
+      "social": "Kirishimli",
+      "ambitious": "Maqsadga intiluvchan",
+      "cheerful": "Quvnoq"
+    },
+    "interests": {
+      "reading": "Kitob oʻqish",
+      "travel": "Sayohat",
+      "sports": "Sport",
+      "arts": "Sanʼat"
+    },
+    "housing": {
+      "owned": "Shaxsiy mulk",
+      "rented": "Ijara",
+      "withFamily": "Oila bilan"
+    },
+    "income": {
+      "under1000": "1000 $ dan kam",
+      "from1000To3000": "1000 $ – 3000 $",
+      "from3000To6000": "3000 $ – 6000 $",
+      "over6000": "6000 $ dan koʻp"
+    },
+    "dowry": {
+      "symbolic": "Ramziy",
+      "moderate": "Oʻrtacha",
+      "negotiable": "Kelishuvga koʻra"
+    },
+    "gold": {
+      "notRequired": "Shart emas",
+      "symbolicSet": "Ramziy taqinchoqlar toʻplami",
+      "negotiable": "Kelishuvga koʻra"
+    },
+    "jobStability": {
+      "stable": "Barqaror",
+      "unstable": "Beqaror",
+      "freelance": "Frilans"
+    },
+    "marriageType": {
+      "traditional": "Anʼanaviy nikoh",
+      "withResidence": "Birga yashash bilan nikoh",
+      "remote": "Masofaviy nikoh"
+    },
+    "familyPlans": {
+      "wantsChildren": "Farzand istaydi",
+      "noChildren": "Farzand istamaydi",
+      "later": "Keyinroq"
+    }
+  }
+}

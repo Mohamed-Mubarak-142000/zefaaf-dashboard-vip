@@ -1,0 +1,50 @@
+{
+  "gender": {
+    "female": "女性",
+    "male": "男性"
+  },
+  "governorate": {
+    "cairo": "カイロ",
+    "giza": "ギザ",
+    "alex": "アレクサンドリア",
+    "riyadh": "リヤド",
+    "jeddah": "ジッダ"
+  },
+  "reviewStatus": {
+    "accepted": "承認済み",
+    "pending": "保留中",
+    "rejected": "却下済み"
+  },
+  "requestSource": {
+    "smart": "スマート結婚",
+    "web": "結婚申請（ウェブ）",
+    "app": "アプリユーザー"
+  },
+  "dateRange": {
+    "all": "すべて",
+    "today": "今日",
+    "week": "過去 7 日間",
+    "month": "過去 30 日間"
+  },
+  "identityStatus": {
+    "verified": "確認済み",
+    "in_review": "審査中",
+    "unverified": "未確認"
+  },
+  "serviceStatus": {
+    "active": "有効",
+    "awaiting_nomination": "推薦待ち",
+    "not_started": "サービス未開始"
+  },
+  "identitySlot": {
+    "id_front": "身分証（表面）",
+    "id_back": "身分証（裏面）",
+    "photo_1": "本人写真 1",
+    "photo_2": "本人写真 2"
+  },
+  "photoVisibility": {
+    "shown": "写真を表示",
+    "hidden": "写真を非表示",
+    "unset": "写真の表示設定なし"
+  }
+}

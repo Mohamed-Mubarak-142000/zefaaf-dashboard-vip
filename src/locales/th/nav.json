@@ -1,0 +1,25 @@
+{
+  "menu": "เมนู",
+  "expand": "ขยายเมนู",
+  "collapse": "ยุบเมนู",
+  "signOut": "ออกจากระบบ",
+  "lockedHint": "ใช้งานได้หลังยืนยันตัวตนแล้ว",
+  "attention": "ต้องดำเนินการ",
+  "support": {
+    "home": "หน้าหลัก",
+    "clients": "ลูกค้า VIP",
+    "nominations": "การเสนอชื่อที่รอดำเนินการ",
+    "introductions": "คำขอทำความรู้จัก",
+    "editRequests": "คำขอแก้ไขข้อมูล"
+  },
+  "member": {
+    "home": "หน้าหลัก",
+    "profile": "โปรไฟล์",
+    "verification": "การยืนยันตัวตน",
+    "nominations": "การเสนอชื่อของคุณ",
+    "requests": "คำขอ",
+    "subscription": "การสมัครสมาชิก",
+    "support": "ติดต่อฝ่ายสนับสนุน",
+    "password": "เปลี่ยนรหัสผ่าน"
+  }
+}

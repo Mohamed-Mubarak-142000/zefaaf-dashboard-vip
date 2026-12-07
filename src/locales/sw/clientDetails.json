@@ -1,0 +1,151 @@
+{
+  "title": "Maelezo ya mteja",
+  "viewAsClient": "Tazama kama akaunti ya mteja",
+  "notFound": "Mteja huyu hakupatikana.",
+  "tabs": {
+    "profile": "Wasifu na utambulisho",
+    "preferences": "Maelezo na mapendeleo",
+    "search": "Utafutaji wa wagombea",
+    "matches": "Matokeo ya ulinganifu",
+    "sent": "Mapendekezo yaliyotumwa"
+  },
+  "header": {
+    "showPassword": "Onyesha nenosiri",
+    "copyEmail": "Nakili barua pepe",
+    "emailCopied": "Barua pepe imenakiliwa",
+    "documents": {
+      "submitted": "Imewasilishwa",
+      "notSubmitted": "Haijawasilishwa"
+    }
+  },
+  "credentials": {
+    "title": "Maelezo ya kuingia",
+    "email": "Barua pepe",
+    "password": "Nenosiri"
+  },
+  "identity": {
+    "title": "Uthibitishaji wa utambulisho",
+    "description": "Ikiwa mteja alituma picha zake kupitia WhatsApp, unaweza kuzipakia hapa kwa niaba yake — utambulisho utahesabiwa kuwa umethibitishwa mara tu baada ya kupakia.",
+    "formats": "Miundo inayotumika: JPG, PNG na WEBP, hadi MB {max} kwa kila picha.",
+    "submit": "Pakia na uthibitishe utambulisho"
+  },
+  "profile": {
+    "title": "Wasifu",
+    "sections": {
+      "contact": "Maelezo ya mawasiliano",
+      "location": "Mahali na jinsia",
+      "service": "Muda wa huduma"
+    },
+    "fields": {
+      "name": "Jina kamili",
+      "email": "Barua pepe",
+      "dialCode": "Msimbo wa simu",
+      "phone": "Simu",
+      "gender": "Jinsia",
+      "country": "Nchi",
+      "nationality": "Uraia",
+      "governorate": "Mkoa",
+      "serviceStartAt": "Tarehe ya kuanza kwa huduma",
+      "serviceEndAt": "Tarehe ya kumalizika kwa huduma"
+    },
+    "submit": "Hifadhi wasifu"
+  },
+  "preferences": {
+    "account": {
+      "title": "Maelezo ya mwenye akaunti",
+      "description": "Yanaeleza mwenye akaunti ya VIP mwenyewe ({gender})."
+    },
+    "partner": {
+      "title": "Mapendeleo ya mwenzi",
+      "description": "Kile ambacho mwenye akaunti anatafuta kwa mwenzi wa maisha — acha sehemu yoyote wazi ili kuruka kichujio hicho."
+    },
+    "submit": "Hifadhi maelezo na mapendeleo"
+  },
+  "search": {
+    "title": "Tafuta wagombea",
+    "description": "Tafuta wagombea wapya kwenye jukwaa kulingana na mapendeleo ya mwenzi yaliyohifadhiwa hapo juu. Wagombea waliokwisha kukaguliwa hawataonekana tena. Utafutaji unaendeshwa chinichini kwa makundi ya wagombea 20 — matokeo yataonekana yenyewe mara utakapokamilika.",
+    "lastRunLabel": "Utafutaji wa mwisho",
+    "lastRun": "Utafutaji wa mwisho ({engine})",
+    "scanned": "{count, plural, one {Mgombea {countLabel} amechunguzwa} other {Wagombea {countLabel} wamechunguzwa}}",
+    "found": "{count, plural, one {Ulinganifu {countLabel} umepatikana} other {Ulinganifu {countLabel} umepatikana}}",
+    "engines": {
+      "ai": "AI",
+      "system": "Algoriti ya mfumo"
+    },
+    "systemHint": "Tumia algoriti ya mfumo ikiwa huduma ya AI haipatikani (kwa mfano, unapofanya kazi ndani bila intaneti). Inalinganisha mapendeleo yaliyohifadhiwa moja kwa moja na hifadhidata bila huduma yoyote ya nje.",
+    "runAi": "Tafuta kwa AI",
+    "runSystem": "Tafuta kwa algoriti ya mfumo",
+    "progress": {
+      "title": "Inatafuta",
+      "doneTitle": "Utafutaji umekamilika",
+      "starting": "Inaanza utafutaji",
+      "doneSummary": "{found, plural, one {Utafutaji umekamilika — ulinganifu {foundLabel} umepatikana} other {Utafutaji umekamilika — ulinganifu {foundLabel} umepatikana}}",
+      "runningSummary": "{scanned, plural, one {Mgombea {scannedLabel} amechunguzwa} other {Wagombea {scannedLabel} wamechunguzwa}} — {found, plural, one {ulinganifu {foundLabel} umepatikana} other {ulinganifu {foundLabel} umepatikana}}",
+      "showResults": "Tazama matokeo",
+      "stopAndShow": "Simamisha utafutaji na utazame matokeo ya sasa"
+    }
+  },
+  "matches": {
+    "title": "Matokeo ya ulinganifu",
+    "summary": "{count, plural, one {Mgombea {countLabel}, wamepangwa kwa alama ya ulinganifu — 20 bora kwa kila ukurasa.} other {Wagombea {countLabel}, wamepangwa kwa alama ya ulinganifu — 20 bora kwa kila ukurasa.}}",
+    "cannotSend": {
+      "title": "Barua pepe za mapendekezo haziwezi kutumwa kwa mteja huyu bado",
+      "description": "Inasubiri mteja achague kama picha yake ionyeshwe kabla ya kuwezesha utumaji."
+    },
+    "statusFilter": "Chuja kwa hali",
+    "status": {
+      "all": "Zote",
+      "pending": "Inakaguliwa",
+      "accepted": "Imekubaliwa",
+      "rejected": "Imekataliwa"
+    },
+    "searchPlaceholder": "Tafuta kwa jina la mgombea",
+    "source": "Chanzo",
+    "allSources": "Vyanzo vyote",
+    "submitSearch": "Tafuta",
+    "selectAll": "Chagua zote",
+    "bulk": {
+      "label": "Vitendo vya pamoja",
+      "clear": "Futa uteuzi",
+      "reject": "Kataa vilivyochaguliwa ({count})",
+      "accept": "Kubali vilivyochaguliwa ({count})"
+    },
+    "empty": "Hakuna matokeo ya ulinganifu katika kundi hili.",
+    "columns": {
+      "name": "Jina",
+      "score": "Alama ya ulinganifu",
+      "source": "Aina ya ombi",
+      "date": "Tarehe",
+      "status": "Hali",
+      "actions": "Vitendo"
+    },
+    "selectRow": "Chagua {name}",
+    "viewProfile": "Tazama wasifu",
+    "reject": "Kataa",
+    "accept": "Kubali",
+    "profileDialog": {
+      "title": "Wasifu wa mgombea"
+    }
+  },
+  "sent": {
+    "columns": {
+      "candidateName": "Jina la mgombea",
+      "userType": "Aina ya mtumiaji",
+      "sentAt": "Tarehe ya kutumwa",
+      "method": "Njia ya kutuma",
+      "membership": "Aina ya uanachama",
+      "role": "Nafasi ya mtumiaji",
+      "actions": "Vitendo"
+    },
+    "method": {
+      "vipSearch": "Utafutaji wa VIP"
+    },
+    "membership": {
+      "vipMember": "Mwanachama wa VIP"
+    },
+    "role": {
+      "candidate": "Mgombea"
+    },
+    "empty": "Bado hakuna mapendekezo yaliyotumwa kwa mteja huyu."
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "title": "Solicitudes de modificación de datos",
+  "empty": "No hay solicitudes en esta categoría.",
+  "tabs": {
+    "label": "Estado de las solicitudes",
+    "pending": "Pendientes",
+    "accepted": "Aceptadas",
+    "rejected": "Rechazadas"
+  },
+  "kind": {
+    "profile": "Modificación de datos personales",
+    "identity_photos": "Modificación de fotos de identidad"
+  },
+  "status": {
+    "pending": "En revisión"
+  },
+  "columns": {
+    "name": "Nombre",
+    "email": "Correo electrónico",
+    "kind": "Tipo de solicitud",
+    "createdAt": "Fecha de la solicitud",
+    "status": "Estado",
+    "actions": "Acciones"
+  },
+  "dialog": {
+    "title": "Detalles de la solicitud de modificación",
+    "kindTitle": {
+      "profile": "Solicitud de modificación del perfil",
+      "identity_photos": "Solicitud de modificación de fotos de identidad"
+    },
+    "info": {
+      "status": "Estado de la solicitud",
+      "createdAt": "Fecha de la solicitud",
+      "decidedBy": "Decidido por",
+      "decidedAt": "Fecha de la decisión"
+    },
+    "changesTitle": "Cambios",
+    "changes": {
+      "field": "Campo",
+      "previous": "Valor anterior",
+      "next": "Valor nuevo",
+      "actions": "Acciones"
+    },
+    "identityPhoto": "Foto de identidad",
+    "previousIdentityPhoto": "Foto de identidad anterior",
+    "newIdentityPhoto": "Nueva foto de identidad",
+    "save": "Guardar"
+  },
+  "fields": {
+    "age": "Edad",
+    "job": "Profesión"
+  },
+  "decision": {
+    "accept": "Aceptar",
+    "reject": "Rechazar",
+    "accepted": "Aceptado",
+    "rejected": "Rechazado",
+    "acceptItem": "Aceptar {label}",
+    "rejectItem": "Rechazar {label}",
+    "undoItem": "Deshacer decisión sobre {label}"
+  },
+  "rejectDialog": {
+    "title": "Rechazar solicitud de modificación",
+    "description": "Explique por qué se rechazó el cambio. Se notificará el motivo al usuario.",
+    "reasonLabel": "Motivo del rechazo",
+    "reasonPlaceholder": "Escriba aquí el motivo del rechazo...",
+    "submit": "Enviar"
+  },
+  "toast": {
+    "saved": "Decisión sobre la solicitud de modificación guardada"
+  }
+}

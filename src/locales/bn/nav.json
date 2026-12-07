@@ -1,0 +1,25 @@
+{
+  "menu": "মেনু",
+  "expand": "মেনু প্রসারিত করুন",
+  "collapse": "মেনু সংকুচিত করুন",
+  "signOut": "সাইন আউট",
+  "lockedHint": "পরিচয় যাচাইয়ের পর উপলব্ধ হবে",
+  "attention": "পদক্ষেপ প্রয়োজন",
+  "support": {
+    "home": "হোম",
+    "clients": "VIP ক্লায়েন্ট",
+    "nominations": "অপেক্ষমাণ মনোনয়ন",
+    "introductions": "পরিচয়ের অনুরোধ",
+    "editRequests": "তথ্য সম্পাদনার অনুরোধ"
+  },
+  "member": {
+    "home": "হোম",
+    "profile": "প্রোফাইল",
+    "verification": "পরিচয় যাচাই",
+    "nominations": "আপনার মনোনয়ন",
+    "requests": "অনুরোধ",
+    "subscription": "সাবস্ক্রিপশন",
+    "support": "সাপোর্টে যোগাযোগ করুন",
+    "password": "পাসওয়ার্ড পরিবর্তন"
+  }
+}

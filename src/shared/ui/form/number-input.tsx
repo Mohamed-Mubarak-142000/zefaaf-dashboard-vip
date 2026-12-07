@@ -1,4 +1,5 @@
 import { ArrowDown01Icon, ArrowUp01Icon } from '@hugeicons/core-free-icons'
+import { useTranslations } from 'use-intl'
 
 import { cn } from '@/shared/lib/cn'
 
@@ -29,6 +30,7 @@ export function NumberInput({
   placeholder = '-',
   className,
 }: NumberInputProps) {
+  const t = useTranslations('common.actions')
   const field = useFieldControl()
   const bump = (delta: number) => onChange(clamp((value ?? min ?? 0) + delta, min, max))
 
@@ -55,7 +57,7 @@ export function NumberInput({
         <button
           type="button"
           tabIndex={-1}
-          aria-label="زيادة"
+          aria-label={t('increase')}
           onClick={() => bump(step)}
           className="cursor-pointer text-ink-muted hover:text-ink"
         >
@@ -64,7 +66,7 @@ export function NumberInput({
         <button
           type="button"
           tabIndex={-1}
-          aria-label="إنقاص"
+          aria-label={t('decrease')}
           onClick={() => bump(-step)}
           className="cursor-pointer text-ink-muted hover:text-ink"
         >

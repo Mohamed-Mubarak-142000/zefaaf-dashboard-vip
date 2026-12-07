@@ -1,0 +1,13 @@
+{
+  "required": "Kolom ini wajib diisi",
+  "fullName": "Masukkan nama lengkap",
+  "email": "Alamat email tidak valid",
+  "phone": "Nomor telepon tidak valid",
+  "dialCode": "Pilih kode telepon",
+  "gender": "Pilih jenis kelamin",
+  "country": "Pilih negara",
+  "nationality": "Pilih kewarganegaraan",
+  "serviceStartAt": "Masukkan tanggal mulai layanan",
+  "rejectReason": "Tuliskan alasan penolakan (minimal 5 karakter)",
+  "tooLong": "Teks terlalu panjang"
+}

@@ -1,0 +1,25 @@
+{
+  "menu": "Menyu",
+  "expand": "Panua menyu",
+  "collapse": "Kunja menyu",
+  "signOut": "Toka",
+  "lockedHint": "Itapatikana baada ya utambulisho wako kuthibitishwa",
+  "attention": "Hatua inahitajika",
+  "support": {
+    "home": "Mwanzo",
+    "clients": "Wateja wa VIP",
+    "nominations": "Mapendekezo yanayosubiri",
+    "introductions": "Maombi ya kutambulishwa",
+    "editRequests": "Maombi ya kuhariri data"
+  },
+  "member": {
+    "home": "Mwanzo",
+    "profile": "Wasifu",
+    "verification": "Uthibitishaji wa utambulisho",
+    "nominations": "Mapendekezo yako",
+    "requests": "Maombi",
+    "subscription": "Usajili",
+    "support": "Wasiliana na usaidizi",
+    "password": "Badilisha nenosiri"
+  }
+}

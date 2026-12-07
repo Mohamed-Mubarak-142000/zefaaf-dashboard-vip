@@ -1,0 +1,151 @@
+{
+  "title": "Detalles del cliente",
+  "viewAsClient": "Ver como cuenta de cliente",
+  "notFound": "No se encontró este cliente.",
+  "tabs": {
+    "profile": "Perfil e identidad",
+    "preferences": "Datos y preferencias",
+    "search": "Búsqueda de candidatos",
+    "matches": "Coincidencias",
+    "sent": "Propuestas enviadas"
+  },
+  "header": {
+    "showPassword": "Mostrar contraseña",
+    "copyEmail": "Copiar correo",
+    "emailCopied": "Correo copiado",
+    "documents": {
+      "submitted": "Documentos enviados",
+      "notSubmitted": "Documentos no enviados"
+    }
+  },
+  "credentials": {
+    "title": "Datos de acceso",
+    "email": "Correo electrónico",
+    "password": "Contraseña"
+  },
+  "identity": {
+    "title": "Verificación de identidad",
+    "description": "Si el cliente envió sus fotos por WhatsApp, puede subirlas aquí en su nombre — la identidad se considerará verificada justo después de la subida.",
+    "formats": "Formatos compatibles: JPG, PNG y WEBP, hasta {max} MB por imagen.",
+    "submit": "Subir y verificar identidad"
+  },
+  "profile": {
+    "title": "Perfil",
+    "sections": {
+      "contact": "Datos de contacto",
+      "location": "Ubicación y sexo",
+      "service": "Período de servicio"
+    },
+    "fields": {
+      "name": "Nombre completo",
+      "email": "Correo electrónico",
+      "dialCode": "Prefijo",
+      "phone": "Teléfono",
+      "gender": "Sexo",
+      "country": "País",
+      "nationality": "Nacionalidad",
+      "governorate": "Gobernación",
+      "serviceStartAt": "Fecha de inicio del servicio",
+      "serviceEndAt": "Fecha de fin del servicio"
+    },
+    "submit": "Guardar perfil"
+  },
+  "preferences": {
+    "account": {
+      "title": "Datos del titular de la cuenta",
+      "description": "Describe al propio titular de la cuenta VIP ({gender})."
+    },
+    "partner": {
+      "title": "Preferencias de pareja",
+      "description": "Lo que busca el titular de la cuenta en una pareja de vida — deje un campo vacío para omitir ese filtro."
+    },
+    "submit": "Guardar datos y preferencias"
+  },
+  "search": {
+    "title": "Buscar candidatos",
+    "description": "Busque nuevos candidatos en la plataforma según las preferencias de pareja guardadas arriba. Los candidatos ya revisados no volverán a aparecer. La búsqueda se ejecuta en segundo plano en lotes de 20 candidatos — los resultados aparecerán automáticamente al terminar.",
+    "lastRunLabel": "Última búsqueda",
+    "lastRun": "Última búsqueda ({engine})",
+    "scanned": "{count, plural, one {{countLabel} candidato analizado} other {{countLabel} candidatos analizados}}",
+    "found": "{count, plural, one {{countLabel} coincidencia encontrada} other {{countLabel} coincidencias encontradas}}",
+    "engines": {
+      "ai": "IA",
+      "system": "Algoritmo del sistema"
+    },
+    "systemHint": "Use el algoritmo del sistema si el servicio de IA no está disponible (por ejemplo, al trabajar en local sin internet). Compara las preferencias guardadas directamente con la base de datos, sin ningún servicio externo.",
+    "runAi": "Buscar con IA",
+    "runSystem": "Buscar con algoritmo del sistema",
+    "progress": {
+      "title": "Buscando",
+      "doneTitle": "Búsqueda completada",
+      "starting": "Iniciando búsqueda",
+      "doneSummary": "{found, plural, one {Búsqueda completada — {foundLabel} coincidencia encontrada} other {Búsqueda completada — {foundLabel} coincidencias encontradas}}",
+      "runningSummary": "{scanned, plural, one {{scannedLabel} candidato analizado} other {{scannedLabel} candidatos analizados}} — {found, plural, one {{foundLabel} coincidencia encontrada} other {{foundLabel} coincidencias encontradas}}",
+      "showResults": "Ver resultados",
+      "stopAndShow": "Detener búsqueda y ver resultados actuales"
+    }
+  },
+  "matches": {
+    "title": "Coincidencias",
+    "summary": "{count, plural, one {{countLabel} candidato, ordenado por porcentaje de coincidencia — los 20 mejores por página.} other {{countLabel} candidatos, ordenados por porcentaje de coincidencia — los 20 mejores por página.}}",
+    "cannotSend": {
+      "title": "Aún no se pueden enviar correos de propuesta a este cliente",
+      "description": "El envío se activará cuando el cliente elija si se muestra su foto."
+    },
+    "statusFilter": "Filtrar por estado",
+    "status": {
+      "all": "Todos",
+      "pending": "En revisión",
+      "accepted": "Aceptado",
+      "rejected": "Rechazado"
+    },
+    "searchPlaceholder": "Buscar por nombre del candidato",
+    "source": "Origen",
+    "allSources": "Todos los orígenes",
+    "submitSearch": "Buscar",
+    "selectAll": "Seleccionar todo",
+    "bulk": {
+      "label": "Acciones masivas",
+      "clear": "Borrar selección",
+      "reject": "Rechazar selección ({count})",
+      "accept": "Aceptar selección ({count})"
+    },
+    "empty": "No hay coincidencias en esta categoría.",
+    "columns": {
+      "name": "Nombre",
+      "score": "Coincidencia",
+      "source": "Tipo de solicitud",
+      "date": "Fecha",
+      "status": "Estado",
+      "actions": "Acciones"
+    },
+    "selectRow": "Seleccionar {name}",
+    "viewProfile": "Ver perfil",
+    "reject": "Rechazar",
+    "accept": "Aceptar",
+    "profileDialog": {
+      "title": "Perfil del candidato"
+    }
+  },
+  "sent": {
+    "columns": {
+      "candidateName": "Nombre del candidato",
+      "userType": "Tipo de usuario",
+      "sentAt": "Enviado el",
+      "method": "Método de envío",
+      "membership": "Tipo de membresía",
+      "role": "Rol del usuario",
+      "actions": "Acciones"
+    },
+    "method": {
+      "vipSearch": "Búsqueda VIP"
+    },
+    "membership": {
+      "vipMember": "Miembro VIP"
+    },
+    "role": {
+      "candidate": "Candidato"
+    },
+    "empty": "Aún no se han enviado propuestas a este cliente."
+  }
+}

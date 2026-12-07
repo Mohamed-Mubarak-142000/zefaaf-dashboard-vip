@@ -1,11 +1,13 @@
 import { useState, type FormEvent } from 'react'
 import { useNavigate, useSearchParams } from 'react-router'
+import { useTranslations } from 'use-intl'
 
 import { paths } from '@/app/router/paths'
 import { SearchInput } from '@/shared/ui/form'
 
 /** Top-bar client search. Submitting opens the VIP clients list filtered by the query. */
 export function ClientSearchBox() {
+  const t = useTranslations('clients.search')
   const navigate = useNavigate()
   const [params] = useSearchParams()
   const [value, setValue] = useState(params.get('q') ?? '')
@@ -20,7 +22,7 @@ export function ClientSearchBox() {
     <search className="w-full max-w-[353px]">
       <form onSubmit={onSubmit}>
         <SearchInput
-          placeholder="ابحث هنا عن العملاء"
+          placeholder={t('placeholder')}
           value={value}
           onChange={(event) => setValue(event.target.value)}
           className="p-4"

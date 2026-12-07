@@ -1,0 +1,30 @@
+{
+  "title": "Mga nakabinbing nominasyon",
+  "stats": {
+    "clientsAwaiting": {
+      "title": "Mga VIP na kliyenteng naghihintay ng pagsusuri",
+      "subtitle": "Lahat ng kliyente ng serbisyo"
+    },
+    "totalPending": {
+      "title": "Kabuuang nakabinbing kandidato",
+      "subtitle": "Lahat ng kliyente ng serbisyo"
+    },
+    "averagePerClient": {
+      "title": "Average bawat kliyente",
+      "subtitle": "Lahat ng kliyente ng serbisyo"
+    }
+  },
+  "sort": {
+    "label": "Ayusin ayon sa",
+    "count": "Bilang ng nakabinbing kandidato",
+    "oldest": "Pinakalumang nakabinbing nominasyon",
+    "match": "Pinakamahusay na tugma"
+  },
+  "empty": "Walang nakabinbing nominasyon.",
+  "card": {
+    "pendingCount": "{count, plural, one {{countLabel} nakabinbing kandidato} other {{countLabel} na nakabinbing kandidato}}",
+    "oldestPending": "Pinakalumang nakabinbing nominasyon: {time}",
+    "bestMatch": "Pinakamahusay na tugma: {match}",
+    "review": "Suriin ang mga nominasyon para kay {name}"
+  }
+}

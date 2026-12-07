@@ -1,0 +1,13 @@
+{
+  "required": "Ovo polje je obavezno",
+  "fullName": "Unesite puno ime",
+  "email": "Neispravna adresa e-pošte",
+  "phone": "Neispravan broj telefona",
+  "dialCode": "Odaberite pozivni broj",
+  "gender": "Odaberite spol",
+  "country": "Odaberite državu",
+  "nationality": "Odaberite državljanstvo",
+  "serviceStartAt": "Unesite datum početka usluge",
+  "rejectReason": "Napišite razlog odbijanja (najmanje 5 znakova)",
+  "tooLong": "Tekst je predug"
+}

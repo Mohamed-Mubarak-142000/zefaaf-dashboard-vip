@@ -1,0 +1,30 @@
+{
+  "title": "Pending nominations",
+  "stats": {
+    "clientsAwaiting": {
+      "title": "VIP clients awaiting review",
+      "subtitle": "All service clients"
+    },
+    "totalPending": {
+      "title": "Total pending candidates",
+      "subtitle": "All service clients"
+    },
+    "averagePerClient": {
+      "title": "Average per client",
+      "subtitle": "All service clients"
+    }
+  },
+  "sort": {
+    "label": "Sort by",
+    "count": "Number of pending candidates",
+    "oldest": "Oldest pending nomination",
+    "match": "Best match"
+  },
+  "empty": "No pending nominations.",
+  "card": {
+    "pendingCount": "{count, plural, one {{countLabel} pending candidate} other {{countLabel} pending candidates}}",
+    "oldestPending": "Oldest pending nomination: {time}",
+    "bestMatch": "Best match: {match}",
+    "review": "Review nominations for {name}"
+  }
+}

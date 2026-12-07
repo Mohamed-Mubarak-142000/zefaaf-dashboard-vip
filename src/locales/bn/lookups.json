@@ -1,0 +1,50 @@
+{
+  "gender": {
+    "female": "মহিলা",
+    "male": "পুরুষ"
+  },
+  "governorate": {
+    "cairo": "কায়রো",
+    "giza": "গিজা",
+    "alex": "আলেকজান্দ্রিয়া",
+    "riyadh": "রিয়াদ",
+    "jeddah": "জেদ্দা"
+  },
+  "reviewStatus": {
+    "accepted": "গৃহীত",
+    "pending": "অপেক্ষমাণ",
+    "rejected": "প্রত্যাখ্যাত"
+  },
+  "requestSource": {
+    "smart": "স্মার্ট বিবাহ",
+    "web": "বিবাহের অনুরোধ (ওয়েব)",
+    "app": "অ্যাপ ব্যবহারকারী"
+  },
+  "dateRange": {
+    "all": "সব",
+    "today": "আজ",
+    "week": "গত ৭ দিন",
+    "month": "গত ৩০ দিন"
+  },
+  "identityStatus": {
+    "verified": "যাচাইকৃত",
+    "in_review": "পর্যালোচনাধীন",
+    "unverified": "যাচাই করা হয়নি"
+  },
+  "serviceStatus": {
+    "active": "সক্রিয়",
+    "awaiting_nomination": "মনোনয়নের অপেক্ষায়",
+    "not_started": "সেবা এখনও শুরু হয়নি"
+  },
+  "identitySlot": {
+    "id_front": "পরিচয়পত্র (সামনের দিক)",
+    "id_back": "পরিচয়পত্র (পেছনের দিক)",
+    "photo_1": "ব্যক্তিগত ছবি ১",
+    "photo_2": "ব্যক্তিগত ছবি ২"
+  },
+  "photoVisibility": {
+    "shown": "ছবি দৃশ্যমান",
+    "hidden": "ছবি লুকানো",
+    "unset": "ছবি দেখানোর বিকল্প নির্ধারিত হয়নি"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "gender": {
+    "female": "Weiblich",
+    "male": "Männlich"
+  },
+  "governorate": {
+    "cairo": "Kairo",
+    "giza": "Gizeh",
+    "alex": "Alexandria",
+    "riyadh": "Riad",
+    "jeddah": "Dschidda"
+  },
+  "reviewStatus": {
+    "accepted": "Angenommen",
+    "pending": "Ausstehend",
+    "rejected": "Abgelehnt"
+  },
+  "requestSource": {
+    "smart": "Smarte Heirat",
+    "web": "Heiratsantrag (Web)",
+    "app": "App-Nutzer"
+  },
+  "dateRange": {
+    "all": "Alle",
+    "today": "Heute",
+    "week": "Letzte 7 Tage",
+    "month": "Letzte 30 Tage"
+  },
+  "identityStatus": {
+    "verified": "Verifiziert",
+    "in_review": "In Prüfung",
+    "unverified": "Nicht verifiziert"
+  },
+  "serviceStatus": {
+    "active": "Aktiv",
+    "awaiting_nomination": "Wartet auf Vorschlag",
+    "not_started": "Service noch nicht gestartet"
+  },
+  "identitySlot": {
+    "id_front": "Ausweis (Vorderseite)",
+    "id_back": "Ausweis (Rückseite)",
+    "photo_1": "Persönliches Foto 1",
+    "photo_2": "Persönliches Foto 2"
+  },
+  "photoVisibility": {
+    "shown": "Foto sichtbar",
+    "hidden": "Foto verborgen",
+    "unset": "Fotosichtbarkeit nicht festgelegt"
+  }
+}

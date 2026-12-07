@@ -1,0 +1,106 @@
+{
+  "list": {
+    "title": "Klientët VIP",
+    "stats": {
+      "total": {
+        "title": "Gjithsej klientë VIP",
+        "subtitle": "Të gjithë klientët e shërbimit"
+      },
+      "active": {
+        "title": "Shërbim aktiv",
+        "subtitle": "Kërkesa në proces"
+      },
+      "pendingIdentity": {
+        "title": "Në pritje të verifikimit të identitetit",
+        "subtitle": "Verifikim i paplotë"
+      },
+      "searching": {
+        "title": "Kërkim në proces",
+        "subtitle": "Po kërkohet"
+      }
+    },
+    "filters": {
+      "identity": {
+        "label": "Statusi i identitetit",
+        "options": {
+          "all": "Të gjitha statuset",
+          "verified": "Verifikuar",
+          "in_review": "Në shqyrtim",
+          "unverified": "Paverifikuar"
+        }
+      },
+      "service": {
+        "label": "Statusi i shërbimit",
+        "options": {
+          "all": "Të gjitha statuset",
+          "active": "Aktiv",
+          "awaiting_nomination": "Në pritje të propozimit",
+          "not_started": "Ende nuk ka filluar"
+        }
+      },
+      "range": {
+        "label": "Më të rejat"
+      }
+    },
+    "addClient": "Shto klient manualisht",
+    "columns": {
+      "name": "Emri i përdoruesit",
+      "contact": "Kontakti",
+      "country": "Shteti",
+      "identity": "Identiteti",
+      "service": "Shërbimi",
+      "createdAt": "Krijuar më",
+      "actions": "Veprime"
+    },
+    "empty": {
+      "noResults": "Asnjë rezultat për \"{query}\".",
+      "noClients": "Ende nuk ka klientë."
+    }
+  },
+  "search": {
+    "placeholder": "Kërkoni klientë këtu"
+  },
+  "addDialog": {
+    "title": "Shto klient VIP manualisht",
+    "notice": "Përdoreni për të shtuar një klient që është kontaktuar më parë përmes WhatsApp dhe e ka paguar tashmë shërbimin — nuk nevojitet kod agjenti lokal. Do t'i krijohet një llogari dhe të dhënat e hyrjes do t'i dërgohen në e-mail.",
+    "fields": {
+      "name": {
+        "label": "Emri i plotë",
+        "placeholder": "Shkruani emrin e plotë"
+      },
+      "email": {
+        "label": "E-mail",
+        "placeholder": "Shkruani adresën e e-mailit"
+      },
+      "dialCode": {
+        "label": "Prefiksi telefonik"
+      },
+      "phone": {
+        "label": "Telefoni",
+        "placeholder": "Shkruani numrin e telefonit"
+      },
+      "gender": {
+        "label": "Gjinia"
+      },
+      "country": {
+        "label": "Shteti"
+      },
+      "nationality": {
+        "label": "Shtetësia"
+      },
+      "serviceStartAt": {
+        "label": "Data e fillimit të shërbimit",
+        "hint": "Data reale e pagesës përmes WhatsApp — shërbimi zgjat tre muaj nga kjo datë.",
+        "placeholder": "Shkruani datën e fillimit të shërbimit"
+      }
+    },
+    "submit": "Krijo llogarinë dhe dërgo të dhënat e hyrjes"
+  },
+  "toasts": {
+    "clientCreated": "Llogaria u krijua dhe të dhënat e hyrjes u dërguan",
+    "profileSaved": "Profili u ruajt",
+    "documentsUploaded": "Fotot u ngarkuan dhe identiteti u verifikua",
+    "preferencesSaved": "Të dhënat dhe preferencat u ruajtën",
+    "matchesReviewed": "Kandidatë të {decision, select, accepted {pranuar} other {refuzuar}}: {count, plural, =1 {1} one {{countLabel}} other {{countLabel}}}"
+  }
+}

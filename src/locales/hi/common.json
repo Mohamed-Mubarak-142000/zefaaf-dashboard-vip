@@ -1,0 +1,43 @@
+{
+  "appTitle": "सहायता डैशबोर्ड — Zefaaf",
+  "brand": "Zefaaf",
+  "supportPanel": "सहायता डैशबोर्ड",
+  "actions": {
+    "view": "देखें",
+    "viewItem": "{name} देखें",
+    "close": "बंद करें",
+    "backHome": "होम पर वापस जाएँ",
+    "increase": "बढ़ाएँ",
+    "decrease": "घटाएँ",
+    "replaceItem": "{label} बदलें",
+    "uploadItem": "{label} अपलोड करें"
+  },
+  "placeholders": {
+    "select": "चुनें",
+    "search": "खोजें",
+    "date": "तारीख चुनें"
+  },
+  "status": {
+    "loading": "लोड हो रहा है"
+  },
+  "pagination": {
+    "label": "पेज नेविगेशन",
+    "previous": "पिछला पेज",
+    "next": "अगला पेज",
+    "zoomIn": "ज़ूम इन",
+    "zoomOut": "ज़ूम आउट"
+  },
+  "errors": {
+    "unexpected": "एक अनपेक्षित त्रुटि हुई। कृपया फिर से प्रयास करें।",
+    "notFound": "पेज नहीं मिला।",
+    "pageLoad": "पेज लोड करते समय एक अनपेक्षित त्रुटि हुई।"
+  },
+  "upload": {
+    "unsupportedType": "यह फ़ॉर्मेट समर्थित नहीं है। JPG, PNG या WEBP का उपयोग करें।",
+    "tooLarge": "छवि का आकार {max} MB से अधिक है।"
+  },
+  "language": {
+    "label": "भाषा",
+    "change": "भाषा बदलें"
+  }
+}

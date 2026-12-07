@@ -1,0 +1,72 @@
+{
+  "title": "طلبات تعديل البيانات",
+  "empty": "لا توجد طلبات في هذه الفئة.",
+  "tabs": {
+    "label": "حالة الطلبات",
+    "pending": "معلقة",
+    "accepted": "مقبولة",
+    "rejected": "مرفوضة"
+  },
+  "kind": {
+    "profile": "تعديل البيانات الشخصية",
+    "identity_photos": "تعديل صور الهوية"
+  },
+  "status": {
+    "pending": "قيد المراجعة"
+  },
+  "columns": {
+    "name": "الاسم",
+    "email": "البريد الالكتروني",
+    "kind": "نوع الطلب",
+    "createdAt": "تاريخ الطلب",
+    "status": "الحالة",
+    "actions": "الإجراءات"
+  },
+  "dialog": {
+    "title": "تفاصيل طلب التعديل",
+    "kindTitle": {
+      "profile": "طلب تعديل الملف الشخصي",
+      "identity_photos": "طلب تعديل صور الهوية"
+    },
+    "info": {
+      "status": "حالة الطلب",
+      "createdAt": "تاريخ الطلب",
+      "decidedBy": "تم اتخاذ القرار بواسطة",
+      "decidedAt": "تاريخ القرار"
+    },
+    "changesTitle": "التعديل",
+    "changes": {
+      "field": "الحقل",
+      "previous": "البيانات السابقة",
+      "next": "البيانات الجديدة",
+      "actions": "الاجراءات"
+    },
+    "identityPhoto": "صورة الهوية",
+    "previousIdentityPhoto": "صورة الهوية سابقا",
+    "newIdentityPhoto": "صورة الهوية الجديدة",
+    "save": "حفظ"
+  },
+  "fields": {
+    "age": "العمر",
+    "job": "الوظيفة"
+  },
+  "decision": {
+    "accept": "قبول",
+    "reject": "رفض",
+    "accepted": "تم القبول",
+    "rejected": "تم الرفض",
+    "acceptItem": "قبول {label}",
+    "rejectItem": "رفض {label}",
+    "undoItem": "تراجع عن قرار {label}"
+  },
+  "rejectDialog": {
+    "title": "رفض طلب التعديل",
+    "description": "يرجى توضيح سبب رفض التعديل، وسيتم إشعار المستخدم بالسبب.",
+    "reasonLabel": "سبب الرفض",
+    "reasonPlaceholder": "اكتب سبب الرفض هنا...",
+    "submit": "ارسال"
+  },
+  "toast": {
+    "saved": "تم حفظ قرار طلب التعديل"
+  }
+}

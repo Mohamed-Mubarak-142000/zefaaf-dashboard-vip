@@ -1,0 +1,13 @@
+{
+  "required": "Sehemu hii inahitajika",
+  "fullName": "Weka jina kamili",
+  "email": "Anwani ya barua pepe si sahihi",
+  "phone": "Nambari ya simu si sahihi",
+  "dialCode": "Chagua msimbo wa simu",
+  "gender": "Chagua jinsia",
+  "country": "Chagua nchi",
+  "nationality": "Chagua uraia",
+  "serviceStartAt": "Weka tarehe ya kuanza kwa huduma",
+  "rejectReason": "Tafadhali andika sababu ya kukataa (angalau herufi 5)",
+  "tooLong": "Maandishi ni marefu mno"
+}

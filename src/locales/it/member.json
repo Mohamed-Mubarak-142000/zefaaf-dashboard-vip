@@ -1,0 +1,36 @@
+{
+  "comingSoon": {
+    "fallbackTitle": "Prossimamente",
+    "message": "Questa sezione è in fase di sviluppo e sarà presto disponibile."
+  },
+  "home": {
+    "welcome": "Bentornato",
+    "intro": "Questo è il Suo pannello principale. Da qui può seguire il Suo account e le Sue proposte.",
+    "verify": {
+      "title": "Un ultimo passo prima di vedere le Sue proposte",
+      "body": "Per vedere le proposte che il nostro team ha selezionato per Lei, deve prima verificare la Sua identità. È un passaggio rapido e riservato che contribuisce alla Sua sicurezza e a quella di tutti i membri della piattaforma.",
+      "documentsMissing": "La Sua identità non è ancora stata verificata. La preghiamo di inviare ora le Sue foto, così il nostro team potrà iniziare a esaminarle.",
+      "action": "Verifichi ora la Sua identità"
+    },
+    "tiles": {
+      "nominations": "Totale proposte",
+      "identity": "Stato della verifica dell'identità",
+      "service": "Stato del servizio",
+      "serviceNotStarted": "Non ancora iniziato"
+    }
+  },
+  "subscription": {
+    "notStarted": {
+      "title": "Il Suo servizio non è ancora iniziato",
+      "body": "Il Suo periodo di servizio (tre mesi interi) inizia non appena riceve la prima proposta approvata dal team di supporto. Il tempo dedicato alla verifica dell'identità e alla ricerca dei candidati migliori non viene conteggiato nel Suo periodo di servizio."
+    },
+    "serviceStatus": "Stato del servizio: {status}"
+  },
+  "photoConsent": {
+    "question": "Acconsente a mostrare la Sua foto profilo ai candidati uomini?",
+    "body": "I profili con foto suscitano più fiducia e interesse nei candidati, aumentando le possibilità di accettazione e di ricevere risposte. Scelga ciò che preferisce.",
+    "accept": "Sì, acconsento a mostrare la mia foto",
+    "decline": "No, preferisco nascondere la mia foto",
+    "saved": "La Sua scelta è stata salvata"
+  }
+}

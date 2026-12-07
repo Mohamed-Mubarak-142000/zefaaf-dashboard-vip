@@ -1,0 +1,151 @@
+{
+  "title": "Detalji klijenta",
+  "viewAsClient": "Prikaži kao račun klijenta",
+  "notFound": "Klijent nije pronađen.",
+  "tabs": {
+    "profile": "Profil i identitet",
+    "preferences": "Podaci i preferencije",
+    "search": "Pretraga kandidata",
+    "matches": "Rezultati podudaranja",
+    "sent": "Poslani prijedlozi"
+  },
+  "header": {
+    "showPassword": "Prikaži lozinku",
+    "copyEmail": "Kopiraj e-poštu",
+    "emailCopied": "E-pošta je kopirana",
+    "documents": {
+      "submitted": "Dostavljeno",
+      "notSubmitted": "Nije dostavljeno"
+    }
+  },
+  "credentials": {
+    "title": "Podaci za prijavu",
+    "email": "E-pošta",
+    "password": "Lozinka"
+  },
+  "identity": {
+    "title": "Verifikacija identiteta",
+    "description": "Ako je klijent poslao fotografije putem WhatsAppa, možete ih ovdje učitati u njegovo ime — identitet će biti označen kao verifikovan odmah nakon učitavanja.",
+    "formats": "Podržani formati: JPG, PNG i WEBP, do {max} MB po slici.",
+    "submit": "Učitaj i verifikuj identitet"
+  },
+  "profile": {
+    "title": "Profil",
+    "sections": {
+      "contact": "Kontakt podaci",
+      "location": "Lokacija i spol",
+      "service": "Period usluge"
+    },
+    "fields": {
+      "name": "Puno ime",
+      "email": "E-pošta",
+      "dialCode": "Pozivni broj",
+      "phone": "Telefon",
+      "gender": "Spol",
+      "country": "Država",
+      "nationality": "Državljanstvo",
+      "governorate": "Pokrajina",
+      "serviceStartAt": "Datum početka usluge",
+      "serviceEndAt": "Datum završetka usluge"
+    },
+    "submit": "Sačuvaj profil"
+  },
+  "preferences": {
+    "account": {
+      "title": "Podaci vlasnika računa",
+      "description": "Opisuje samog vlasnika VIP računa ({gender})."
+    },
+    "partner": {
+      "title": "Preferencije za partnera",
+      "description": "Šta vlasnik računa traži kod životnog partnera — ostavite polje prazno da preskočite taj filter."
+    },
+    "submit": "Sačuvaj podatke i preferencije"
+  },
+  "search": {
+    "title": "Pronađi kandidate",
+    "description": "Pretražite platformu za nove kandidate na osnovu gore sačuvanih preferencija za partnera. Već pregledani kandidati se neće ponovo pojaviti. Pretraga se izvršava u pozadini u grupama od po 20 kandidata — rezultati se automatski prikazuju čim završi.",
+    "lastRunLabel": "Posljednja pretraga",
+    "lastRun": "Posljednja pretraga ({engine})",
+    "scanned": "{count, plural, one {Pregledan {countLabel} kandidat} few {Pregledana {countLabel} kandidata} other {Pregledano {countLabel} kandidata}}",
+    "found": "{count, plural, one {Pronađeno {countLabel} podudaranje} few {Pronađena {countLabel} podudaranja} other {Pronađeno {countLabel} podudaranja}}",
+    "engines": {
+      "ai": "AI",
+      "system": "Sistemski algoritam"
+    },
+    "systemHint": "Koristite sistemski algoritam ako AI usluga nije dostupna (na primjer, pri lokalnom radu bez interneta). On upoređuje sačuvane preferencije direktno s bazom podataka, bez ikakve vanjske usluge.",
+    "runAi": "Pretraži pomoću AI",
+    "runSystem": "Pretraži sistemskim algoritmom",
+    "progress": {
+      "title": "Pretraživanje",
+      "doneTitle": "Pretraga završena",
+      "starting": "Pokretanje pretrage",
+      "doneSummary": "{found, plural, one {Pretraga završena — pronađeno {foundLabel} podudaranje} few {Pretraga završena — pronađena {foundLabel} podudaranja} other {Pretraga završena — pronađeno {foundLabel} podudaranja}}",
+      "runningSummary": "{scanned, plural, one {Pregledan {scannedLabel} kandidat} few {Pregledana {scannedLabel} kandidata} other {Pregledano {scannedLabel} kandidata}} — {found, plural, one {pronađeno {foundLabel} podudaranje} few {pronađena {foundLabel} podudaranja} other {pronađeno {foundLabel} podudaranja}}",
+      "showResults": "Prikaži rezultate",
+      "stopAndShow": "Zaustavi pretragu i prikaži trenutne rezultate"
+    }
+  },
+  "matches": {
+    "title": "Rezultati podudaranja",
+    "summary": "{count, plural, one {{countLabel} kandidat, poredan po stepenu podudaranja — najboljih 20 po stranici.} few {{countLabel} kandidata, poredana po stepenu podudaranja — najboljih 20 po stranici.} other {{countLabel} kandidata, poredanih po stepenu podudaranja — najboljih 20 po stranici.}}",
+    "cannotSend": {
+      "title": "Ovom klijentu još nije moguće slati e-poruke s prijedlozima",
+      "description": "Čeka se da klijent odabere hoće li prikazati svoju fotografiju kako bi slanje bilo omogućeno."
+    },
+    "statusFilter": "Filtriraj po statusu",
+    "status": {
+      "all": "Sve",
+      "pending": "U pregledu",
+      "accepted": "Prihvaćeno",
+      "rejected": "Odbijeno"
+    },
+    "searchPlaceholder": "Pretraži po imenu kandidata",
+    "source": "Izvor",
+    "allSources": "Svi izvori",
+    "submitSearch": "Pretraži",
+    "selectAll": "Odaberi sve",
+    "bulk": {
+      "label": "Skupne radnje",
+      "clear": "Poništi odabir",
+      "reject": "Odbij odabrane ({count})",
+      "accept": "Prihvati odabrane ({count})"
+    },
+    "empty": "Nema rezultata podudaranja u ovoj kategoriji.",
+    "columns": {
+      "name": "Ime",
+      "score": "Stepen podudaranja",
+      "source": "Vrsta zahtjeva",
+      "date": "Datum",
+      "status": "Status",
+      "actions": "Radnje"
+    },
+    "selectRow": "Odaberi {name}",
+    "viewProfile": "Prikaži profil",
+    "reject": "Odbij",
+    "accept": "Prihvati",
+    "profileDialog": {
+      "title": "Profil kandidata"
+    }
+  },
+  "sent": {
+    "columns": {
+      "candidateName": "Ime kandidata",
+      "userType": "Vrsta korisnika",
+      "sentAt": "Poslano",
+      "method": "Način slanja",
+      "membership": "Vrsta članstva",
+      "role": "Uloga korisnika",
+      "actions": "Radnje"
+    },
+    "method": {
+      "vipSearch": "VIP pretraga"
+    },
+    "membership": {
+      "vipMember": "VIP član"
+    },
+    "role": {
+      "candidate": "Kandidat"
+    },
+    "empty": "Ovom klijentu još nisu poslani prijedlozi."
+  }
+}

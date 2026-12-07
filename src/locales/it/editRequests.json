@@ -1,0 +1,72 @@
+{
+  "title": "Richieste di modifica dei dati",
+  "empty": "Non ci sono richieste in questa categoria.",
+  "tabs": {
+    "label": "Stato delle richieste",
+    "pending": "In attesa",
+    "accepted": "Accettate",
+    "rejected": "Rifiutate"
+  },
+  "kind": {
+    "profile": "Modifica dei dati personali",
+    "identity_photos": "Modifica delle foto d'identità"
+  },
+  "status": {
+    "pending": "In revisione"
+  },
+  "columns": {
+    "name": "Nome",
+    "email": "E-mail",
+    "kind": "Tipo di richiesta",
+    "createdAt": "Data della richiesta",
+    "status": "Stato",
+    "actions": "Azioni"
+  },
+  "dialog": {
+    "title": "Dettagli della richiesta di modifica",
+    "kindTitle": {
+      "profile": "Richiesta di modifica del profilo",
+      "identity_photos": "Richiesta di modifica delle foto d'identità"
+    },
+    "info": {
+      "status": "Stato della richiesta",
+      "createdAt": "Data della richiesta",
+      "decidedBy": "Decisione presa da",
+      "decidedAt": "Data della decisione"
+    },
+    "changesTitle": "Modifiche",
+    "changes": {
+      "field": "Campo",
+      "previous": "Valore precedente",
+      "next": "Nuovo valore",
+      "actions": "Azioni"
+    },
+    "identityPhoto": "Foto d'identità",
+    "previousIdentityPhoto": "Foto d'identità precedente",
+    "newIdentityPhoto": "Nuova foto d'identità",
+    "save": "Salva"
+  },
+  "fields": {
+    "age": "Età",
+    "job": "Professione"
+  },
+  "decision": {
+    "accept": "Accetta",
+    "reject": "Rifiuta",
+    "accepted": "Accettata",
+    "rejected": "Rifiutata",
+    "acceptItem": "Accetta {label}",
+    "rejectItem": "Rifiuta {label}",
+    "undoItem": "Annulla decisione su {label}"
+  },
+  "rejectDialog": {
+    "title": "Rifiuta richiesta di modifica",
+    "description": "Spiegare perché la modifica è stata rifiutata. L'utente riceverà una notifica con il motivo.",
+    "reasonLabel": "Motivo del rifiuto",
+    "reasonPlaceholder": "Scrivi qui il motivo del rifiuto...",
+    "submit": "Invia"
+  },
+  "toast": {
+    "saved": "Decisione sulla richiesta di modifica salvata"
+  }
+}

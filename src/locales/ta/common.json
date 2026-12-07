@@ -1,0 +1,43 @@
+{
+  "appTitle": "ஆதரவு பலகை — Zefaaf",
+  "brand": "Zefaaf",
+  "supportPanel": "ஆதரவு பலகை",
+  "actions": {
+    "view": "காண்க",
+    "viewItem": "{name} காண்க",
+    "close": "மூடு",
+    "backHome": "முகப்புக்குத் திரும்பு",
+    "increase": "அதிகரி",
+    "decrease": "குறை",
+    "replaceItem": "{label} மாற்று",
+    "uploadItem": "{label} பதிவேற்று"
+  },
+  "placeholders": {
+    "select": "தேர்ந்தெடுக்கவும்",
+    "search": "தேடுக",
+    "date": "தேதியைத் தேர்ந்தெடுக்கவும்"
+  },
+  "status": {
+    "loading": "ஏற்றுகிறது"
+  },
+  "pagination": {
+    "label": "பக்க வழிசெலுத்தல்",
+    "previous": "முந்தைய பக்கம்",
+    "next": "அடுத்த பக்கம்",
+    "zoomIn": "பெரிதாக்கு",
+    "zoomOut": "சிறிதாக்கு"
+  },
+  "errors": {
+    "unexpected": "எதிர்பாராத பிழை ஏற்பட்டது, மீண்டும் முயற்சிக்கவும்.",
+    "notFound": "பக்கம் கிடைக்கவில்லை.",
+    "pageLoad": "பக்கத்தை ஏற்றும்போது எதிர்பாராத பிழை ஏற்பட்டது."
+  },
+  "upload": {
+    "unsupportedType": "இந்த வடிவம் ஆதரிக்கப்படவில்லை. JPG, PNG அல்லது WEBP பயன்படுத்தவும்.",
+    "tooLarge": "படத்தின் அளவு {max} MB-ஐ விட அதிகமாக உள்ளது."
+  },
+  "language": {
+    "label": "மொழி",
+    "change": "மொழியை மாற்று"
+  }
+}

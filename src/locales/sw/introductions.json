@@ -1,0 +1,39 @@
+{
+  "title": "Maombi ya kutambulishwa",
+  "stats": {
+    "pending": {
+      "title": "Maombi yanayosubiri",
+      "subtitle": "Maombi yote yanayosubiri"
+    },
+    "accepted": {
+      "title": "Maombi yaliyokubaliwa",
+      "subtitle": "Maombi yote yaliyokubaliwa"
+    },
+    "rejected": {
+      "title": "Maombi yaliyokataliwa",
+      "subtitle": "Maombi yote yaliyokataliwa"
+    }
+  },
+  "filters": {
+    "status": "Hali ya ombi",
+    "source": "Aina ya ombi",
+    "date": "Tarehe ya ombi",
+    "allStatuses": "Hali zote",
+    "allSources": "Zote"
+  },
+  "columns": {
+    "requester": "Mwombaji",
+    "candidate": "Mgombea",
+    "source": "Aina ya ombi",
+    "createdAt": "Tarehe ya ombi",
+    "status": "Hali ya ombi",
+    "actions": "Vitendo"
+  },
+  "detailsSoon": "Maelezo ya ombi yatapatikana hivi karibuni",
+  "empty": {
+    "all": "Hakuna maombi ya kutambulishwa.",
+    "pending": "Hakuna maombi ya kutambulishwa yanayosubiri.",
+    "accepted": "Hakuna maombi ya kutambulishwa yaliyokubaliwa.",
+    "rejected": "Hakuna maombi ya kutambulishwa yaliyokataliwa."
+  }
+}

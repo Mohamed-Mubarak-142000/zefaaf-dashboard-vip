@@ -1,0 +1,72 @@
+{
+  "title": "ਜਾਣਕਾਰੀ ਸੋਧਣ ਦੀਆਂ ਬੇਨਤੀਆਂ",
+  "empty": "ਇਸ ਸ਼੍ਰੇਣੀ ਵਿੱਚ ਕੋਈ ਬੇਨਤੀ ਨਹੀਂ ਹੈ।",
+  "tabs": {
+    "label": "ਬੇਨਤੀਆਂ ਦੀ ਸਥਿਤੀ",
+    "pending": "ਬਕਾਇਆ",
+    "accepted": "ਸਵੀਕਾਰ ਕੀਤੀਆਂ",
+    "rejected": "ਰੱਦ ਕੀਤੀਆਂ"
+  },
+  "kind": {
+    "profile": "ਨਿੱਜੀ ਜਾਣਕਾਰੀ ਵਿੱਚ ਸੋਧ",
+    "identity_photos": "ਪਛਾਣ ਤਸਵੀਰਾਂ ਵਿੱਚ ਸੋਧ"
+  },
+  "status": {
+    "pending": "ਸਮੀਖਿਆ ਅਧੀਨ"
+  },
+  "columns": {
+    "name": "ਨਾਮ",
+    "email": "ਈਮੇਲ",
+    "kind": "ਬੇਨਤੀ ਦੀ ਕਿਸਮ",
+    "createdAt": "ਬੇਨਤੀ ਦੀ ਤਾਰੀਖ",
+    "status": "ਸਥਿਤੀ",
+    "actions": "ਕਾਰਵਾਈਆਂ"
+  },
+  "dialog": {
+    "title": "ਸੋਧ ਬੇਨਤੀ ਦੇ ਵੇਰਵੇ",
+    "kindTitle": {
+      "profile": "ਪ੍ਰੋਫਾਈਲ ਸੋਧਣ ਦੀ ਬੇਨਤੀ",
+      "identity_photos": "ਪਛਾਣ ਤਸਵੀਰਾਂ ਸੋਧਣ ਦੀ ਬੇਨਤੀ"
+    },
+    "info": {
+      "status": "ਬੇਨਤੀ ਦੀ ਸਥਿਤੀ",
+      "createdAt": "ਬੇਨਤੀ ਦੀ ਤਾਰੀਖ",
+      "decidedBy": "ਫੈਸਲਾ ਕਰਨ ਵਾਲਾ",
+      "decidedAt": "ਫੈਸਲੇ ਦੀ ਤਾਰੀਖ"
+    },
+    "changesTitle": "ਸੋਧ",
+    "changes": {
+      "field": "ਖੇਤਰ",
+      "previous": "ਪਿਛਲੀ ਜਾਣਕਾਰੀ",
+      "next": "ਨਵੀਂ ਜਾਣਕਾਰੀ",
+      "actions": "ਕਾਰਵਾਈਆਂ"
+    },
+    "identityPhoto": "ਪਛਾਣ ਤਸਵੀਰ",
+    "previousIdentityPhoto": "ਪਿਛਲੀ ਪਛਾਣ ਤਸਵੀਰ",
+    "newIdentityPhoto": "ਨਵੀਂ ਪਛਾਣ ਤਸਵੀਰ",
+    "save": "ਸੇਵ ਕਰੋ"
+  },
+  "fields": {
+    "age": "ਉਮਰ",
+    "job": "ਨੌਕਰੀ"
+  },
+  "decision": {
+    "accept": "ਸਵੀਕਾਰ ਕਰੋ",
+    "reject": "ਰੱਦ ਕਰੋ",
+    "accepted": "ਸਵੀਕਾਰ ਕੀਤਾ ਗਿਆ",
+    "rejected": "ਰੱਦ ਕੀਤਾ ਗਿਆ",
+    "acceptItem": "{label} ਸਵੀਕਾਰ ਕਰੋ",
+    "rejectItem": "{label} ਰੱਦ ਕਰੋ",
+    "undoItem": "{label} ਬਾਰੇ ਫੈਸਲਾ ਵਾਪਸ ਲਓ"
+  },
+  "rejectDialog": {
+    "title": "ਸੋਧ ਬੇਨਤੀ ਰੱਦ ਕਰੋ",
+    "description": "ਕਿਰਪਾ ਕਰਕੇ ਸੋਧ ਰੱਦ ਕਰਨ ਦਾ ਕਾਰਨ ਦੱਸੋ, ਵਰਤੋਂਕਾਰ ਨੂੰ ਇਸ ਕਾਰਨ ਬਾਰੇ ਸੂਚਿਤ ਕੀਤਾ ਜਾਵੇਗਾ।",
+    "reasonLabel": "ਰੱਦ ਕਰਨ ਦਾ ਕਾਰਨ",
+    "reasonPlaceholder": "ਰੱਦ ਕਰਨ ਦਾ ਕਾਰਨ ਇੱਥੇ ਲਿਖੋ...",
+    "submit": "ਭੇਜੋ"
+  },
+  "toast": {
+    "saved": "ਸੋਧ ਬੇਨਤੀ ਬਾਰੇ ਫੈਸਲਾ ਸੇਵ ਹੋ ਗਿਆ"
+  }
+}

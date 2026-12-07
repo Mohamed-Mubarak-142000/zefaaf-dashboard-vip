@@ -1,0 +1,36 @@
+{
+  "comingSoon": {
+    "fallbackTitle": "Uskoro",
+    "message": "Ovaj odjeljak je u izradi i uskoro će biti dostupan."
+  },
+  "home": {
+    "welcome": "Dobro došli nazad",
+    "intro": "Ovo je vaš glavni panel. Ovdje možete pratiti svoj račun i svoje prijedloge.",
+    "verify": {
+      "title": "Još jedan korak prije pregleda vaših prijedloga",
+      "body": "Da biste vidjeli prijedloge koje je naš tim odabrao za vas, prvo trebate verifikovati svoj identitet. To je brz i povjerljiv korak koji pomaže da vi i svi članovi platforme budete sigurni.",
+      "documentsMissing": "Vaš identitet još nije verifikovan. Pošaljite svoje fotografije sada kako bi naš tim mogao početi s njihovim pregledom.",
+      "action": "Verifikujte identitet sada"
+    },
+    "tiles": {
+      "nominations": "Ukupno prijedloga",
+      "identity": "Status verifikacije identiteta",
+      "service": "Status usluge",
+      "serviceNotStarted": "Još nije počela"
+    }
+  },
+  "subscription": {
+    "notStarted": {
+      "title": "Vaša usluga još nije počela",
+      "body": "Period vaše usluge (tri puna mjeseca) počinje čim primite prvi prijedlog koji je odobrio tim podrške. Vrijeme potrebno za verifikaciju identiteta i traženje najboljih kandidata ne računa se u period vaše usluge."
+    },
+    "serviceStatus": "Status usluge: {status}"
+  },
+  "photoConsent": {
+    "question": "Da li pristajete da se vaša profilna fotografija prikazuje kandidatima muškarcima?",
+    "body": "Profili s fotografijom ulijevaju više povjerenja i izazivaju veće interesovanje kandidata, što povećava šanse za prihvatanje i dobijanje odgovora. Odaberite ono što vam odgovara.",
+    "accept": "Da, pristajem da se moja fotografija prikazuje",
+    "decline": "Ne, radije bih sakrila svoju fotografiju",
+    "saved": "Vaš izbor je sačuvan"
+  }
+}

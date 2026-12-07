@@ -1,0 +1,50 @@
+{
+  "gender": {
+    "female": "Kvinde",
+    "male": "Mand"
+  },
+  "governorate": {
+    "cairo": "Kairo",
+    "giza": "Giza",
+    "alex": "Alexandria",
+    "riyadh": "Riyadh",
+    "jeddah": "Jeddah"
+  },
+  "reviewStatus": {
+    "accepted": "Accepteret",
+    "pending": "Afventer",
+    "rejected": "Afvist"
+  },
+  "requestSource": {
+    "smart": "Smart ægteskab",
+    "web": "Ægteskabsanmodning (web)",
+    "app": "App-bruger"
+  },
+  "dateRange": {
+    "all": "Alle",
+    "today": "I dag",
+    "week": "Seneste 7 dage",
+    "month": "Seneste 30 dage"
+  },
+  "identityStatus": {
+    "verified": "Verificeret",
+    "in_review": "Under gennemgang",
+    "unverified": "Ikke verificeret"
+  },
+  "serviceStatus": {
+    "active": "Aktiv",
+    "awaiting_nomination": "Afventer nominering",
+    "not_started": "Servicen er ikke startet endnu"
+  },
+  "identitySlot": {
+    "id_front": "ID-kort (forside)",
+    "id_back": "ID-kort (bagside)",
+    "photo_1": "Personligt foto 1",
+    "photo_2": "Personligt foto 2"
+  },
+  "photoVisibility": {
+    "shown": "Foto synligt",
+    "hidden": "Foto skjult",
+    "unset": "Fotosynlighed ikke angivet"
+  }
+}

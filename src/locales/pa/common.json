@@ -1,0 +1,43 @@
+{
+  "appTitle": "ਸਹਾਇਤਾ ਪੈਨਲ — Zefaaf",
+  "brand": "Zefaaf",
+  "supportPanel": "ਸਹਾਇਤਾ ਪੈਨਲ",
+  "actions": {
+    "view": "ਵੇਖੋ",
+    "viewItem": "{name} ਵੇਖੋ",
+    "close": "ਬੰਦ ਕਰੋ",
+    "backHome": "ਮੁੱਖ ਪੰਨੇ 'ਤੇ ਵਾਪਸ ਜਾਓ",
+    "increase": "ਵਧਾਓ",
+    "decrease": "ਘਟਾਓ",
+    "replaceItem": "{label} ਬਦਲੋ",
+    "uploadItem": "{label} ਅੱਪਲੋਡ ਕਰੋ"
+  },
+  "placeholders": {
+    "select": "ਚੁਣੋ",
+    "search": "ਖੋਜੋ",
+    "date": "ਤਾਰੀਖ ਚੁਣੋ"
+  },
+  "status": {
+    "loading": "ਲੋਡ ਹੋ ਰਿਹਾ ਹੈ"
+  },
+  "pagination": {
+    "label": "ਪੰਨਿਆਂ ਵਿਚਕਾਰ ਨੈਵੀਗੇਸ਼ਨ",
+    "previous": "ਪਿਛਲਾ ਪੰਨਾ",
+    "next": "ਅਗਲਾ ਪੰਨਾ",
+    "zoomIn": "ਜ਼ੂਮ ਇਨ",
+    "zoomOut": "ਜ਼ੂਮ ਆਊਟ"
+  },
+  "errors": {
+    "unexpected": "ਇੱਕ ਅਣਕਿਆਸੀ ਗੜਬੜ ਹੋਈ, ਕਿਰਪਾ ਕਰਕੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।",
+    "notFound": "ਪੰਨਾ ਨਹੀਂ ਮਿਲਿਆ।",
+    "pageLoad": "ਪੰਨਾ ਲੋਡ ਕਰਦੇ ਸਮੇਂ ਇੱਕ ਅਣਕਿਆਸੀ ਗੜਬੜ ਹੋਈ।"
+  },
+  "upload": {
+    "unsupportedType": "ਇਹ ਫਾਰਮੈਟ ਸਮਰਥਿਤ ਨਹੀਂ ਹੈ। JPG, PNG ਜਾਂ WEBP ਵਰਤੋ।",
+    "tooLarge": "ਤਸਵੀਰ ਦਾ ਆਕਾਰ {max} MB ਤੋਂ ਵੱਧ ਹੈ।"
+  },
+  "language": {
+    "label": "ਭਾਸ਼ਾ",
+    "change": "ਭਾਸ਼ਾ ਬਦਲੋ"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "title": "የመረጃ ማስተካከያ ጥያቄዎች",
+  "empty": "በዚህ ምድብ ውስጥ ምንም ጥያቄ የለም።",
+  "tabs": {
+    "label": "የጥያቄ ሁኔታ",
+    "pending": "በመጠባበቅ ላይ",
+    "accepted": "ተቀባይነት ያገኙ",
+    "rejected": "ውድቅ የተደረጉ"
+  },
+  "kind": {
+    "profile": "የግል መረጃ ማሻሻያ",
+    "identity_photos": "የመታወቂያ ፎቶዎች ማሻሻያ"
+  },
+  "status": {
+    "pending": "በግምገማ ላይ"
+  },
+  "columns": {
+    "name": "ስም",
+    "email": "ኢሜይል",
+    "kind": "የጥያቄ ዓይነት",
+    "createdAt": "የጥያቄ ቀን",
+    "status": "ሁኔታ",
+    "actions": "እርምጃዎች"
+  },
+  "dialog": {
+    "title": "የማስተካከያ ጥያቄ ዝርዝሮች",
+    "kindTitle": {
+      "profile": "የመገለጫ ማስተካከያ ጥያቄ",
+      "identity_photos": "የመታወቂያ ፎቶዎች ማስተካከያ ጥያቄ"
+    },
+    "info": {
+      "status": "የጥያቄ ሁኔታ",
+      "createdAt": "የጥያቄ ቀን",
+      "decidedBy": "የወሰነው",
+      "decidedAt": "የውሳኔ ቀን"
+    },
+    "changesTitle": "ለውጦች",
+    "changes": {
+      "field": "መስክ",
+      "previous": "የቀድሞ እሴት",
+      "next": "አዲስ እሴት",
+      "actions": "እርምጃዎች"
+    },
+    "identityPhoto": "የመታወቂያ ፎቶ",
+    "previousIdentityPhoto": "የቀድሞ የመታወቂያ ፎቶ",
+    "newIdentityPhoto": "አዲስ የመታወቂያ ፎቶ",
+    "save": "አስቀምጥ"
+  },
+  "fields": {
+    "age": "ዕድሜ",
+    "job": "ሥራ"
+  },
+  "decision": {
+    "accept": "ተቀበል",
+    "reject": "ውድቅ አድርግ",
+    "accepted": "ተቀባይነት አግኝቷል",
+    "rejected": "ውድቅ ተደርጓል",
+    "acceptItem": "{label}ን ተቀበል",
+    "rejectItem": "{label}ን ውድቅ አድርግ",
+    "undoItem": "በ{label} ላይ የተሰጠውን ውሳኔ ቀልብስ"
+  },
+  "rejectDialog": {
+    "title": "የማስተካከያ ጥያቄውን ውድቅ አድርግ",
+    "description": "እባክዎ ለውጡ ውድቅ የተደረገበትን ምክንያት ያብራሩ። ተጠቃሚው ስለ ምክንያቱ ማሳወቂያ ይደርሰዋል።",
+    "reasonLabel": "የውድቅ ምክንያት",
+    "reasonPlaceholder": "የውድቅ ምክንያቱን እዚህ ይጻፉ...",
+    "submit": "ላክ"
+  },
+  "toast": {
+    "saved": "የማስተካከያ ጥያቄው ውሳኔ ተቀምጧል"
+  }
+}

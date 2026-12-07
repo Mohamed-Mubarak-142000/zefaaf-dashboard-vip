@@ -1,0 +1,35 @@
+{
+  "title": "홈",
+  "stats": {
+    "totalVip": {
+      "title": "전체 VIP 고객",
+      "subtitle": "서비스 전체 고객"
+    },
+    "activeService": {
+      "title": "진행 중인 서비스",
+      "subtitle": "처리 중인 요청"
+    },
+    "pendingIdentity": {
+      "title": "신원 인증 대기",
+      "subtitle": "인증 미완료"
+    },
+    "pendingNominations": {
+      "title": "대기 중인 추천",
+      "subtitle": "검토 대기"
+    },
+    "pendingIntroductions": {
+      "title": "대기 중인 소개 요청",
+      "subtitle": "응답 대기"
+    }
+  },
+  "awaitingReview": {
+    "title": "추천 검토 대기 고객",
+    "bestMatch": "최고 일치도: {match}",
+    "empty": "검토 대기 중인 고객이 없습니다."
+  },
+  "pendingIntroductions": {
+    "title": "검토 대기 중인 소개 요청",
+    "meta": "{candidate} · {time}",
+    "empty": "대기 중인 소개 요청이 없습니다."
+  }
+}

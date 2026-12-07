@@ -1,0 +1,30 @@
+{
+  "title": "Offene Vorschläge",
+  "stats": {
+    "clientsAwaiting": {
+      "title": "VIP-Kunden mit offener Prüfung",
+      "subtitle": "Alle Servicekunden"
+    },
+    "totalPending": {
+      "title": "Offene Kandidaten gesamt",
+      "subtitle": "Alle Servicekunden"
+    },
+    "averagePerClient": {
+      "title": "Durchschnitt pro Kunde",
+      "subtitle": "Alle Servicekunden"
+    }
+  },
+  "sort": {
+    "label": "Sortieren nach",
+    "count": "Anzahl offener Kandidaten",
+    "oldest": "Ältester offener Vorschlag",
+    "match": "Beste Übereinstimmung"
+  },
+  "empty": "Keine offenen Vorschläge.",
+  "card": {
+    "pendingCount": "{count, plural, one {{countLabel} offener Kandidat} other {{countLabel} offene Kandidaten}}",
+    "oldestPending": "Ältester offener Vorschlag: {time}",
+    "bestMatch": "Beste Übereinstimmung: {match}",
+    "review": "Vorschläge für {name} prüfen"
+  }
+}

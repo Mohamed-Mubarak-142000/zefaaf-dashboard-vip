@@ -1,0 +1,25 @@
+{
+  "menu": "Menu",
+  "expand": "Palawakin ang menu",
+  "collapse": "I-collapse ang menu",
+  "signOut": "Mag-sign out",
+  "lockedHint": "Magagamit kapag na-verify na ang iyong pagkakakilanlan",
+  "attention": "Kailangan ng aksyon",
+  "support": {
+    "home": "Home",
+    "clients": "Mga VIP na kliyente",
+    "nominations": "Mga nakabinbing nominasyon",
+    "introductions": "Mga kahilingan sa pagpapakilala",
+    "editRequests": "Mga kahilingan sa pag-edit ng datos"
+  },
+  "member": {
+    "home": "Home",
+    "profile": "Profile",
+    "verification": "Beripikasyon ng pagkakakilanlan",
+    "nominations": "Iyong mga nominasyon",
+    "requests": "Mga kahilingan",
+    "subscription": "Subscription",
+    "support": "Makipag-ugnayan sa support",
+    "password": "Palitan ang password"
+  }
+}

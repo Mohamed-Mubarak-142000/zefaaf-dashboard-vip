@@ -1,0 +1,43 @@
+{
+  "appTitle": "সাপোর্ট ড্যাশবোর্ড — Zefaaf",
+  "brand": "Zefaaf",
+  "supportPanel": "সাপোর্ট ড্যাশবোর্ড",
+  "actions": {
+    "view": "দেখুন",
+    "viewItem": "{name} দেখুন",
+    "close": "বন্ধ করুন",
+    "backHome": "হোমে ফিরে যান",
+    "increase": "বাড়ান",
+    "decrease": "কমান",
+    "replaceItem": "{label} পরিবর্তন করুন",
+    "uploadItem": "{label} আপলোড করুন"
+  },
+  "placeholders": {
+    "select": "নির্বাচন করুন",
+    "search": "অনুসন্ধান করুন",
+    "date": "তারিখ নির্বাচন করুন"
+  },
+  "status": {
+    "loading": "লোড হচ্ছে"
+  },
+  "pagination": {
+    "label": "পৃষ্ঠা নেভিগেশন",
+    "previous": "আগের পৃষ্ঠা",
+    "next": "পরের পৃষ্ঠা",
+    "zoomIn": "জুম ইন",
+    "zoomOut": "জুম আউট"
+  },
+  "errors": {
+    "unexpected": "একটি অপ্রত্যাশিত ত্রুটি ঘটেছে। আবার চেষ্টা করুন।",
+    "notFound": "পৃষ্ঠাটি পাওয়া যায়নি।",
+    "pageLoad": "পৃষ্ঠা লোড করার সময় একটি অপ্রত্যাশিত ত্রুটি ঘটেছে।"
+  },
+  "upload": {
+    "unsupportedType": "এই ফরম্যাট সমর্থিত নয়। JPG, PNG বা WEBP ব্যবহার করুন।",
+    "tooLarge": "ছবির আকার {max} MB-এর বেশি।"
+  },
+  "language": {
+    "label": "ভাষা",
+    "change": "ভাষা পরিবর্তন করুন"
+  }
+}

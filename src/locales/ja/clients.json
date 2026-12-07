@@ -1,0 +1,106 @@
+{
+  "list": {
+    "title": "VIP クライアント",
+    "stats": {
+      "total": {
+        "title": "VIP クライアント総数",
+        "subtitle": "サービスの全クライアント"
+      },
+      "active": {
+        "title": "サービス実施中",
+        "subtitle": "対応中のリクエスト"
+      },
+      "pendingIdentity": {
+        "title": "本人確認待ち",
+        "subtitle": "確認未完了"
+      },
+      "searching": {
+        "title": "検索実行中",
+        "subtitle": "検索中"
+      }
+    },
+    "filters": {
+      "identity": {
+        "label": "本人確認ステータス",
+        "options": {
+          "all": "すべてのステータス",
+          "verified": "確認済み",
+          "in_review": "審査中",
+          "unverified": "未確認"
+        }
+      },
+      "service": {
+        "label": "サービスステータス",
+        "options": {
+          "all": "すべてのステータス",
+          "active": "有効",
+          "awaiting_nomination": "推薦待ち",
+          "not_started": "未開始"
+        }
+      },
+      "range": {
+        "label": "最新"
+      }
+    },
+    "addClient": "クライアントを手動で追加",
+    "columns": {
+      "name": "ユーザー名",
+      "contact": "連絡先",
+      "country": "国",
+      "identity": "本人確認",
+      "service": "サービス",
+      "createdAt": "作成日",
+      "actions": "操作"
+    },
+    "empty": {
+      "noResults": "「{query}」に一致する結果はありません。",
+      "noClients": "クライアントはまだいません。"
+    }
+  },
+  "search": {
+    "placeholder": "クライアントを検索"
+  },
+  "addDialog": {
+    "title": "VIP クライアントを手動で追加",
+    "notice": "以前 WhatsApp でやり取りし、すでにサービス料金を支払ったクライアントを追加します。現地代理店コードは不要です。アカウントが作成され、ログイン情報がメールで送信されます。",
+    "fields": {
+      "name": {
+        "label": "氏名",
+        "placeholder": "氏名を入力"
+      },
+      "email": {
+        "label": "メールアドレス",
+        "placeholder": "メールアドレスを入力"
+      },
+      "dialCode": {
+        "label": "国番号"
+      },
+      "phone": {
+        "label": "電話番号",
+        "placeholder": "電話番号を入力"
+      },
+      "gender": {
+        "label": "性別"
+      },
+      "country": {
+        "label": "国"
+      },
+      "nationality": {
+        "label": "国籍"
+      },
+      "serviceStartAt": {
+        "label": "サービス開始日",
+        "hint": "WhatsApp で実際に支払った日付です。サービス期間はこの日から 3 か月です。",
+        "placeholder": "サービス開始日を入力"
+      }
+    },
+    "submit": "アカウントを作成してログイン情報を送信"
+  },
+  "toasts": {
+    "clientCreated": "アカウントを作成し、ログイン情報を送信しました",
+    "profileSaved": "プロフィールを保存しました",
+    "documentsUploaded": "写真をアップロードし、本人確認を完了しました",
+    "preferencesSaved": "情報と希望条件を保存しました",
+    "matchesReviewed": "{count, plural, =1 {候補者} other {{countLabel} 人の候補者}}を{decision, select, accepted {承認} other {却下}}しました"
+  }
+}

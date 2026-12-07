@@ -1,0 +1,106 @@
+{
+  "list": {
+    "title": "VIP مشتریان",
+    "stats": {
+      "total": {
+        "title": "ټول VIP مشتریان",
+        "subtitle": "د خدمت ټول مشتریان"
+      },
+      "active": {
+        "title": "فعال خدمت",
+        "subtitle": "د تعقیب لاندې غوښتنې"
+      },
+      "pendingIdentity": {
+        "title": "د پېژندنې د تصدیق په تمه",
+        "subtitle": "نابشپړ تصدیق"
+      },
+      "searching": {
+        "title": "روان لټون",
+        "subtitle": "لټون روان دی"
+      }
+    },
+    "filters": {
+      "identity": {
+        "label": "د پېژندنې حالت",
+        "options": {
+          "all": "ټول حالتونه",
+          "verified": "تصدیق شوی",
+          "in_review": "د کتنې لاندې",
+          "unverified": "نا تصدیق شوی"
+        }
+      },
+      "service": {
+        "label": "د خدمت حالتونه",
+        "options": {
+          "all": "ټول حالتونه",
+          "active": "فعال",
+          "awaiting_nomination": "د وړاندیز په تمه",
+          "not_started": "لا نه دی پیل شوی"
+        }
+      },
+      "range": {
+        "label": "تر ټولو نوي"
+      }
+    },
+    "addClient": "مشتري په لاسي ډول اضافه کول",
+    "columns": {
+      "name": "د کاروونکي نوم",
+      "contact": "اړیکه",
+      "country": "هېواد",
+      "identity": "پېژندنه",
+      "service": "خدمت",
+      "createdAt": "د جوړېدو نېټه",
+      "actions": "کړنې"
+    },
+    "empty": {
+      "noResults": "د \"{query}\" لپاره هېڅ پایله ونه موندل شوه.",
+      "noClients": "تر اوسه هېڅ مشتري نشته."
+    }
+  },
+  "search": {
+    "placeholder": "دلته مشتریان ولټوئ"
+  },
+  "addDialog": {
+    "title": "VIP مشتري په لاسي ډول اضافه کول",
+    "notice": "د هغه مشتري د اضافه کولو لپاره چې مخکې ورسره د واټساپ له لارې اړیکه وه او د خدمت پیسې یې ورکړې دي — د سیمه ییز استازي کوډ ته اړتیا نشته. د هغه لپاره به حساب جوړ شي او د ننوتلو معلومات به یې برېښنالیک ته ولېږل شي.",
+    "fields": {
+      "name": {
+        "label": "بشپړ نوم",
+        "placeholder": "بشپړ نوم ولیکئ"
+      },
+      "email": {
+        "label": "برېښنالیک",
+        "placeholder": "برېښنالیک ولیکئ"
+      },
+      "dialCode": {
+        "label": "د هېواد کوډ"
+      },
+      "phone": {
+        "label": "تلیفون",
+        "placeholder": "د تلیفون شمېره ولیکئ"
+      },
+      "gender": {
+        "label": "جنسیت"
+      },
+      "country": {
+        "label": "هېواد"
+      },
+      "nationality": {
+        "label": "تابعیت"
+      },
+      "serviceStartAt": {
+        "label": "د خدمت د پیل نېټه",
+        "hint": "د واټساپ له لارې د اصلي تادیې نېټه — د خدمت موده له دې نېټې څخه درې میاشتې حسابېږي.",
+        "placeholder": "د خدمت د پیل نېټه ولیکئ"
+      }
+    },
+    "submit": "حساب جوړول او د ننوتلو معلومات لېږل"
+  },
+  "toasts": {
+    "clientCreated": "حساب جوړ شو او د ننوتلو معلومات ولېږل شول",
+    "profileSaved": "پروفایل خوندي شو",
+    "documentsUploaded": "انځورونه پورته شول او پېژندنه تصدیق شوه",
+    "preferencesSaved": "معلومات او غوره توبونه خوندي شول",
+    "matchesReviewed": "{count, plural, =1 {نوماند} other {{countLabel} نوماندان}} {decision, select, accepted {ومنل شول} other {رد شول}}"
+  }
+}

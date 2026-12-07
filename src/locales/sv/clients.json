@@ -1,0 +1,106 @@
+{
+  "list": {
+    "title": "VIP-kunder",
+    "stats": {
+      "total": {
+        "title": "Totalt antal VIP-kunder",
+        "subtitle": "Alla kunder i tjänsten"
+      },
+      "active": {
+        "title": "Aktiv tjänst",
+        "subtitle": "Pågående ärenden"
+      },
+      "pendingIdentity": {
+        "title": "Inväntar identitetsverifiering",
+        "subtitle": "Ofullständig verifiering"
+      },
+      "searching": {
+        "title": "Sökning pågår",
+        "subtitle": "Söker"
+      }
+    },
+    "filters": {
+      "identity": {
+        "label": "Identitetsstatus",
+        "options": {
+          "all": "Alla statusar",
+          "verified": "Verifierad",
+          "in_review": "Granskas",
+          "unverified": "Ej verifierad"
+        }
+      },
+      "service": {
+        "label": "Tjänstestatus",
+        "options": {
+          "all": "Alla statusar",
+          "active": "Aktiv",
+          "awaiting_nomination": "Inväntar nominering",
+          "not_started": "Inte startad än"
+        }
+      },
+      "range": {
+        "label": "Senaste"
+      }
+    },
+    "addClient": "Lägg till kund manuellt",
+    "columns": {
+      "name": "Användarnamn",
+      "contact": "Kontakt",
+      "country": "Land",
+      "identity": "Identitet",
+      "service": "Tjänst",
+      "createdAt": "Skapad",
+      "actions": "Åtgärder"
+    },
+    "empty": {
+      "noResults": "Inga resultat för \"{query}\".",
+      "noClients": "Inga kunder än."
+    }
+  },
+  "search": {
+    "placeholder": "Sök efter kunder här"
+  },
+  "addDialog": {
+    "title": "Lägg till VIP-kund manuellt",
+    "notice": "Använd detta för att lägga till en kund som tidigare har kontaktats via WhatsApp och redan har betalat för tjänsten — ingen lokal agentkod behövs. Ett konto skapas och inloggningsuppgifterna skickas till kundens e-post.",
+    "fields": {
+      "name": {
+        "label": "Fullständigt namn",
+        "placeholder": "Ange fullständigt namn"
+      },
+      "email": {
+        "label": "E-post",
+        "placeholder": "Ange e-postadress"
+      },
+      "dialCode": {
+        "label": "Landsnummer"
+      },
+      "phone": {
+        "label": "Telefon",
+        "placeholder": "Ange telefonnummer"
+      },
+      "gender": {
+        "label": "Kön"
+      },
+      "country": {
+        "label": "Land"
+      },
+      "nationality": {
+        "label": "Nationalitet"
+      },
+      "serviceStartAt": {
+        "label": "Tjänstens startdatum",
+        "hint": "Det faktiska betalningsdatumet via WhatsApp — tjänsten gäller i tre månader från detta datum.",
+        "placeholder": "Ange tjänstens startdatum"
+      }
+    },
+    "submit": "Skapa konto och skicka inloggningsuppgifter"
+  },
+  "toasts": {
+    "clientCreated": "Kontot har skapats och inloggningsuppgifterna skickats",
+    "profileSaved": "Profilen har sparats",
+    "documentsUploaded": "Fotona har laddats upp och identiteten verifierats",
+    "preferencesSaved": "Uppgifter och preferenser har sparats",
+    "matchesReviewed": "{decision, select, accepted {Godkända} other {Avvisade}} kandidater: {count, plural, =1 {1} one {{countLabel}} other {{countLabel}}}"
+  }
+}

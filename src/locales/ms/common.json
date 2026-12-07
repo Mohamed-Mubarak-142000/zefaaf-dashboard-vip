@@ -1,0 +1,43 @@
+{
+  "appTitle": "Papan Pemuka Sokongan — Zefaaf",
+  "brand": "Zefaaf",
+  "supportPanel": "Papan Pemuka Sokongan",
+  "actions": {
+    "view": "Lihat",
+    "viewItem": "Lihat {name}",
+    "close": "Tutup",
+    "backHome": "Kembali ke laman utama",
+    "increase": "Tambah",
+    "decrease": "Kurangkan",
+    "replaceItem": "Ganti {label}",
+    "uploadItem": "Muat naik {label}"
+  },
+  "placeholders": {
+    "select": "Pilih",
+    "search": "Cari",
+    "date": "Pilih tarikh"
+  },
+  "status": {
+    "loading": "Memuatkan"
+  },
+  "pagination": {
+    "label": "Penomboran halaman",
+    "previous": "Halaman sebelumnya",
+    "next": "Halaman seterusnya",
+    "zoomIn": "Zum masuk",
+    "zoomOut": "Zum keluar"
+  },
+  "errors": {
+    "unexpected": "Berlaku ralat yang tidak dijangka. Sila cuba lagi.",
+    "notFound": "Halaman tidak ditemui.",
+    "pageLoad": "Berlaku ralat semasa memuatkan halaman ini."
+  },
+  "upload": {
+    "unsupportedType": "Format tidak disokong. Gunakan JPG, PNG atau WEBP.",
+    "tooLarge": "Saiz imej melebihi {max} MB."
+  },
+  "language": {
+    "label": "Bahasa",
+    "change": "Tukar bahasa"
+  }
+}

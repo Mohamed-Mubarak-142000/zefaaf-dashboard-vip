@@ -1,0 +1,43 @@
+{
+  "appTitle": "Panel podrške — Zefaaf",
+  "brand": "Zefaaf",
+  "supportPanel": "Panel podrške",
+  "actions": {
+    "view": "Prikaži",
+    "viewItem": "Prikaži {name}",
+    "close": "Zatvori",
+    "backHome": "Nazad na početnu",
+    "increase": "Povećaj",
+    "decrease": "Smanji",
+    "replaceItem": "Zamijeni {label}",
+    "uploadItem": "Učitaj {label}"
+  },
+  "placeholders": {
+    "select": "Odaberi",
+    "search": "Pretraži",
+    "date": "Odaberite datum"
+  },
+  "status": {
+    "loading": "Učitavanje"
+  },
+  "pagination": {
+    "label": "Paginacija",
+    "previous": "Prethodna stranica",
+    "next": "Sljedeća stranica",
+    "zoomIn": "Uvećaj",
+    "zoomOut": "Umanji"
+  },
+  "errors": {
+    "unexpected": "Nešto nije u redu. Pokušajte ponovo.",
+    "notFound": "Stranica nije pronađena.",
+    "pageLoad": "Došlo je do greške pri učitavanju ove stranice."
+  },
+  "upload": {
+    "unsupportedType": "Format nije podržan. Koristite JPG, PNG ili WEBP.",
+    "tooLarge": "Slika je veća od {max} MB."
+  },
+  "language": {
+    "label": "Jezik",
+    "change": "Promijeni jezik"
+  }
+}

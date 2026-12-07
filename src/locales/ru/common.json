@@ -1,0 +1,43 @@
+{
+  "appTitle": "Панель поддержки — Zefaaf",
+  "brand": "Zefaaf",
+  "supportPanel": "Панель поддержки",
+  "actions": {
+    "view": "Просмотреть",
+    "viewItem": "Просмотреть {name}",
+    "close": "Закрыть",
+    "backHome": "Вернуться на главную",
+    "increase": "Увеличить",
+    "decrease": "Уменьшить",
+    "replaceItem": "Заменить {label}",
+    "uploadItem": "Загрузить {label}"
+  },
+  "placeholders": {
+    "select": "Выберите",
+    "search": "Поиск",
+    "date": "Выберите дату"
+  },
+  "status": {
+    "loading": "Загрузка"
+  },
+  "pagination": {
+    "label": "Навигация по страницам",
+    "previous": "Предыдущая страница",
+    "next": "Следующая страница",
+    "zoomIn": "Увеличить",
+    "zoomOut": "Уменьшить"
+  },
+  "errors": {
+    "unexpected": "Произошла непредвиденная ошибка. Попробуйте ещё раз.",
+    "notFound": "Страница не найдена.",
+    "pageLoad": "Произошла непредвиденная ошибка при загрузке страницы."
+  },
+  "upload": {
+    "unsupportedType": "Неподдерживаемый формат. Используйте JPG, PNG или WEBP.",
+    "tooLarge": "Размер изображения превышает {max} МБ."
+  },
+  "language": {
+    "label": "Язык",
+    "change": "Сменить язык"
+  }
+}

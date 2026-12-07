@@ -1,0 +1,140 @@
+{
+  "fields": {
+    "age": "عمر",
+    "maritalStatus": "مدني حالت",
+    "education": "د زده کړې کچه",
+    "jobLevel": "دندیزه درجه",
+    "height": "قد",
+    "weight": "وزن",
+    "health": "روغتیایي حالت",
+    "religiosity": "دیني حالت",
+    "smoking": "سګرټ څکول",
+    "alcohol": "الکول",
+    "alcoholConsumption": "د الکولو کارول",
+    "skinColor": "د پوستکي رنګ",
+    "marriageReadiness": "واده ته چمتووالی",
+    "relocation": "بل ځای ته د کډې او اوسېدو پلان",
+    "relocationPlans": "د کډې او اوسېدو پلانونه",
+    "traits": "شخصي ځانګړنې",
+    "interests": "شخصي لېوالتیاوې",
+    "housing": "د استوګنې حالت",
+    "income": "میاشتنی عاید",
+    "dowry": "مهر",
+    "gold": "سره زر",
+    "jobStability": "دندیز ثبات",
+    "maxAge": "اعظمي عمر",
+    "minAge": "لږ تر لږه عمر",
+    "countries": "هېوادونه",
+    "nationalities": "تابعیتونه",
+    "excludedNationalities": "مستثنا تابعیتونه",
+    "marriageType": "د واده ډول",
+    "familyPlans": "د کورنۍ جوړولو پلانونه",
+    "minHeight": "لږ تر لږه قد",
+    "maxHeight": "اعظمي قد"
+  },
+  "units": {
+    "cm": "سانتي متره",
+    "kg": "کیلوګرامه"
+  },
+  "options": {
+    "maritalStatus": {
+      "single": "مجرد / مجرده",
+      "divorced": "طلاق شوی / طلاق شوې",
+      "widowed": "کونډه / کونډ"
+    },
+    "education": {
+      "highSchool": "لېسه",
+      "diploma": "ډیپلوم",
+      "bachelor": "لیسانس",
+      "master": "ماسټري",
+      "doctorate": "دوکتورا"
+    },
+    "jobLevel": {
+      "student": "زده کوونکی",
+      "employee": "کارکوونکی",
+      "manager": "مدیر",
+      "businessOwner": "د کاروبار خاوند",
+      "unemployed": "بې کاره"
+    },
+    "health": {
+      "healthy": "روغ",
+      "chronicIllness": "مزمنه ناروغي",
+      "disability": "معلولیت"
+    },
+    "religiosity": {
+      "veryCommitted": "ډېر پابند",
+      "committed": "پابند",
+      "moderate": "منځنی پابند"
+    },
+    "frequency": {
+      "yes": "هو",
+      "no": "نه",
+      "sometimes": "کله کله"
+    },
+    "skinColor": {
+      "fair": "سپین",
+      "wheatish": "غنمي",
+      "tan": "تور غنمي",
+      "dark": "تور"
+    },
+    "marriageReadiness": {
+      "immediately": "سمدستي",
+      "withinSixMonths": "په 6 میاشتو کې",
+      "withinYear": "په یوه کال کې",
+      "undecided": "نامعلوم"
+    },
+    "relocation": {
+      "willing": "کډې ته چمتو",
+      "notWilling": "چمتو نه دی",
+      "depends": "د شرایطو پورې اړه لري"
+    },
+    "traits": {
+      "calm": "ارام",
+      "social": "ټولنیز",
+      "ambitious": "هڅاند",
+      "cheerful": "خوش طبعه"
+    },
+    "interests": {
+      "reading": "لوستل",
+      "travel": "سفر",
+      "sports": "ورزش",
+      "arts": "هنرونه"
+    },
+    "housing": {
+      "owned": "شخصي",
+      "rented": "په کرایه",
+      "withFamily": "له کورنۍ سره"
+    },
+    "income": {
+      "under1000": "له 1000$ څخه کم",
+      "from1000To3000": "1000$ - 3000$",
+      "from3000To6000": "3000$ - 6000$",
+      "over6000": "له 6000$ څخه زیات"
+    },
+    "dowry": {
+      "symbolic": "سمبولیک",
+      "moderate": "منځنی",
+      "negotiable": "د موافقې له مخې"
+    },
+    "gold": {
+      "notRequired": "شرط نه دی",
+      "symbolicSet": "سمبولیک ګاڼه",
+      "negotiable": "د موافقې له مخې"
+    },
+    "jobStability": {
+      "stable": "باثباته",
+      "unstable": "بې ثباته",
+      "freelance": "آزاد کار"
+    },
+    "marriageType": {
+      "traditional": "دودیز واده",
+      "withResidence": "له استوګنې سره واده",
+      "remote": "له لرې واده"
+    },
+    "familyPlans": {
+      "wantsChildren": "ماشومان غواړي",
+      "noChildren": "نه غواړي",
+      "later": "وروسته"
+    }
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "fields": {
+    "age": "سن",
+    "maritalStatus": "وضعیت تأهل",
+    "education": "سطح تحصیلات",
+    "jobLevel": "سطح شغلی",
+    "height": "قد",
+    "weight": "وزن",
+    "health": "وضعیت سلامت",
+    "religiosity": "میزان دینداری",
+    "smoking": "استعمال دخانیات",
+    "alcohol": "الکل",
+    "alcoholConsumption": "مصرف الکل",
+    "skinColor": "رنگ پوست",
+    "marriageReadiness": "آمادگی برای ازدواج",
+    "relocation": "برنامهٔ مهاجرت برای اقامت در جای دیگر",
+    "relocationPlans": "برنامه‌های مهاجرت و اقامت",
+    "traits": "ویژگی‌های شخصیتی",
+    "interests": "علایق شخصی",
+    "housing": "وضعیت مسکن",
+    "income": "درآمد ماهانه",
+    "dowry": "مهریه",
+    "gold": "طلا",
+    "jobStability": "ثبات شغلی",
+    "maxAge": "حداکثر سن",
+    "minAge": "حداقل سن",
+    "countries": "کشورها",
+    "nationalities": "ملیت‌ها",
+    "excludedNationalities": "ملیت‌های مستثنا",
+    "marriageType": "نوع ازدواج",
+    "familyPlans": "برنامهٔ تشکیل خانواده",
+    "minHeight": "حداقل قد",
+    "maxHeight": "حداکثر قد"
+  },
+  "units": {
+    "cm": "سانتی‌متر",
+    "kg": "کیلوگرم"
+  },
+  "options": {
+    "maritalStatus": {
+      "single": "مجرد",
+      "divorced": "مطلقه / مطلق",
+      "widowed": "بیوه"
+    },
+    "education": {
+      "highSchool": "دبیرستان",
+      "diploma": "دیپلم",
+      "bachelor": "کارشناسی",
+      "master": "کارشناسی ارشد",
+      "doctorate": "دکتری"
+    },
+    "jobLevel": {
+      "student": "دانشجو",
+      "employee": "کارمند",
+      "manager": "مدیر",
+      "businessOwner": "صاحب کسب‌وکار",
+      "unemployed": "بیکار"
+    },
+    "health": {
+      "healthy": "سالم",
+      "chronicIllness": "بیماری مزمن",
+      "disability": "معلولیت"
+    },
+    "religiosity": {
+      "veryCommitted": "بسیار مقید",
+      "committed": "مقید",
+      "moderate": "نسبتاً مقید"
+    },
+    "frequency": {
+      "yes": "بله",
+      "no": "خیر",
+      "sometimes": "گاهی"
+    },
+    "skinColor": {
+      "fair": "روشن",
+      "wheatish": "گندمی",
+      "tan": "سبزه",
+      "dark": "تیره"
+    },
+    "marriageReadiness": {
+      "immediately": "فوری",
+      "withinSixMonths": "ظرف 6 ماه",
+      "withinYear": "ظرف یک سال",
+      "undecided": "نامشخص"
+    },
+    "relocation": {
+      "willing": "آمادهٔ نقل مکان",
+      "notWilling": "آماده نیست",
+      "depends": "بسته به شرایط"
+    },
+    "traits": {
+      "calm": "آرام",
+      "social": "اجتماعی",
+      "ambitious": "بلندپرواز",
+      "cheerful": "شاد"
+    },
+    "interests": {
+      "reading": "مطالعه",
+      "travel": "سفر",
+      "sports": "ورزش",
+      "arts": "هنر"
+    },
+    "housing": {
+      "owned": "ملکی",
+      "rented": "اجاره‌ای",
+      "withFamily": "با خانواده"
+    },
+    "income": {
+      "under1000": "کمتر از 1000$",
+      "from1000To3000": "1000$ - 3000$",
+      "from3000To6000": "3000$ - 6000$",
+      "over6000": "بیش از 6000$"
+    },
+    "dowry": {
+      "symbolic": "نمادین",
+      "moderate": "متوسط",
+      "negotiable": "طبق توافق"
+    },
+    "gold": {
+      "notRequired": "شرط نیست",
+      "symbolicSet": "سرویس طلای نمادین",
+      "negotiable": "طبق توافق"
+    },
+    "jobStability": {
+      "stable": "باثبات",
+      "unstable": "بی‌ثبات",
+      "freelance": "آزادکار"
+    },
+    "marriageType": {
+      "traditional": "ازدواج سنتی",
+      "withResidence": "ازدواج همراه با اقامت",
+      "remote": "ازدواج از راه دور"
+    },
+    "familyPlans": {
+      "wantsChildren": "خواهان فرزند",
+      "noChildren": "خواهان فرزند نیست",
+      "later": "بعداً"
+    }
+  }
+}

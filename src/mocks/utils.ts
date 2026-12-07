@@ -1,6 +1,7 @@
 import { delay, HttpResponse } from 'msw'
 
 import type { Paginated } from '@/shared/api/types'
+import { env } from '@/shared/config/env'
 import type { DateRange } from '@/shared/config/lookups'
 
 export const latency = () => delay(import.meta.env.MODE === 'test' ? 0 : 350)
@@ -33,5 +34,8 @@ export const matchesFilter = (value: string, filter: string | null) =>
 
 export const notFound = () => HttpResponse.json({ message: 'العنصر غير موجود' }, { status: 404 })
 
-/** Handlers match any origin so they work whatever VITE_API_URL is. */
-export const api = (path: string) => `*${path}`
+/**
+ * Handlers match the configured API origin only. Matching any origin (a leading wildcard) would also catch
+ * the app's own page navigations, since API paths like /support/clients mirror the UI routes.
+ */
+export const api = (path: string) => `${env.VITE_API_URL.replace(/\/$/, '')}${path}`

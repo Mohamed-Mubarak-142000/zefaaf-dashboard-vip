@@ -1,0 +1,140 @@
+{
+  "fields": {
+    "age": "Ålder",
+    "maritalStatus": "Civilstånd",
+    "education": "Utbildningsnivå",
+    "jobLevel": "Yrkesnivå",
+    "height": "Längd",
+    "weight": "Vikt",
+    "health": "Hälsotillstånd",
+    "religiosity": "Religiös praxis",
+    "smoking": "Rökning",
+    "alcohol": "Alkohol",
+    "alcoholConsumption": "Alkoholkonsumtion",
+    "skinColor": "Hudton",
+    "marriageReadiness": "Redo för äktenskap",
+    "relocation": "Planer på att flytta någon annanstans",
+    "relocationPlans": "Flytt- och bostadsplaner",
+    "traits": "Personlighetsdrag",
+    "interests": "Personliga intressen",
+    "housing": "Boendesituation",
+    "income": "Månadsinkomst",
+    "dowry": "Brudgåva (mahr)",
+    "gold": "Guld",
+    "jobStability": "Anställningstrygghet",
+    "maxAge": "Högsta ålder",
+    "minAge": "Lägsta ålder",
+    "countries": "Länder",
+    "nationalities": "Nationaliteter",
+    "excludedNationalities": "Uteslutna nationaliteter",
+    "marriageType": "Typ av äktenskap",
+    "familyPlans": "Familjeplaner",
+    "minHeight": "Minsta längd",
+    "maxHeight": "Största längd"
+  },
+  "units": {
+    "cm": "cm",
+    "kg": "kg"
+  },
+  "options": {
+    "maritalStatus": {
+      "single": "Ogift",
+      "divorced": "Skild",
+      "widowed": "Änka / Änkling"
+    },
+    "education": {
+      "highSchool": "Gymnasium",
+      "diploma": "Yrkesexamen",
+      "bachelor": "Kandidatexamen",
+      "master": "Masterexamen",
+      "doctorate": "Doktorsexamen"
+    },
+    "jobLevel": {
+      "student": "Student",
+      "employee": "Anställd",
+      "manager": "Chef",
+      "businessOwner": "Företagare",
+      "unemployed": "Arbetar inte"
+    },
+    "health": {
+      "healthy": "Frisk",
+      "chronicIllness": "Kronisk sjukdom",
+      "disability": "Funktionsnedsättning"
+    },
+    "religiosity": {
+      "veryCommitted": "Mycket praktiserande",
+      "committed": "Praktiserande",
+      "moderate": "Måttligt praktiserande"
+    },
+    "frequency": {
+      "yes": "Ja",
+      "no": "Nej",
+      "sometimes": "Ibland"
+    },
+    "skinColor": {
+      "fair": "Ljus",
+      "wheatish": "Ljusbrun",
+      "tan": "Brun",
+      "dark": "Mörk"
+    },
+    "marriageReadiness": {
+      "immediately": "Omedelbart",
+      "withinSixMonths": "Inom 6 månader",
+      "withinYear": "Inom ett år",
+      "undecided": "Inte bestämt"
+    },
+    "relocation": {
+      "willing": "Villig att flytta",
+      "notWilling": "Inte villig",
+      "depends": "Beror på omständigheterna"
+    },
+    "traits": {
+      "calm": "Lugn",
+      "social": "Social",
+      "ambitious": "Ambitiös",
+      "cheerful": "Glad"
+    },
+    "interests": {
+      "reading": "Läsning",
+      "travel": "Resor",
+      "sports": "Sport",
+      "arts": "Konst"
+    },
+    "housing": {
+      "owned": "Ägt",
+      "rented": "Hyrt",
+      "withFamily": "Med familjen"
+    },
+    "income": {
+      "under1000": "Under 1 000 $",
+      "from1000To3000": "1 000 $ – 3 000 $",
+      "from3000To6000": "3 000 $ – 6 000 $",
+      "over6000": "Över 6 000 $"
+    },
+    "dowry": {
+      "symbolic": "Symbolisk",
+      "moderate": "Måttlig",
+      "negotiable": "Enligt överenskommelse"
+    },
+    "gold": {
+      "notRequired": "Krävs inte",
+      "symbolicSet": "Symboliskt smyckesset",
+      "negotiable": "Enligt överenskommelse"
+    },
+    "jobStability": {
+      "stable": "Stabil",
+      "unstable": "Instabil",
+      "freelance": "Frilans"
+    },
+    "marriageType": {
+      "traditional": "Traditionellt äktenskap",
+      "withResidence": "Äktenskap med samboende",
+      "remote": "Distansäktenskap"
+    },
+    "familyPlans": {
+      "wantsChildren": "Vill ha barn",
+      "noChildren": "Vill inte ha barn",
+      "later": "Senare"
+    }
+  }
+}

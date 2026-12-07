@@ -1,0 +1,35 @@
+{
+  "title": "Главная",
+  "stats": {
+    "totalVip": {
+      "title": "Всего VIP-клиентов",
+      "subtitle": "Все клиенты услуги"
+    },
+    "activeService": {
+      "title": "Активная услуга",
+      "subtitle": "Запросы в работе"
+    },
+    "pendingIdentity": {
+      "title": "Ожидают подтверждения личности",
+      "subtitle": "Подтверждение не завершено"
+    },
+    "pendingNominations": {
+      "title": "Ожидающие рекомендации",
+      "subtitle": "Ожидают проверки"
+    },
+    "pendingIntroductions": {
+      "title": "Ожидающие запросы на знакомство",
+      "subtitle": "Ожидают ответа"
+    }
+  },
+  "awaitingReview": {
+    "title": "Клиенты, ожидающие проверки рекомендаций",
+    "bestMatch": "Лучшее совпадение: {match}",
+    "empty": "Нет клиентов, ожидающих проверки."
+  },
+  "pendingIntroductions": {
+    "title": "Запросы на знакомство, ожидающие проверки",
+    "meta": "{candidate} · {time}",
+    "empty": "Нет ожидающих запросов на знакомство."
+  }
+}

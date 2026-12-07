@@ -1,0 +1,13 @@
+{
+  "required": "Medan ini wajib diisi",
+  "fullName": "Masukkan nama penuh",
+  "email": "Alamat e-mel tidak sah",
+  "phone": "Nombor telefon tidak sah",
+  "dialCode": "Pilih kod dail",
+  "gender": "Pilih jantina",
+  "country": "Pilih negara",
+  "nationality": "Pilih kewarganegaraan",
+  "serviceStartAt": "Masukkan tarikh mula perkhidmatan",
+  "rejectReason": "Sila tulis sebab penolakan (sekurang-kurangnya 5 aksara)",
+  "tooLong": "Teks terlalu panjang"
+}

@@ -1,0 +1,151 @@
+{
+  "title": "Klantgegevens",
+  "viewAsClient": "Bekijken als klantaccount",
+  "notFound": "Deze klant kon niet worden gevonden.",
+  "tabs": {
+    "profile": "Profiel & identiteit",
+    "preferences": "Gegevens & voorkeuren",
+    "search": "Kandidaten zoeken",
+    "matches": "Matchresultaten",
+    "sent": "Verstuurde voordrachten"
+  },
+  "header": {
+    "showPassword": "Wachtwoord tonen",
+    "copyEmail": "E-mail kopiëren",
+    "emailCopied": "E-mail gekopieerd",
+    "documents": {
+      "submitted": "Documenten ingediend",
+      "notSubmitted": "Documenten niet ingediend"
+    }
+  },
+  "credentials": {
+    "title": "Inloggegevens",
+    "email": "E-mail",
+    "password": "Wachtwoord"
+  },
+  "identity": {
+    "title": "Identiteitsverificatie",
+    "description": "Als de klant de foto's via WhatsApp heeft gestuurd, kunt u ze hier namens de klant uploaden — de identiteit wordt direct na het uploaden als geverifieerd beschouwd.",
+    "formats": "Ondersteunde formaten: JPG, PNG en WEBP, maximaal {max} MB per afbeelding.",
+    "submit": "Uploaden & identiteit verifiëren"
+  },
+  "profile": {
+    "title": "Profiel",
+    "sections": {
+      "contact": "Contactgegevens",
+      "location": "Locatie & geslacht",
+      "service": "Dienstperiode"
+    },
+    "fields": {
+      "name": "Volledige naam",
+      "email": "E-mail",
+      "dialCode": "Landcode",
+      "phone": "Telefoon",
+      "gender": "Geslacht",
+      "country": "Land",
+      "nationality": "Nationaliteit",
+      "governorate": "Gouvernement",
+      "serviceStartAt": "Startdatum dienst",
+      "serviceEndAt": "Einddatum dienst"
+    },
+    "submit": "Profiel opslaan"
+  },
+  "preferences": {
+    "account": {
+      "title": "Gegevens accounthouder",
+      "description": "Beschrijft de VIP-accounthouder zelf ({gender})."
+    },
+    "partner": {
+      "title": "Partnervoorkeuren",
+      "description": "Wat de accounthouder zoekt in een levenspartner — laat een veld leeg om dat filter over te slaan."
+    },
+    "submit": "Gegevens & voorkeuren opslaan"
+  },
+  "search": {
+    "title": "Kandidaten zoeken",
+    "description": "Zoek op het platform naar nieuwe kandidaten op basis van de hierboven opgeslagen partnervoorkeuren. Kandidaten die al zijn beoordeeld, verschijnen niet opnieuw. De zoekopdracht draait op de achtergrond in batches van 20 kandidaten — de resultaten verschijnen automatisch zodra deze klaar is.",
+    "lastRunLabel": "Laatste zoekopdracht",
+    "lastRun": "Laatste zoekopdracht ({engine})",
+    "scanned": "{count, plural, one {{countLabel} kandidaat gescand} other {{countLabel} kandidaten gescand}}",
+    "found": "{count, plural, one {{countLabel} match gevonden} other {{countLabel} matches gevonden}}",
+    "engines": {
+      "ai": "AI",
+      "system": "Systeemalgoritme"
+    },
+    "systemHint": "Gebruik het systeemalgoritme als de AI-dienst niet bereikbaar is (bijvoorbeeld bij lokaal werken zonder internet). Het vergelijkt de opgeslagen voorkeuren rechtstreeks met de database, zonder externe dienst.",
+    "runAi": "Zoeken met AI",
+    "runSystem": "Zoeken met systeemalgoritme",
+    "progress": {
+      "title": "Bezig met zoeken",
+      "doneTitle": "Zoekopdracht voltooid",
+      "starting": "Zoekopdracht starten",
+      "doneSummary": "{found, plural, one {Zoekopdracht voltooid — {foundLabel} match gevonden} other {Zoekopdracht voltooid — {foundLabel} matches gevonden}}",
+      "runningSummary": "{scanned, plural, one {{scannedLabel} kandidaat gescand} other {{scannedLabel} kandidaten gescand}} — {found, plural, one {{foundLabel} match gevonden} other {{foundLabel} matches gevonden}}",
+      "showResults": "Resultaten bekijken",
+      "stopAndShow": "Zoeken stoppen & huidige resultaten bekijken"
+    }
+  },
+  "matches": {
+    "title": "Matchresultaten",
+    "summary": "{count, plural, one {{countLabel} kandidaat, gesorteerd op matchscore — top 20 per pagina.} other {{countLabel} kandidaten, gesorteerd op matchscore — top 20 per pagina.}}",
+    "cannotSend": {
+      "title": "Voordrachtmails kunnen nog niet naar deze klant worden verstuurd",
+      "description": "Versturen wordt ingeschakeld zodra de klant heeft gekozen of de eigen foto wordt getoond."
+    },
+    "statusFilter": "Filteren op status",
+    "status": {
+      "all": "Alle",
+      "pending": "In beoordeling",
+      "accepted": "Geaccepteerd",
+      "rejected": "Afgewezen"
+    },
+    "searchPlaceholder": "Zoeken op naam van kandidaat",
+    "source": "Bron",
+    "allSources": "Alle bronnen",
+    "submitSearch": "Zoeken",
+    "selectAll": "Alles selecteren",
+    "bulk": {
+      "label": "Bulkacties",
+      "clear": "Selectie wissen",
+      "reject": "Selectie afwijzen ({count})",
+      "accept": "Selectie accepteren ({count})"
+    },
+    "empty": "Geen matchresultaten in deze categorie.",
+    "columns": {
+      "name": "Naam",
+      "score": "Matchscore",
+      "source": "Type verzoek",
+      "date": "Datum",
+      "status": "Status",
+      "actions": "Acties"
+    },
+    "selectRow": "{name} selecteren",
+    "viewProfile": "Profiel bekijken",
+    "reject": "Afwijzen",
+    "accept": "Accepteren",
+    "profileDialog": {
+      "title": "Profiel van kandidaat"
+    }
+  },
+  "sent": {
+    "columns": {
+      "candidateName": "Naam kandidaat",
+      "userType": "Gebruikerstype",
+      "sentAt": "Verstuurd op",
+      "method": "Verzendmethode",
+      "membership": "Type lidmaatschap",
+      "role": "Gebruikersrol",
+      "actions": "Acties"
+    },
+    "method": {
+      "vipSearch": "VIP-zoektocht"
+    },
+    "membership": {
+      "vipMember": "VIP-lid"
+    },
+    "role": {
+      "candidate": "Kandidaat"
+    },
+    "empty": "Er zijn nog geen voordrachten naar deze klant verstuurd."
+  }
+}

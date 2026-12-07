@@ -1,0 +1,25 @@
+{
+  "menu": "Menu",
+  "expand": "Udvid menu",
+  "collapse": "Skjul menu",
+  "signOut": "Log ud",
+  "lockedHint": "Tilgængelig, når din identitet er verificeret",
+  "attention": "Handling påkrævet",
+  "support": {
+    "home": "Forside",
+    "clients": "VIP-kunder",
+    "nominations": "Afventende nomineringer",
+    "introductions": "Introduktionsanmodninger",
+    "editRequests": "Anmodninger om ændring af oplysninger"
+  },
+  "member": {
+    "home": "Forside",
+    "profile": "Profil",
+    "verification": "Identitetsverificering",
+    "nominations": "Dine nomineringer",
+    "requests": "Anmodninger",
+    "subscription": "Abonnement",
+    "support": "Kontakt support",
+    "password": "Skift adgangskode"
+  }
+}

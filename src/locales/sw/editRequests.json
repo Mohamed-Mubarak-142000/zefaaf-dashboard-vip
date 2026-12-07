@@ -1,0 +1,72 @@
+{
+  "title": "Maombi ya Kuhariri Data",
+  "empty": "Hakuna maombi katika kundi hili.",
+  "tabs": {
+    "label": "Hali ya maombi",
+    "pending": "Yanayosubiri",
+    "accepted": "Yaliyokubaliwa",
+    "rejected": "Yaliyokataliwa"
+  },
+  "kind": {
+    "profile": "Kusasisha maelezo binafsi",
+    "identity_photos": "Kusasisha picha za kitambulisho"
+  },
+  "status": {
+    "pending": "Inakaguliwa"
+  },
+  "columns": {
+    "name": "Jina",
+    "email": "Barua pepe",
+    "kind": "Aina ya ombi",
+    "createdAt": "Tarehe ya ombi",
+    "status": "Hali",
+    "actions": "Vitendo"
+  },
+  "dialog": {
+    "title": "Maelezo ya ombi la kuhariri",
+    "kindTitle": {
+      "profile": "Ombi la kuhariri wasifu",
+      "identity_photos": "Ombi la kuhariri picha za kitambulisho"
+    },
+    "info": {
+      "status": "Hali ya ombi",
+      "createdAt": "Tarehe ya ombi",
+      "decidedBy": "Imeamuliwa na",
+      "decidedAt": "Tarehe ya uamuzi"
+    },
+    "changesTitle": "Mabadiliko",
+    "changes": {
+      "field": "Sehemu",
+      "previous": "Thamani ya awali",
+      "next": "Thamani mpya",
+      "actions": "Vitendo"
+    },
+    "identityPhoto": "Picha ya kitambulisho",
+    "previousIdentityPhoto": "Picha ya awali ya kitambulisho",
+    "newIdentityPhoto": "Picha mpya ya kitambulisho",
+    "save": "Hifadhi"
+  },
+  "fields": {
+    "age": "Umri",
+    "job": "Kazi"
+  },
+  "decision": {
+    "accept": "Kubali",
+    "reject": "Kataa",
+    "accepted": "Imekubaliwa",
+    "rejected": "Imekataliwa",
+    "acceptItem": "Kubali {label}",
+    "rejectItem": "Kataa {label}",
+    "undoItem": "Tendua uamuzi kuhusu {label}"
+  },
+  "rejectDialog": {
+    "title": "Kataa ombi la kuhariri",
+    "description": "Tafadhali eleza sababu ya kukataa mabadiliko. Mtumiaji atajulishwa sababu hiyo.",
+    "reasonLabel": "Sababu ya kukataa",
+    "reasonPlaceholder": "Andika sababu ya kukataa hapa...",
+    "submit": "Tuma"
+  },
+  "toast": {
+    "saved": "Uamuzi wa ombi la kuhariri umehifadhiwa"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "title": "হোম",
+  "stats": {
+    "totalVip": {
+      "title": "মোট VIP ক্লায়েন্ট",
+      "subtitle": "সেবার সকল ক্লায়েন্ট"
+    },
+    "activeService": {
+      "title": "সক্রিয় সেবা",
+      "subtitle": "চলমান অনুরোধ"
+    },
+    "pendingIdentity": {
+      "title": "পরিচয় যাচাইয়ের অপেক্ষায়",
+      "subtitle": "যাচাই অসম্পূর্ণ"
+    },
+    "pendingNominations": {
+      "title": "অপেক্ষমাণ মনোনয়ন",
+      "subtitle": "পর্যালোচনার অপেক্ষায়"
+    },
+    "pendingIntroductions": {
+      "title": "অপেক্ষমাণ পরিচয়ের অনুরোধ",
+      "subtitle": "উত্তরের অপেক্ষায়"
+    }
+  },
+  "awaitingReview": {
+    "title": "মনোনয়ন পর্যালোচনার অপেক্ষায় থাকা ক্লায়েন্ট",
+    "bestMatch": "সেরা মিল: {match}",
+    "empty": "পর্যালোচনার অপেক্ষায় কোনো ক্লায়েন্ট নেই।"
+  },
+  "pendingIntroductions": {
+    "title": "পর্যালোচনার অপেক্ষায় থাকা পরিচয়ের অনুরোধ",
+    "meta": "{candidate} · {time}",
+    "empty": "কোনো অপেক্ষমাণ পরিচয়ের অনুরোধ নেই।"
+  }
+}

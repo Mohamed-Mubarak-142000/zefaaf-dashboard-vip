@@ -1,0 +1,106 @@
+{
+  "list": {
+    "title": "VIP 고객",
+    "stats": {
+      "total": {
+        "title": "전체 VIP 고객",
+        "subtitle": "서비스 전체 고객"
+      },
+      "active": {
+        "title": "진행 중인 서비스",
+        "subtitle": "처리 중인 요청"
+      },
+      "pendingIdentity": {
+        "title": "신원 인증 대기",
+        "subtitle": "인증 미완료"
+      },
+      "searching": {
+        "title": "검색 진행 중",
+        "subtitle": "검색 중"
+      }
+    },
+    "filters": {
+      "identity": {
+        "label": "신원 상태",
+        "options": {
+          "all": "모든 상태",
+          "verified": "인증됨",
+          "in_review": "검토 중",
+          "unverified": "미인증"
+        }
+      },
+      "service": {
+        "label": "서비스 상태",
+        "options": {
+          "all": "모든 상태",
+          "active": "진행 중",
+          "awaiting_nomination": "추천 대기",
+          "not_started": "시작 전"
+        }
+      },
+      "range": {
+        "label": "최신"
+      }
+    },
+    "addClient": "고객 직접 추가",
+    "columns": {
+      "name": "사용자 이름",
+      "contact": "연락처",
+      "country": "국가",
+      "identity": "신원",
+      "service": "서비스",
+      "createdAt": "생성일",
+      "actions": "작업"
+    },
+    "empty": {
+      "noResults": "\"{query}\"에 대한 결과가 없습니다.",
+      "noClients": "아직 고객이 없습니다."
+    }
+  },
+  "search": {
+    "placeholder": "여기에서 고객 검색"
+  },
+  "addDialog": {
+    "title": "VIP 고객 직접 추가",
+    "notice": "이전에 WhatsApp으로 연락했고 이미 서비스 비용을 결제한 고객을 추가할 때 사용합니다. 현지 대리점 코드는 필요하지 않습니다. 고객 계정이 생성되고 로그인 정보가 이메일로 발송됩니다.",
+    "fields": {
+      "name": {
+        "label": "이름",
+        "placeholder": "이름 입력"
+      },
+      "email": {
+        "label": "이메일",
+        "placeholder": "이메일 주소 입력"
+      },
+      "dialCode": {
+        "label": "국가 번호"
+      },
+      "phone": {
+        "label": "전화번호",
+        "placeholder": "전화번호 입력"
+      },
+      "gender": {
+        "label": "성별"
+      },
+      "country": {
+        "label": "국가"
+      },
+      "nationality": {
+        "label": "국적"
+      },
+      "serviceStartAt": {
+        "label": "서비스 시작일",
+        "hint": "WhatsApp을 통한 실제 결제일입니다. 서비스 기간은 이 날짜부터 3개월입니다.",
+        "placeholder": "서비스 시작일 입력"
+      }
+    },
+    "submit": "계정 생성 및 로그인 정보 발송"
+  },
+  "toasts": {
+    "clientCreated": "계정이 생성되고 로그인 정보가 발송되었습니다",
+    "profileSaved": "프로필이 저장되었습니다",
+    "documentsUploaded": "사진이 업로드되고 신원이 인증되었습니다",
+    "preferencesSaved": "정보와 선호 조건이 저장되었습니다",
+    "matchesReviewed": "{count, plural, =1 {후보자를} other {후보자 {countLabel}명을}} {decision, select, accepted {수락했습니다} other {거절했습니다}}"
+  }
+}

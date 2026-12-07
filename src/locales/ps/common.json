@@ -1,0 +1,43 @@
+{
+  "appTitle": "د ملاتړ پینل — Zefaaf",
+  "brand": "Zefaaf",
+  "supportPanel": "د ملاتړ پینل",
+  "actions": {
+    "view": "کتل",
+    "viewItem": "{name} وګورئ",
+    "close": "بندول",
+    "backHome": "کور پاڼې ته ستنېدل",
+    "increase": "زیاتول",
+    "decrease": "کمول",
+    "replaceItem": "{label} بدلول",
+    "uploadItem": "{label} پورته کول"
+  },
+  "placeholders": {
+    "select": "وټاکئ",
+    "search": "لټون",
+    "date": "نېټه وټاکئ"
+  },
+  "status": {
+    "loading": "بارېږي"
+  },
+  "pagination": {
+    "label": "د پاڼو ترمنځ تګ راتګ",
+    "previous": "مخکنۍ پاڼه",
+    "next": "بله پاڼه",
+    "zoomIn": "لویول",
+    "zoomOut": "کوچنی کول"
+  },
+  "errors": {
+    "unexpected": "یوه ناڅاپي ستونزه رامنځته شوه، مهرباني وکړئ بیا هڅه وکړئ.",
+    "notFound": "پاڼه ونه موندل شوه.",
+    "pageLoad": "د پاڼې د بارېدو پر مهال یوه ناڅاپي ستونزه رامنځته شوه."
+  },
+  "upload": {
+    "unsupportedType": "دا بڼه نه ملاتړ کېږي. JPG، PNG یا WEBP وکاروئ.",
+    "tooLarge": "د انځور اندازه له {max} میګابایټه زیاته ده."
+  },
+  "language": {
+    "label": "ژبه",
+    "change": "ژبه بدلول"
+  }
+}

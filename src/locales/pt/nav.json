@@ -1,0 +1,25 @@
+{
+  "menu": "Menu",
+  "expand": "Expandir menu",
+  "collapse": "Recolher menu",
+  "signOut": "Sair",
+  "lockedHint": "Disponível após a verificação da sua identidade",
+  "attention": "Ação necessária",
+  "support": {
+    "home": "Início",
+    "clients": "Clientes VIP",
+    "nominations": "Indicações pendentes",
+    "introductions": "Pedidos de apresentação",
+    "editRequests": "Pedidos de alteração de dados"
+  },
+  "member": {
+    "home": "Início",
+    "profile": "Perfil",
+    "verification": "Verificação de identidade",
+    "nominations": "Suas indicações",
+    "requests": "Pedidos",
+    "subscription": "Assinatura",
+    "support": "Fale com o suporte",
+    "password": "Alterar senha"
+  }
+}

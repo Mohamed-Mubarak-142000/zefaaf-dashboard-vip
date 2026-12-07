@@ -13,8 +13,12 @@ describe('ClientsPage', () => {
     renderRoute(routes, '/support/clients')
 
     const table = await screen.findByRole('table')
+    // A full page of skeleton rows keeps the table's height and marks it busy until data arrives.
+    expect(table).toHaveAttribute('aria-busy', 'true')
+    expect(within(table).getAllByRole('row')).toHaveLength(11)
+    await waitFor(() => expect(table).not.toHaveAttribute('aria-busy'))
     // Header row + 10 rows (DEFAULT_PAGE_SIZE) once the request resolves.
-    await waitFor(() => expect(within(table).getAllByRole('row')).toHaveLength(11))
+    expect(within(table).getAllByRole('row')).toHaveLength(11)
     expect(screen.getByRole('link', { name: 'اجمالى عملاء VIP' })).toBeInTheDocument()
     expect(screen.getByRole('button', { name: '1' })).toHaveAttribute('aria-current', 'page')
   })

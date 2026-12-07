@@ -1,0 +1,140 @@
+{
+  "fields": {
+    "age": "Edad",
+    "maritalStatus": "Estado civil",
+    "education": "Nivel educativo",
+    "jobLevel": "Nivel laboral",
+    "height": "Estatura",
+    "weight": "Peso",
+    "health": "Estado de salud",
+    "religiosity": "Compromiso religioso",
+    "smoking": "Tabaco",
+    "alcohol": "Alcohol",
+    "alcoholConsumption": "Consumo de alcohol",
+    "skinColor": "Tono de piel",
+    "marriageReadiness": "Disposición para casarse",
+    "relocation": "Planes de mudarse a otro lugar",
+    "relocationPlans": "Planes de mudanza y residencia",
+    "traits": "Rasgos de personalidad",
+    "interests": "Intereses personales",
+    "housing": "Situación de vivienda",
+    "income": "Ingresos mensuales",
+    "dowry": "Dote",
+    "gold": "Oro",
+    "jobStability": "Estabilidad laboral",
+    "maxAge": "Edad máxima",
+    "minAge": "Edad mínima",
+    "countries": "Países",
+    "nationalities": "Nacionalidades",
+    "excludedNationalities": "Nacionalidades excluidas",
+    "marriageType": "Tipo de matrimonio",
+    "familyPlans": "Planes familiares",
+    "minHeight": "Estatura mínima",
+    "maxHeight": "Estatura máxima"
+  },
+  "units": {
+    "cm": "cm",
+    "kg": "kg"
+  },
+  "options": {
+    "maritalStatus": {
+      "single": "Soltero/a",
+      "divorced": "Divorciado/a",
+      "widowed": "Viudo/a"
+    },
+    "education": {
+      "highSchool": "Secundaria",
+      "diploma": "Diplomatura",
+      "bachelor": "Licenciatura",
+      "master": "Máster",
+      "doctorate": "Doctorado"
+    },
+    "jobLevel": {
+      "student": "Estudiante",
+      "employee": "Empleado",
+      "manager": "Directivo",
+      "businessOwner": "Empresario",
+      "unemployed": "No trabaja"
+    },
+    "health": {
+      "healthy": "Sano",
+      "chronicIllness": "Enfermedad crónica",
+      "disability": "Discapacidad"
+    },
+    "religiosity": {
+      "veryCommitted": "Muy practicante",
+      "committed": "Practicante",
+      "moderate": "Moderadamente practicante"
+    },
+    "frequency": {
+      "yes": "Sí",
+      "no": "No",
+      "sometimes": "A veces"
+    },
+    "skinColor": {
+      "fair": "Clara",
+      "wheatish": "Trigueña",
+      "tan": "Morena",
+      "dark": "Oscura"
+    },
+    "marriageReadiness": {
+      "immediately": "De inmediato",
+      "withinSixMonths": "En 6 meses",
+      "withinYear": "En un año",
+      "undecided": "Sin decidir"
+    },
+    "relocation": {
+      "willing": "Dispuesto a mudarse",
+      "notWilling": "No dispuesto",
+      "depends": "Según las circunstancias"
+    },
+    "traits": {
+      "calm": "Tranquilo",
+      "social": "Sociable",
+      "ambitious": "Ambicioso",
+      "cheerful": "Alegre"
+    },
+    "interests": {
+      "reading": "Lectura",
+      "travel": "Viajes",
+      "sports": "Deporte",
+      "arts": "Artes"
+    },
+    "housing": {
+      "owned": "En propiedad",
+      "rented": "De alquiler",
+      "withFamily": "Con la familia"
+    },
+    "income": {
+      "under1000": "Menos de 1000 $",
+      "from1000To3000": "1000 $ – 3000 $",
+      "from3000To6000": "3000 $ – 6000 $",
+      "over6000": "Más de 6000 $"
+    },
+    "dowry": {
+      "symbolic": "Simbólica",
+      "moderate": "Moderada",
+      "negotiable": "Según acuerdo"
+    },
+    "gold": {
+      "notRequired": "No requerido",
+      "symbolicSet": "Juego de joyas simbólico",
+      "negotiable": "Según acuerdo"
+    },
+    "jobStability": {
+      "stable": "Estable",
+      "unstable": "Inestable",
+      "freelance": "Autónomo"
+    },
+    "marriageType": {
+      "traditional": "Matrimonio tradicional",
+      "withResidence": "Matrimonio con residencia",
+      "remote": "Matrimonio a distancia"
+    },
+    "familyPlans": {
+      "wantsChildren": "Quiere hijos",
+      "noChildren": "No quiere hijos",
+      "later": "Más adelante"
+    }
+  }
+}

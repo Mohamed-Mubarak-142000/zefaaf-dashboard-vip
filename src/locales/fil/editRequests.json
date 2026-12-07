@@ -1,0 +1,72 @@
+{
+  "title": "Mga Kahilingan sa Pag-edit ng Datos",
+  "empty": "Walang kahilingan sa kategoryang ito.",
+  "tabs": {
+    "label": "Status ng kahilingan",
+    "pending": "Nakabinbin",
+    "accepted": "Tinanggap",
+    "rejected": "Tinanggihan"
+  },
+  "kind": {
+    "profile": "Pag-update ng personal na detalye",
+    "identity_photos": "Pag-update ng mga larawan ng ID"
+  },
+  "status": {
+    "pending": "Sinusuri"
+  },
+  "columns": {
+    "name": "Pangalan",
+    "email": "Email",
+    "kind": "Uri ng kahilingan",
+    "createdAt": "Petsa ng kahilingan",
+    "status": "Status",
+    "actions": "Mga aksyon"
+  },
+  "dialog": {
+    "title": "Mga detalye ng kahilingan sa pag-edit",
+    "kindTitle": {
+      "profile": "Kahilingan sa pag-edit ng profile",
+      "identity_photos": "Kahilingan sa pag-edit ng mga larawan ng ID"
+    },
+    "info": {
+      "status": "Status ng kahilingan",
+      "createdAt": "Petsa ng kahilingan",
+      "decidedBy": "Pinagpasyahan ni",
+      "decidedAt": "Petsa ng pasya"
+    },
+    "changesTitle": "Mga pagbabago",
+    "changes": {
+      "field": "Field",
+      "previous": "Dating halaga",
+      "next": "Bagong halaga",
+      "actions": "Mga aksyon"
+    },
+    "identityPhoto": "Larawan ng ID",
+    "previousIdentityPhoto": "Dating larawan ng ID",
+    "newIdentityPhoto": "Bagong larawan ng ID",
+    "save": "I-save"
+  },
+  "fields": {
+    "age": "Edad",
+    "job": "Trabaho"
+  },
+  "decision": {
+    "accept": "Tanggapin",
+    "reject": "Tanggihan",
+    "accepted": "Tinanggap",
+    "rejected": "Tinanggihan",
+    "acceptItem": "Tanggapin ang {label}",
+    "rejectItem": "Tanggihan ang {label}",
+    "undoItem": "I-undo ang pasya sa {label}"
+  },
+  "rejectDialog": {
+    "title": "Tanggihan ang kahilingan sa pag-edit",
+    "description": "Ipaliwanag kung bakit tinanggihan ang pagbabago. Aabisuhan ang user tungkol sa dahilan.",
+    "reasonLabel": "Dahilan ng pagtanggi",
+    "reasonPlaceholder": "Isulat dito ang dahilan ng pagtanggi...",
+    "submit": "Ipadala"
+  },
+  "toast": {
+    "saved": "Na-save ang pasya sa kahilingan sa pag-edit"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "menu": "Menyu",
+  "expand": "Menyuni kengaytirish",
+  "collapse": "Menyuni yigʻish",
+  "signOut": "Chiqish",
+  "lockedHint": "Shaxsingiz tasdiqlangandan soʻng mavjud boʻladi",
+  "attention": "Harakat talab etiladi",
+  "support": {
+    "home": "Bosh sahifa",
+    "clients": "VIP mijozlar",
+    "nominations": "Kutilayotgan tavsiyalar",
+    "introductions": "Tanishuv soʻrovlari",
+    "editRequests": "Maʼlumotlarni tahrirlash soʻrovlari"
+  },
+  "member": {
+    "home": "Bosh sahifa",
+    "profile": "Profil",
+    "verification": "Shaxsni tasdiqlash",
+    "nominations": "Tavsiyalaringiz",
+    "requests": "Soʻrovlar",
+    "subscription": "Obuna",
+    "support": "Qoʻllab-quvvatlash bilan bogʻlanish",
+    "password": "Parolni oʻzgartirish"
+  }
+}

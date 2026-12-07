@@ -1,0 +1,39 @@
+{
+  "title": "Permohonan perkenalan",
+  "stats": {
+    "pending": {
+      "title": "Permohonan belum diproses",
+      "subtitle": "Semua permohonan belum diproses"
+    },
+    "accepted": {
+      "title": "Permohonan diterima",
+      "subtitle": "Semua permohonan yang diterima"
+    },
+    "rejected": {
+      "title": "Permohonan ditolak",
+      "subtitle": "Semua permohonan yang ditolak"
+    }
+  },
+  "filters": {
+    "status": "Status permohonan",
+    "source": "Jenis permohonan",
+    "date": "Tarikh permohonan",
+    "allStatuses": "Semua status",
+    "allSources": "Semua"
+  },
+  "columns": {
+    "requester": "Pemohon",
+    "candidate": "Calon",
+    "source": "Jenis permohonan",
+    "createdAt": "Tarikh permohonan",
+    "status": "Status permohonan",
+    "actions": "Tindakan"
+  },
+  "detailsSoon": "Butiran permohonan akan tersedia tidak lama lagi",
+  "empty": {
+    "all": "Tiada permohonan perkenalan.",
+    "pending": "Tiada permohonan perkenalan yang belum diproses.",
+    "accepted": "Tiada permohonan perkenalan yang diterima.",
+    "rejected": "Tiada permohonan perkenalan yang ditolak."
+  }
+}

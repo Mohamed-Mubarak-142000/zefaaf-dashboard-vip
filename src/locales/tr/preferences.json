@@ -1,0 +1,140 @@
+{
+  "fields": {
+    "age": "Yaş",
+    "maritalStatus": "Medeni durum",
+    "education": "Eğitim düzeyi",
+    "jobLevel": "Kariyer düzeyi",
+    "height": "Boy",
+    "weight": "Kilo",
+    "health": "Sağlık durumu",
+    "religiosity": "Dini bağlılık",
+    "smoking": "Sigara",
+    "alcohol": "Alkol",
+    "alcoholConsumption": "Alkol kullanımı",
+    "skinColor": "Ten rengi",
+    "marriageReadiness": "Evliliğe hazırlık",
+    "relocation": "Başka bir yere taşınma planları",
+    "relocationPlans": "Taşınma ve ikamet planları",
+    "traits": "Kişilik özellikleri",
+    "interests": "Kişisel ilgi alanları",
+    "housing": "Konut durumu",
+    "income": "Aylık gelir",
+    "dowry": "Mehir",
+    "gold": "Altın",
+    "jobStability": "İş istikrarı",
+    "maxAge": "En yüksek yaş",
+    "minAge": "En düşük yaş",
+    "countries": "Ülkeler",
+    "nationalities": "Uyruklar",
+    "excludedNationalities": "Hariç tutulan uyruklar",
+    "marriageType": "Evlilik türü",
+    "familyPlans": "Aile planları",
+    "minHeight": "En kısa boy",
+    "maxHeight": "En uzun boy"
+  },
+  "units": {
+    "cm": "cm",
+    "kg": "kg"
+  },
+  "options": {
+    "maritalStatus": {
+      "single": "Bekâr",
+      "divorced": "Boşanmış",
+      "widowed": "Dul"
+    },
+    "education": {
+      "highSchool": "Lise",
+      "diploma": "Ön lisans",
+      "bachelor": "Lisans",
+      "master": "Yüksek lisans",
+      "doctorate": "Doktora"
+    },
+    "jobLevel": {
+      "student": "Öğrenci",
+      "employee": "Çalışan",
+      "manager": "Yönetici",
+      "businessOwner": "İşletme sahibi",
+      "unemployed": "Çalışmıyor"
+    },
+    "health": {
+      "healthy": "Sağlıklı",
+      "chronicIllness": "Kronik hastalık",
+      "disability": "Engellilik"
+    },
+    "religiosity": {
+      "veryCommitted": "Çok bağlı",
+      "committed": "Bağlı",
+      "moderate": "Orta düzeyde bağlı"
+    },
+    "frequency": {
+      "yes": "Evet",
+      "no": "Hayır",
+      "sometimes": "Bazen"
+    },
+    "skinColor": {
+      "fair": "Açık",
+      "wheatish": "Buğday",
+      "tan": "Esmer",
+      "dark": "Koyu"
+    },
+    "marriageReadiness": {
+      "immediately": "Hemen",
+      "withinSixMonths": "6 ay içinde",
+      "withinYear": "Bir yıl içinde",
+      "undecided": "Belirsiz"
+    },
+    "relocation": {
+      "willing": "Taşınmaya hazır",
+      "notWilling": "Hazır değil",
+      "depends": "Koşullara bağlı"
+    },
+    "traits": {
+      "calm": "Sakin",
+      "social": "Sosyal",
+      "ambitious": "Hırslı",
+      "cheerful": "Neşeli"
+    },
+    "interests": {
+      "reading": "Okuma",
+      "travel": "Seyahat",
+      "sports": "Spor",
+      "arts": "Sanat"
+    },
+    "housing": {
+      "owned": "Kendi evi",
+      "rented": "Kira",
+      "withFamily": "Aileyle"
+    },
+    "income": {
+      "under1000": "1.000 $ altı",
+      "from1000To3000": "1.000 $ – 3.000 $",
+      "from3000To6000": "3.000 $ – 6.000 $",
+      "over6000": "6.000 $ üzeri"
+    },
+    "dowry": {
+      "symbolic": "Sembolik",
+      "moderate": "Orta",
+      "negotiable": "Anlaşmaya göre"
+    },
+    "gold": {
+      "notRequired": "Şart değil",
+      "symbolicSet": "Sembolik takı seti",
+      "negotiable": "Anlaşmaya göre"
+    },
+    "jobStability": {
+      "stable": "İstikrarlı",
+      "unstable": "İstikrarsız",
+      "freelance": "Serbest çalışma"
+    },
+    "marriageType": {
+      "traditional": "Geleneksel evlilik",
+      "withResidence": "İkametli evlilik",
+      "remote": "Uzaktan evlilik"
+    },
+    "familyPlans": {
+      "wantsChildren": "Çocuk istiyor",
+      "noChildren": "Çocuk istemiyor",
+      "later": "Daha sonra"
+    }
+  }
+}

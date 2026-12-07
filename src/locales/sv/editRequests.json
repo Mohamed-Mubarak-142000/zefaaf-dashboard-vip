@@ -1,0 +1,72 @@
+{
+  "title": "Förfrågningar om ändrade uppgifter",
+  "empty": "Det finns inga förfrågningar i den här kategorin.",
+  "tabs": {
+    "label": "Förfrågningarnas status",
+    "pending": "Väntande",
+    "accepted": "Godkända",
+    "rejected": "Avvisade"
+  },
+  "kind": {
+    "profile": "Ändring av personuppgifter",
+    "identity_photos": "Ändring av ID-foton"
+  },
+  "status": {
+    "pending": "Granskas"
+  },
+  "columns": {
+    "name": "Namn",
+    "email": "E-post",
+    "kind": "Typ av förfrågan",
+    "createdAt": "Datum för förfrågan",
+    "status": "Status",
+    "actions": "Åtgärder"
+  },
+  "dialog": {
+    "title": "Detaljer om ändringsförfrågan",
+    "kindTitle": {
+      "profile": "Förfrågan om profiländring",
+      "identity_photos": "Förfrågan om ändring av ID-foton"
+    },
+    "info": {
+      "status": "Förfrågans status",
+      "createdAt": "Datum för förfrågan",
+      "decidedBy": "Beslutad av",
+      "decidedAt": "Beslutsdatum"
+    },
+    "changesTitle": "Ändringar",
+    "changes": {
+      "field": "Fält",
+      "previous": "Tidigare värde",
+      "next": "Nytt värde",
+      "actions": "Åtgärder"
+    },
+    "identityPhoto": "ID-foto",
+    "previousIdentityPhoto": "Tidigare ID-foto",
+    "newIdentityPhoto": "Nytt ID-foto",
+    "save": "Spara"
+  },
+  "fields": {
+    "age": "Ålder",
+    "job": "Yrke"
+  },
+  "decision": {
+    "accept": "Godkänn",
+    "reject": "Avvisa",
+    "accepted": "Godkänd",
+    "rejected": "Avvisad",
+    "acceptItem": "Godkänn {label}",
+    "rejectItem": "Avvisa {label}",
+    "undoItem": "Ångra beslut om {label}"
+  },
+  "rejectDialog": {
+    "title": "Avvisa ändringsförfrågan",
+    "description": "Förklara varför ändringen avvisades. Användaren meddelas om anledningen.",
+    "reasonLabel": "Anledning till avslag",
+    "reasonPlaceholder": "Skriv anledningen till avslaget här...",
+    "submit": "Skicka"
+  },
+  "toast": {
+    "saved": "Beslutet om ändringsförfrågan har sparats"
+  }
+}

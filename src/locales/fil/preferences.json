@@ -1,0 +1,140 @@
+{
+  "fields": {
+    "age": "Edad",
+    "maritalStatus": "Katayuang sibil",
+    "education": "Antas ng edukasyon",
+    "jobLevel": "Antas ng trabaho",
+    "height": "Taas",
+    "weight": "Timbang",
+    "health": "Kalagayan ng kalusugan",
+    "religiosity": "Pagiging relihiyoso",
+    "smoking": "Paninigarilyo",
+    "alcohol": "Alak",
+    "alcoholConsumption": "Pag-inom ng alak",
+    "skinColor": "Kulay ng balat",
+    "marriageReadiness": "Kahandaan sa pag-aasawa",
+    "relocation": "Planong lumipat sa ibang lugar",
+    "relocationPlans": "Mga plano sa paglipat at paninirahan",
+    "traits": "Mga katangian ng personalidad",
+    "interests": "Mga personal na interes",
+    "housing": "Katayuan ng tirahan",
+    "income": "Buwanang kita",
+    "dowry": "Mahr (dote)",
+    "gold": "Ginto",
+    "jobStability": "Katatagan ng trabaho",
+    "maxAge": "Pinakamataas na edad",
+    "minAge": "Pinakamababang edad",
+    "countries": "Mga bansa",
+    "nationalities": "Mga nasyonalidad",
+    "excludedNationalities": "Mga hindi isinamang nasyonalidad",
+    "marriageType": "Uri ng kasal",
+    "familyPlans": "Mga plano sa pamilya",
+    "minHeight": "Pinakamababang taas",
+    "maxHeight": "Pinakamataas na taas"
+  },
+  "units": {
+    "cm": "cm",
+    "kg": "kg"
+  },
+  "options": {
+    "maritalStatus": {
+      "single": "Walang asawa",
+      "divorced": "Diborsiyado",
+      "widowed": "Balo"
+    },
+    "education": {
+      "highSchool": "High school",
+      "diploma": "Diploma",
+      "bachelor": "Bachelor's degree",
+      "master": "Master's degree",
+      "doctorate": "Doktorado"
+    },
+    "jobLevel": {
+      "student": "Estudyante",
+      "employee": "Empleyado",
+      "manager": "Manager",
+      "businessOwner": "May-ari ng negosyo",
+      "unemployed": "Walang trabaho"
+    },
+    "health": {
+      "healthy": "Malusog",
+      "chronicIllness": "May malalang sakit",
+      "disability": "May kapansanan"
+    },
+    "religiosity": {
+      "veryCommitted": "Napakarelihiyoso",
+      "committed": "Relihiyoso",
+      "moderate": "Katamtaman"
+    },
+    "frequency": {
+      "yes": "Oo",
+      "no": "Hindi",
+      "sometimes": "Paminsan-minsan"
+    },
+    "skinColor": {
+      "fair": "Maputi",
+      "wheatish": "Kayumanggi-puti",
+      "tan": "Kayumanggi",
+      "dark": "Maitim"
+    },
+    "marriageReadiness": {
+      "immediately": "Agad",
+      "withinSixMonths": "Sa loob ng 6 na buwan",
+      "withinYear": "Sa loob ng isang taon",
+      "undecided": "Hindi pa tiyak"
+    },
+    "relocation": {
+      "willing": "Handang lumipat",
+      "notWilling": "Hindi handa",
+      "depends": "Depende sa sitwasyon"
+    },
+    "traits": {
+      "calm": "Kalmado",
+      "social": "Palakaibigan",
+      "ambitious": "Ambisyoso",
+      "cheerful": "Masayahin"
+    },
+    "interests": {
+      "reading": "Pagbabasa",
+      "travel": "Paglalakbay",
+      "sports": "Palakasan",
+      "arts": "Sining"
+    },
+    "housing": {
+      "owned": "Sariling bahay",
+      "rented": "Umuupa",
+      "withFamily": "Kasama ang pamilya"
+    },
+    "income": {
+      "under1000": "Mas mababa sa $1,000",
+      "from1000To3000": "$1,000 – $3,000",
+      "from3000To6000": "$3,000 – $6,000",
+      "over6000": "Higit sa $6,000"
+    },
+    "dowry": {
+      "symbolic": "Simboliko",
+      "moderate": "Katamtaman",
+      "negotiable": "Ayon sa kasunduan"
+    },
+    "gold": {
+      "notRequired": "Hindi kailangan",
+      "symbolicSet": "Simbolikong set ng alahas",
+      "negotiable": "Ayon sa kasunduan"
+    },
+    "jobStability": {
+      "stable": "Matatag",
+      "unstable": "Hindi matatag",
+      "freelance": "Freelance"
+    },
+    "marriageType": {
+      "traditional": "Tradisyonal na kasal",
+      "withResidence": "Kasal na may sama-samang paninirahan",
+      "remote": "Long-distance na kasal"
+    },
+    "familyPlans": {
+      "wantsChildren": "Gusto ng anak",
+      "noChildren": "Ayaw ng anak",
+      "later": "Sa ibang pagkakataon"
+    }
+  }
+}

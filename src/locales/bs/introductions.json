@@ -1,0 +1,39 @@
+{
+  "title": "Zahtjevi za upoznavanje",
+  "stats": {
+    "pending": {
+      "title": "Zahtjevi na čekanju",
+      "subtitle": "Svi zahtjevi na čekanju"
+    },
+    "accepted": {
+      "title": "Prihvaćeni zahtjevi",
+      "subtitle": "Svi prihvaćeni zahtjevi"
+    },
+    "rejected": {
+      "title": "Odbijeni zahtjevi",
+      "subtitle": "Svi odbijeni zahtjevi"
+    }
+  },
+  "filters": {
+    "status": "Status zahtjeva",
+    "source": "Vrsta zahtjeva",
+    "date": "Datum zahtjeva",
+    "allStatuses": "Svi statusi",
+    "allSources": "Sve"
+  },
+  "columns": {
+    "requester": "Podnosilac",
+    "candidate": "Kandidat",
+    "source": "Vrsta zahtjeva",
+    "createdAt": "Datum zahtjeva",
+    "status": "Status zahtjeva",
+    "actions": "Radnje"
+  },
+  "detailsSoon": "Detalji zahtjeva uskoro će biti dostupni",
+  "empty": {
+    "all": "Nema zahtjeva za upoznavanje.",
+    "pending": "Nema zahtjeva za upoznavanje na čekanju.",
+    "accepted": "Nema prihvaćenih zahtjeva za upoznavanje.",
+    "rejected": "Nema odbijenih zahtjeva za upoznavanje."
+  }
+}

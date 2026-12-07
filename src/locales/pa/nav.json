@@ -1,0 +1,25 @@
+{
+  "menu": "ਮੀਨੂ",
+  "expand": "ਮੀਨੂ ਫੈਲਾਓ",
+  "collapse": "ਮੀਨੂ ਸਮੇਟੋ",
+  "signOut": "ਸਾਈਨ ਆਊਟ",
+  "lockedHint": "ਤੁਹਾਡੀ ਪਛਾਣ ਦੀ ਤਸਦੀਕ ਤੋਂ ਬਾਅਦ ਉਪਲਬਧ ਹੋਵੇਗਾ",
+  "attention": "ਲੋੜੀਂਦਾ ਕਦਮ",
+  "support": {
+    "home": "ਮੁੱਖ ਪੰਨਾ",
+    "clients": "VIP ਕਲਾਇੰਟ",
+    "nominations": "ਬਕਾਇਆ ਨਾਮਜ਼ਦਗੀਆਂ",
+    "introductions": "ਜਾਣ-ਪਛਾਣ ਦੀਆਂ ਬੇਨਤੀਆਂ",
+    "editRequests": "ਜਾਣਕਾਰੀ ਸੋਧਣ ਦੀਆਂ ਬੇਨਤੀਆਂ"
+  },
+  "member": {
+    "home": "ਮੁੱਖ ਪੰਨਾ",
+    "profile": "ਪ੍ਰੋਫਾਈਲ",
+    "verification": "ਪਛਾਣ ਦੀ ਤਸਦੀਕ",
+    "nominations": "ਤੁਹਾਡੀਆਂ ਨਾਮਜ਼ਦਗੀਆਂ",
+    "requests": "ਬੇਨਤੀਆਂ",
+    "subscription": "ਸਬਸਕ੍ਰਿਪਸ਼ਨ",
+    "support": "ਸਹਾਇਤਾ ਨਾਲ ਸੰਪਰਕ ਕਰੋ",
+    "password": "ਪਾਸਵਰਡ ਬਦਲੋ"
+  }
+}

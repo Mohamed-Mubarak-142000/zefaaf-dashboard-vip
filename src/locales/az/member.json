@@ -1,0 +1,36 @@
+{
+  "comingSoon": {
+    "fallbackTitle": "Tezliklə",
+    "message": "Bu bölmə hazırlanır və tezliklə əlçatan olacaq."
+  },
+  "home": {
+    "welcome": "Yenidən xoş gəlmisiniz",
+    "intro": "Bu, əsas idarə panelinizdir. Hesabınızı və təkliflərinizi buradan izləyə bilərsiniz.",
+    "verify": {
+      "title": "Təkliflərinizə baxmazdan əvvəl son addım",
+      "body": "Komandamızın sizin üçün seçdiyi təkliflərə baxmaq üçün əvvəlcə şəxsiyyətinizi təsdiqləməlisiniz. Bu, sizin və platformanın bütün üzvlərinin təhlükəsizliyini qorumağa kömək edən sürətli və məxfi addımdır.",
+      "documentsMissing": "Şəxsiyyətiniz hələ təsdiqlənməyib. Komandamızın yoxlamaya başlaması üçün fotolarınızı indi göndərin.",
+      "action": "Şəxsiyyətinizi indi təsdiqləyin"
+    },
+    "tiles": {
+      "nominations": "Ümumi təkliflər",
+      "identity": "Şəxsiyyət təsdiqinin statusu",
+      "service": "Xidmət statusu",
+      "serviceNotStarted": "Hələ başlamayıb"
+    }
+  },
+  "subscription": {
+    "notStarted": {
+      "title": "Xidmətiniz hələ başlamayıb",
+      "body": "Xidmət müddətiniz (tam üç ay) dəstək komandası tərəfindən təsdiqlənmiş ilk təklifi aldığınız andan başlayır. Şəxsiyyətin təsdiqinə və ən yaxşı namizədlərin axtarışına sərf olunan vaxt xidmət müddətinizə daxil edilmir."
+    },
+    "serviceStatus": "Xidmət statusu: {status}"
+  },
+  "photoConsent": {
+    "question": "Profil fotonuzun kişi namizədlərə göstərilməsinə razısınızmı?",
+    "body": "Fotolu profillər namizədlərin daha çox etimadını və marağını qazanır, bu da qəbul olunma və cavab alma şansını artırır. Sizə uyğun olanı seçin.",
+    "accept": "Bəli, fotomun göstərilməsinə razıyam",
+    "decline": "Xeyr, fotomu gizlətməyə üstünlük verirəm",
+    "saved": "Seçiminiz yadda saxlanıldı"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Afventende nomineringer",
+  "stats": {
+    "clientsAwaiting": {
+      "title": "VIP-kunder, der afventer gennemgang",
+      "subtitle": "Alle servicens kunder"
+    },
+    "totalPending": {
+      "title": "Afventende kandidater i alt",
+      "subtitle": "Alle servicens kunder"
+    },
+    "averagePerClient": {
+      "title": "Gennemsnit pr. kunde",
+      "subtitle": "Alle servicens kunder"
+    }
+  },
+  "sort": {
+    "label": "Sortér efter",
+    "count": "Antal afventende kandidater",
+    "oldest": "Ældste afventende nominering",
+    "match": "Bedste match"
+  },
+  "empty": "Ingen afventende nomineringer.",
+  "card": {
+    "pendingCount": "{count, plural, one {{countLabel} afventende kandidat} other {{countLabel} afventende kandidater}}",
+    "oldestPending": "Ældste afventende nominering: {time}",
+    "bestMatch": "Bedste match: {match}",
+    "review": "Gennemgå nomineringer for {name}"
+  }
+}

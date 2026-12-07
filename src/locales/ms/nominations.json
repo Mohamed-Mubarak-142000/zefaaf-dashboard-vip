@@ -1,0 +1,30 @@
+{
+  "title": "Pencalonan belum disemak",
+  "stats": {
+    "clientsAwaiting": {
+      "title": "Pelanggan VIP menunggu semakan",
+      "subtitle": "Semua pelanggan perkhidmatan"
+    },
+    "totalPending": {
+      "title": "Jumlah calon belum disemak",
+      "subtitle": "Semua pelanggan perkhidmatan"
+    },
+    "averagePerClient": {
+      "title": "Purata setiap pelanggan",
+      "subtitle": "Semua pelanggan perkhidmatan"
+    }
+  },
+  "sort": {
+    "label": "Susun mengikut",
+    "count": "Bilangan calon belum disemak",
+    "oldest": "Pencalonan tertunda paling lama",
+    "match": "Padanan terbaik"
+  },
+  "empty": "Tiada pencalonan yang belum disemak.",
+  "card": {
+    "pendingCount": "{count, plural, other {{countLabel} calon menunggu}}",
+    "oldestPending": "Pencalonan tertunda paling lama: {time}",
+    "bestMatch": "Padanan terbaik: {match}",
+    "review": "Semak pencalonan untuk {name}"
+  }
+}

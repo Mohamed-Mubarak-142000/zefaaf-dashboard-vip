@@ -1,0 +1,151 @@
+{
+  "title": "የደንበኛ ዝርዝሮች",
+  "viewAsClient": "እንደ ደንበኛ መለያ እይ",
+  "notFound": "ይህ ደንበኛ ሊገኝ አልቻለም።",
+  "tabs": {
+    "profile": "መገለጫ እና ማንነት",
+    "preferences": "መረጃ እና ምርጫዎች",
+    "search": "የእጩዎች ፍለጋ",
+    "matches": "የተዛማጅነት ውጤቶች",
+    "sent": "የተላኩ ጥቆማዎች"
+  },
+  "header": {
+    "showPassword": "የይለፍ ቃል አሳይ",
+    "copyEmail": "ኢሜይል ቅዳ",
+    "emailCopied": "ኢሜይሉ ተቀድቷል",
+    "documents": {
+      "submitted": "ገብቷል",
+      "notSubmitted": "አልገባም"
+    }
+  },
+  "credentials": {
+    "title": "የመግቢያ መረጃ",
+    "email": "ኢሜይል",
+    "password": "የይለፍ ቃል"
+  },
+  "identity": {
+    "title": "የማንነት ማረጋገጫ",
+    "description": "ደንበኛው ፎቶዎቹን በWhatsApp ከላከ፣ በእርሱ ምትክ እዚህ መስቀል ይችላሉ — ከተሰቀሉ በኋላ ወዲያውኑ ማንነቱ እንደተረጋገጠ ይቆጠራል።",
+    "formats": "የሚደገፉ ቅርጸቶች፦ JPG፣ PNG እና WEBP፣ በአንድ ምስል እስከ {max} ሜባ።",
+    "submit": "ስቀል እና ማንነትን አረጋግጥ"
+  },
+  "profile": {
+    "title": "መገለጫ",
+    "sections": {
+      "contact": "የመገኛ መረጃ",
+      "location": "አካባቢ እና ጾታ",
+      "service": "የአገልግሎት ጊዜ"
+    },
+    "fields": {
+      "name": "ሙሉ ስም",
+      "email": "ኢሜይል",
+      "dialCode": "የመደወያ ኮድ",
+      "phone": "ስልክ",
+      "gender": "ጾታ",
+      "country": "አገር",
+      "nationality": "ዜግነት",
+      "governorate": "ክልል",
+      "serviceStartAt": "የአገልግሎት መጀመሪያ ቀን",
+      "serviceEndAt": "የአገልግሎት ማብቂያ ቀን"
+    },
+    "submit": "መገለጫ አስቀምጥ"
+  },
+  "preferences": {
+    "account": {
+      "title": "የመለያ ባለቤት መረጃ",
+      "description": "የVIP መለያ ባለቤቱን ራሱን ይገልጻል ({gender})።"
+    },
+    "partner": {
+      "title": "የትዳር አጋር ምርጫዎች",
+      "description": "የመለያው ባለቤት በሕይወት አጋሩ ላይ የሚፈልገው — ያንን ማጣሪያ ለመዝለል ማንኛውንም መስክ ባዶ ይተዉት።"
+    },
+    "submit": "መረጃ እና ምርጫዎችን አስቀምጥ"
+  },
+  "search": {
+    "title": "እጩዎችን ፈልግ",
+    "description": "ከላይ በተቀመጡት የአጋር ምርጫዎች መሠረት በመድረኩ ላይ አዳዲስ እጩዎችን ይፈልጉ። ከዚህ ቀደም የተገመገሙ እጩዎች ዳግም አይታዩም። ፍለጋው ከበስተጀርባ በ20 እጩዎች ቡድን ይካሄዳል — ሲጠናቀቅ ውጤቶቹ በራስ-ሰር ይታያሉ።",
+    "lastRunLabel": "የመጨረሻ ፍለጋ",
+    "lastRun": "የመጨረሻ ፍለጋ ({engine})",
+    "scanned": "{count, plural, one {{countLabel} እጩ ተፈትሿል} other {{countLabel} እጩዎች ተፈትሸዋል}}",
+    "found": "{count, plural, one {{countLabel} ተዛማጅ ተገኝቷል} other {{countLabel} ተዛማጆች ተገኝተዋል}}",
+    "engines": {
+      "ai": "AI",
+      "system": "የሥርዓቱ አልጎሪዝም"
+    },
+    "systemHint": "የAI አገልግሎቱ የማይገኝ ከሆነ (ለምሳሌ ያለ ኢንተርኔት በአካባቢ ሲሠሩ) የሥርዓቱን አልጎሪዝም ይጠቀሙ። ምንም ውጫዊ አገልግሎት ሳያስፈልገው የተቀመጡትን ምርጫዎች በቀጥታ ከመረጃ ቋቱ ጋር ያዛምዳል።",
+    "runAi": "በAI ፈልግ",
+    "runSystem": "በሥርዓቱ አልጎሪዝም ፈልግ",
+    "progress": {
+      "title": "በመፈለግ ላይ",
+      "doneTitle": "ፍለጋው ተጠናቋል",
+      "starting": "ፍለጋ በመጀመር ላይ",
+      "doneSummary": "{found, plural, one {ፍለጋው ተጠናቋል — {foundLabel} ተዛማጅ ተገኝቷል} other {ፍለጋው ተጠናቋል — {foundLabel} ተዛማጆች ተገኝተዋል}}",
+      "runningSummary": "{scanned, plural, one {{scannedLabel} እጩ ተፈትሿል} other {{scannedLabel} እጩዎች ተፈትሸዋል}} — {found, plural, one {{foundLabel} ተዛማጅ ተገኝቷል} other {{foundLabel} ተዛማጆች ተገኝተዋል}}",
+      "showResults": "ውጤቶችን እይ",
+      "stopAndShow": "ፍለጋውን አቁም እና የአሁኑን ውጤት እይ"
+    }
+  },
+  "matches": {
+    "title": "የተዛማጅነት ውጤቶች",
+    "summary": "{count, plural, one {{countLabel} እጩ፣ በተዛማጅነት ነጥብ የተደረደረ — በአንድ ገጽ ምርጥ 20።} other {{countLabel} እጩዎች፣ በተዛማጅነት ነጥብ የተደረደሩ — በአንድ ገጽ ምርጥ 20።}}",
+    "cannotSend": {
+      "title": "ለዚህ ደንበኛ የጥቆማ ኢሜይሎች ገና መላክ አይቻልም",
+      "description": "መላክ ከመፈቀዱ በፊት ደንበኛው ፎቶውን ለማሳየት መምረጡን በመጠባበቅ ላይ።"
+    },
+    "statusFilter": "በሁኔታ አጣራ",
+    "status": {
+      "all": "ሁሉም",
+      "pending": "በግምገማ ላይ",
+      "accepted": "ተቀባይነት አግኝቷል",
+      "rejected": "ውድቅ ተደርጓል"
+    },
+    "searchPlaceholder": "በእጩ ስም ይፈልጉ",
+    "source": "ምንጭ",
+    "allSources": "ሁሉም ምንጮች",
+    "submitSearch": "ፈልግ",
+    "selectAll": "ሁሉንም ምረጥ",
+    "bulk": {
+      "label": "የጅምላ እርምጃዎች",
+      "clear": "ምርጫውን አጽዳ",
+      "reject": "የተመረጡትን ውድቅ አድርግ ({count})",
+      "accept": "የተመረጡትን ተቀበል ({count})"
+    },
+    "empty": "በዚህ ምድብ ውስጥ የተዛማጅነት ውጤት የለም።",
+    "columns": {
+      "name": "ስም",
+      "score": "የተዛማጅነት ነጥብ",
+      "source": "የጥያቄ ዓይነት",
+      "date": "ቀን",
+      "status": "ሁኔታ",
+      "actions": "እርምጃዎች"
+    },
+    "selectRow": "{name}ን ምረጥ",
+    "viewProfile": "መገለጫ እይ",
+    "reject": "ውድቅ አድርግ",
+    "accept": "ተቀበል",
+    "profileDialog": {
+      "title": "የእጩ መገለጫ"
+    }
+  },
+  "sent": {
+    "columns": {
+      "candidateName": "የእጩ ስም",
+      "userType": "የተጠቃሚ ዓይነት",
+      "sentAt": "የተላከበት ቀን",
+      "method": "የመላኪያ ዘዴ",
+      "membership": "የአባልነት ዓይነት",
+      "role": "የተጠቃሚ ሚና",
+      "actions": "እርምጃዎች"
+    },
+    "method": {
+      "vipSearch": "የVIP ፍለጋ"
+    },
+    "membership": {
+      "vipMember": "የVIP አባል"
+    },
+    "role": {
+      "candidate": "እጩ"
+    },
+    "empty": "ለዚህ ደንበኛ እስካሁን ምንም ጥቆማ አልተላከም።"
+  }
+}

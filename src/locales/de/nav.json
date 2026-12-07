@@ -1,0 +1,25 @@
+{
+  "menu": "Menü",
+  "expand": "Menü ausklappen",
+  "collapse": "Menü einklappen",
+  "signOut": "Abmelden",
+  "lockedHint": "Verfügbar nach Verifizierung Ihrer Identität",
+  "attention": "Aktion erforderlich",
+  "support": {
+    "home": "Startseite",
+    "clients": "VIP-Kunden",
+    "nominations": "Offene Vorschläge",
+    "introductions": "Kennenlernanfragen",
+    "editRequests": "Änderungsanfragen"
+  },
+  "member": {
+    "home": "Startseite",
+    "profile": "Profil",
+    "verification": "Identitätsprüfung",
+    "nominations": "Ihre Vorschläge",
+    "requests": "Anfragen",
+    "subscription": "Abonnement",
+    "support": "Support kontaktieren",
+    "password": "Passwort ändern"
+  }
+}

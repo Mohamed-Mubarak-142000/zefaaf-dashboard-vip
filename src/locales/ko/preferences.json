@@ -1,0 +1,140 @@
+{
+  "fields": {
+    "age": "나이",
+    "maritalStatus": "혼인 여부",
+    "education": "학력",
+    "jobLevel": "직급",
+    "height": "키",
+    "weight": "몸무게",
+    "health": "건강 상태",
+    "religiosity": "신앙 정도",
+    "smoking": "흡연",
+    "alcohol": "음주",
+    "alcoholConsumption": "음주 여부",
+    "skinColor": "피부색",
+    "marriageReadiness": "결혼 준비 시기",
+    "relocation": "다른 지역 이주 계획",
+    "relocationPlans": "이주 및 거주 계획",
+    "traits": "성격",
+    "interests": "관심사",
+    "housing": "주거 형태",
+    "income": "월 소득",
+    "dowry": "마흐르(혼인 지참금)",
+    "gold": "금 예물",
+    "jobStability": "직업 안정성",
+    "maxAge": "최대 나이",
+    "minAge": "최소 나이",
+    "countries": "국가",
+    "nationalities": "국적",
+    "excludedNationalities": "제외 국적",
+    "marriageType": "결혼 형태",
+    "familyPlans": "가족 계획",
+    "minHeight": "최소 키",
+    "maxHeight": "최대 키"
+  },
+  "units": {
+    "cm": "cm",
+    "kg": "kg"
+  },
+  "options": {
+    "maritalStatus": {
+      "single": "미혼",
+      "divorced": "이혼",
+      "widowed": "사별"
+    },
+    "education": {
+      "highSchool": "고등학교",
+      "diploma": "전문학사",
+      "bachelor": "학사",
+      "master": "석사",
+      "doctorate": "박사"
+    },
+    "jobLevel": {
+      "student": "학생",
+      "employee": "직원",
+      "manager": "관리자",
+      "businessOwner": "사업주",
+      "unemployed": "무직"
+    },
+    "health": {
+      "healthy": "건강함",
+      "chronicIllness": "만성 질환",
+      "disability": "장애"
+    },
+    "religiosity": {
+      "veryCommitted": "매우 독실함",
+      "committed": "독실함",
+      "moderate": "보통"
+    },
+    "frequency": {
+      "yes": "예",
+      "no": "아니요",
+      "sometimes": "가끔"
+    },
+    "skinColor": {
+      "fair": "밝은 피부",
+      "wheatish": "밀빛 피부",
+      "tan": "구릿빛 피부",
+      "dark": "어두운 피부"
+    },
+    "marriageReadiness": {
+      "immediately": "즉시",
+      "withinSixMonths": "6개월 이내",
+      "withinYear": "1년 이내",
+      "undecided": "미정"
+    },
+    "relocation": {
+      "willing": "이주 가능",
+      "notWilling": "이주 불가",
+      "depends": "상황에 따라"
+    },
+    "traits": {
+      "calm": "차분함",
+      "social": "사교적",
+      "ambitious": "야심 있음",
+      "cheerful": "명랑함"
+    },
+    "interests": {
+      "reading": "독서",
+      "travel": "여행",
+      "sports": "스포츠",
+      "arts": "예술"
+    },
+    "housing": {
+      "owned": "자가",
+      "rented": "임대",
+      "withFamily": "가족과 거주"
+    },
+    "income": {
+      "under1000": "1000$ 미만",
+      "from1000To3000": "1000$ - 3000$",
+      "from3000To6000": "3000$ - 6000$",
+      "over6000": "6000$ 초과"
+    },
+    "dowry": {
+      "symbolic": "상징적",
+      "moderate": "보통",
+      "negotiable": "협의에 따름"
+    },
+    "gold": {
+      "notRequired": "필요 없음",
+      "symbolicSet": "상징적 예물",
+      "negotiable": "협의에 따름"
+    },
+    "jobStability": {
+      "stable": "안정적",
+      "unstable": "불안정",
+      "freelance": "프리랜서"
+    },
+    "marriageType": {
+      "traditional": "전통 결혼",
+      "withResidence": "함께 거주하는 결혼",
+      "remote": "원거리 결혼"
+    },
+    "familyPlans": {
+      "wantsChildren": "자녀 원함",
+      "noChildren": "원하지 않음",
+      "later": "나중에"
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "list": {
+    "title": "የVIP ደንበኞች",
+    "stats": {
+      "total": {
+        "title": "ጠቅላላ የVIP ደንበኞች",
+        "subtitle": "ሁሉም የአገልግሎቱ ደንበኞች"
+      },
+      "active": {
+        "title": "ንቁ አገልግሎት",
+        "subtitle": "በሂደት ላይ ያሉ ጥያቄዎች"
+      },
+      "pendingIdentity": {
+        "title": "የማንነት ማረጋገጫ በመጠባበቅ ላይ",
+        "subtitle": "ማረጋገጫው አልተጠናቀቀም"
+      },
+      "searching": {
+        "title": "ፍለጋ በሂደት ላይ",
+        "subtitle": "በመፈለግ ላይ"
+      }
+    },
+    "filters": {
+      "identity": {
+        "label": "የማንነት ሁኔታ",
+        "options": {
+          "all": "ሁሉም ሁኔታዎች",
+          "verified": "ተረጋግጧል",
+          "in_review": "በግምገማ ላይ",
+          "unverified": "አልተረጋገጠም"
+        }
+      },
+      "service": {
+        "label": "የአገልግሎት ሁኔታ",
+        "options": {
+          "all": "ሁሉም ሁኔታዎች",
+          "active": "ንቁ",
+          "awaiting_nomination": "ጥቆማ በመጠባበቅ ላይ",
+          "not_started": "ገና አልተጀመረም"
+        }
+      },
+      "range": {
+        "label": "የቅርብ ጊዜ"
+      }
+    },
+    "addClient": "ደንበኛ በእጅ ያክሉ",
+    "columns": {
+      "name": "የተጠቃሚ ስም",
+      "contact": "አድራሻ",
+      "country": "አገር",
+      "identity": "ማንነት",
+      "service": "አገልግሎት",
+      "createdAt": "የተፈጠረበት ቀን",
+      "actions": "እርምጃዎች"
+    },
+    "empty": {
+      "noResults": "ለ\"{query}\" ምንም ውጤት የለም።",
+      "noClients": "እስካሁን ምንም ደንበኛ የለም።"
+    }
+  },
+  "search": {
+    "placeholder": "ደንበኞችን እዚህ ይፈልጉ"
+  },
+  "addDialog": {
+    "title": "የVIP ደንበኛ በእጅ ያክሉ",
+    "notice": "ከዚህ ቀደም በWhatsApp የተገናኘና ለአገልግሎቱ አስቀድሞ የከፈለ ደንበኛን ለመጨመር — የአካባቢ ወኪል ኮድ አያስፈልግም። መለያ ይፈጠርለታል፣ የመግቢያ መረጃውም ወደ ኢሜይሉ ይላካል።",
+    "fields": {
+      "name": {
+        "label": "ሙሉ ስም",
+        "placeholder": "ሙሉ ስም ያስገቡ"
+      },
+      "email": {
+        "label": "ኢሜይል",
+        "placeholder": "የኢሜይል አድራሻ ያስገቡ"
+      },
+      "dialCode": {
+        "label": "የመደወያ ኮድ"
+      },
+      "phone": {
+        "label": "ስልክ",
+        "placeholder": "ስልክ ቁጥር ያስገቡ"
+      },
+      "gender": {
+        "label": "ጾታ"
+      },
+      "country": {
+        "label": "አገር"
+      },
+      "nationality": {
+        "label": "ዜግነት"
+      },
+      "serviceStartAt": {
+        "label": "የአገልግሎት መጀመሪያ ቀን",
+        "hint": "በWhatsApp በኩል ክፍያ የተፈጸመበት ትክክለኛ ቀን — አገልግሎቱ ከዚህ ቀን ጀምሮ ለሦስት ወራት ይቆያል።",
+        "placeholder": "የአገልግሎት መጀመሪያ ቀን ያስገቡ"
+      }
+    },
+    "submit": "መለያ ፍጠር እና የመግቢያ መረጃ ላክ"
+  },
+  "toasts": {
+    "clientCreated": "መለያው ተፈጥሯል፣ የመግቢያ መረጃውም ተልኳል",
+    "profileSaved": "መገለጫው ተቀምጧል",
+    "documentsUploaded": "ፎቶዎቹ ተሰቅለዋል፣ ማንነቱም ተረጋግጧል",
+    "preferencesSaved": "መረጃዎቹና ምርጫዎቹ ተቀምጠዋል",
+    "matchesReviewed": "{count, plural, =1 {እጩው} one {{countLabel} እጩ} other {{countLabel} እጩዎች}} {decision, select, accepted {ተቀባይነት አግኝተዋል} other {ውድቅ ተደርገዋል}}"
+  }
+}

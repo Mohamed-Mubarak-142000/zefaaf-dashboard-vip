@@ -1,0 +1,140 @@
+{
+  "fields": {
+    "age": "年齢",
+    "maritalStatus": "婚姻状況",
+    "education": "学歴",
+    "jobLevel": "職位",
+    "height": "身長",
+    "weight": "体重",
+    "health": "健康状態",
+    "religiosity": "信仰の度合い",
+    "smoking": "喫煙",
+    "alcohol": "飲酒",
+    "alcoholConsumption": "飲酒の有無",
+    "skinColor": "肌の色",
+    "marriageReadiness": "結婚の時期",
+    "relocation": "他の場所への移住予定",
+    "relocationPlans": "移住・居住の予定",
+    "traits": "性格",
+    "interests": "趣味・関心",
+    "housing": "住居状況",
+    "income": "月収",
+    "dowry": "マハル（婚資）",
+    "gold": "金の装飾品",
+    "jobStability": "雇用の安定性",
+    "maxAge": "年齢の上限",
+    "minAge": "年齢の下限",
+    "countries": "国",
+    "nationalities": "国籍",
+    "excludedNationalities": "除外する国籍",
+    "marriageType": "結婚の形態",
+    "familyPlans": "家族計画",
+    "minHeight": "身長の下限",
+    "maxHeight": "身長の上限"
+  },
+  "units": {
+    "cm": "cm",
+    "kg": "kg"
+  },
+  "options": {
+    "maritalStatus": {
+      "single": "未婚",
+      "divorced": "離婚歴あり",
+      "widowed": "死別"
+    },
+    "education": {
+      "highSchool": "高校",
+      "diploma": "専門学校・短大",
+      "bachelor": "学士",
+      "master": "修士",
+      "doctorate": "博士"
+    },
+    "jobLevel": {
+      "student": "学生",
+      "employee": "会社員",
+      "manager": "管理職",
+      "businessOwner": "経営者",
+      "unemployed": "無職"
+    },
+    "health": {
+      "healthy": "健康",
+      "chronicIllness": "慢性疾患",
+      "disability": "障がい"
+    },
+    "religiosity": {
+      "veryCommitted": "非常に熱心",
+      "committed": "熱心",
+      "moderate": "普通"
+    },
+    "frequency": {
+      "yes": "はい",
+      "no": "いいえ",
+      "sometimes": "時々"
+    },
+    "skinColor": {
+      "fair": "色白",
+      "wheatish": "小麦色",
+      "tan": "褐色",
+      "dark": "濃い色"
+    },
+    "marriageReadiness": {
+      "immediately": "すぐに",
+      "withinSixMonths": "6 か月以内",
+      "withinYear": "1 年以内",
+      "undecided": "未定"
+    },
+    "relocation": {
+      "willing": "移住可能",
+      "notWilling": "移住不可",
+      "depends": "状況による"
+    },
+    "traits": {
+      "calm": "穏やか",
+      "social": "社交的",
+      "ambitious": "向上心がある",
+      "cheerful": "明るい"
+    },
+    "interests": {
+      "reading": "読書",
+      "travel": "旅行",
+      "sports": "スポーツ",
+      "arts": "芸術"
+    },
+    "housing": {
+      "owned": "持ち家",
+      "rented": "賃貸",
+      "withFamily": "家族と同居"
+    },
+    "income": {
+      "under1000": "1000$ 未満",
+      "from1000To3000": "1000$ - 3000$",
+      "from3000To6000": "3000$ - 6000$",
+      "over6000": "6000$ 超"
+    },
+    "dowry": {
+      "symbolic": "形式的",
+      "moderate": "標準的",
+      "negotiable": "相談による"
+    },
+    "gold": {
+      "notRequired": "不要",
+      "symbolicSet": "形式的な宝飾品",
+      "negotiable": "相談による"
+    },
+    "jobStability": {
+      "stable": "安定",
+      "unstable": "不安定",
+      "freelance": "フリーランス"
+    },
+    "marriageType": {
+      "traditional": "伝統的な結婚",
+      "withResidence": "同居する結婚",
+      "remote": "遠距離の結婚"
+    },
+    "familyPlans": {
+      "wantsChildren": "子どもを希望",
+      "noChildren": "希望しない",
+      "later": "将来的に"
+    }
+  }
+}

@@ -1,6 +1,7 @@
 import { ArrowReloadHorizontalIcon, ImageAdd02Icon } from '@hugeicons/core-free-icons'
 import { useId, useRef } from 'react'
 import { toast } from 'sonner'
+import { useTranslations } from 'use-intl'
 
 import { cn } from '@/shared/lib/cn'
 
@@ -20,17 +21,18 @@ interface ImageUploadSlotProps {
 
 /** Dashed drop-zone that becomes an image preview with a "replace" badge once filled. */
 export function ImageUploadSlot({ label, src, onSelect, disabled, className }: ImageUploadSlotProps) {
+  const t = useTranslations('common')
   const inputId = useId()
   const inputRef = useRef<HTMLInputElement>(null)
 
   const handleFile = (file: File | undefined) => {
     if (!file) return
     if (!ACCEPTED_IMAGE_TYPES.includes(file.type)) {
-      toast.error('الصيغة غير مدعومة. استخدم JPG أو PNG أو WEBP.')
+      toast.error(t('upload.unsupportedType'))
       return
     }
     if (file.size > MAX_IMAGE_BYTES) {
-      toast.error('حجم الصورة يتجاوز 5 ميجابايت.')
+      toast.error(t('upload.tooLarge', { max: MAX_IMAGE_BYTES / 1024 / 1024 }))
       return
     }
     onSelect(file)
@@ -71,7 +73,7 @@ export function ImageUploadSlot({ label, src, onSelect, disabled, className }: I
       {src ? (
         <label
           htmlFor={inputId}
-          aria-label={`استبدال ${label}`}
+          aria-label={t('actions.replaceItem', { label })}
           className="absolute end-2 top-2 z-10 flex size-8 cursor-pointer items-center justify-center rounded-full bg-brand-soft text-brand"
         >
           <Icon icon={ArrowReloadHorizontalIcon} size={20} />
@@ -79,7 +81,7 @@ export function ImageUploadSlot({ label, src, onSelect, disabled, className }: I
       ) : (
         <label
           htmlFor={inputId}
-          aria-label={`رفع ${label}`}
+          aria-label={t('actions.uploadItem', { label })}
           className="flex cursor-pointer items-center justify-center rounded-lg bg-brand-soft p-2 text-brand transition-colors hover:bg-brand-muted"
         >
           <Icon icon={ImageAdd02Icon} size={24} />

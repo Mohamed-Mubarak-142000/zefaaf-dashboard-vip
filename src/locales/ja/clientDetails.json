@@ -1,0 +1,151 @@
+{
+  "title": "クライアント詳細",
+  "viewAsClient": "クライアントアカウントとして表示",
+  "notFound": "このクライアントが見つかりません。",
+  "tabs": {
+    "profile": "プロフィールと本人確認",
+    "preferences": "情報と希望条件",
+    "search": "候補者検索",
+    "matches": "マッチング結果",
+    "sent": "送信済みの推薦"
+  },
+  "header": {
+    "showPassword": "パスワードを表示",
+    "copyEmail": "メールアドレスをコピー",
+    "emailCopied": "メールアドレスをコピーしました",
+    "documents": {
+      "submitted": "提出済み",
+      "notSubmitted": "未提出"
+    }
+  },
+  "credentials": {
+    "title": "ログイン情報",
+    "email": "メールアドレス",
+    "password": "パスワード"
+  },
+  "identity": {
+    "title": "本人確認",
+    "description": "クライアントが WhatsApp で写真を送ってきた場合は、代わりにここでアップロードできます。アップロード後すぐに本人確認済みとなります。",
+    "formats": "対応形式：JPG、PNG、WEBP（1 枚あたり最大 {max} MB）。",
+    "submit": "アップロードして本人確認"
+  },
+  "profile": {
+    "title": "プロフィール",
+    "sections": {
+      "contact": "連絡先",
+      "location": "所在地と性別",
+      "service": "サービス期間"
+    },
+    "fields": {
+      "name": "氏名",
+      "email": "メールアドレス",
+      "dialCode": "国番号",
+      "phone": "電話番号",
+      "gender": "性別",
+      "country": "国",
+      "nationality": "国籍",
+      "governorate": "県・州",
+      "serviceStartAt": "サービス開始日",
+      "serviceEndAt": "サービス終了日"
+    },
+    "submit": "プロフィールを保存"
+  },
+  "preferences": {
+    "account": {
+      "title": "アカウント所有者の情報",
+      "description": "VIP アカウント本人についての情報です（{gender}）。"
+    },
+    "partner": {
+      "title": "パートナーの希望条件",
+      "description": "アカウント所有者が人生のパートナーに求める条件です。空欄の項目はフィルターから除外されます。"
+    },
+    "submit": "情報と希望条件を保存"
+  },
+  "search": {
+    "title": "候補者を検索",
+    "description": "上で保存したパートナーの希望条件に基づき、プラットフォーム内で新しい候補者を検索します。確認済みの候補者は再表示されません。検索はバックグラウンドで 20 人ずつ実行され、完了すると結果が自動的に表示されます。",
+    "lastRunLabel": "前回の検索",
+    "lastRun": "前回の検索（{engine}）",
+    "scanned": "{count, plural, other {{countLabel} 人の候補者をスキャン}}",
+    "found": "{count, plural, other {{countLabel} 件のマッチを検出}}",
+    "engines": {
+      "ai": "AI",
+      "system": "システムアルゴリズム"
+    },
+    "systemHint": "AI サービスに接続できない場合（例：インターネットのないローカル環境）は、システムアルゴリズムを使用してください。外部サービスを使わず、保存済みの希望条件をデータベースと直接照合します。",
+    "runAi": "AI で検索",
+    "runSystem": "システムアルゴリズムで検索",
+    "progress": {
+      "title": "検索中",
+      "doneTitle": "検索完了",
+      "starting": "検索を開始しています",
+      "doneSummary": "{found, plural, other {検索完了 — {foundLabel} 件のマッチを検出}}",
+      "runningSummary": "{scanned, plural, other {{scannedLabel} 人の候補者をスキャン}} — {found, plural, other {{foundLabel} 件のマッチを検出}}",
+      "showResults": "結果を表示",
+      "stopAndShow": "検索を停止して現在の結果を表示"
+    }
+  },
+  "matches": {
+    "title": "マッチング結果",
+    "summary": "{count, plural, other {{countLabel} 人の候補者（マッチ度順、1 ページあたり上位 20 人）}}",
+    "cannotSend": {
+      "title": "このクライアントにはまだ推薦メールを送信できません",
+      "description": "送信を有効にするには、クライアントが写真の表示設定を選択する必要があります。"
+    },
+    "statusFilter": "ステータスで絞り込み",
+    "status": {
+      "all": "すべて",
+      "pending": "審査中",
+      "accepted": "承認済み",
+      "rejected": "却下済み"
+    },
+    "searchPlaceholder": "候補者名で検索",
+    "source": "ソース",
+    "allSources": "すべてのソース",
+    "submitSearch": "検索",
+    "selectAll": "すべて選択",
+    "bulk": {
+      "label": "一括操作",
+      "clear": "選択を解除",
+      "reject": "選択項目を却下（{count}）",
+      "accept": "選択項目を承認（{count}）"
+    },
+    "empty": "このカテゴリにマッチング結果はありません。",
+    "columns": {
+      "name": "氏名",
+      "score": "マッチ度",
+      "source": "リクエスト種別",
+      "date": "日付",
+      "status": "ステータス",
+      "actions": "操作"
+    },
+    "selectRow": "{name}を選択",
+    "viewProfile": "プロフィールを表示",
+    "reject": "却下",
+    "accept": "承認",
+    "profileDialog": {
+      "title": "候補者のプロフィール"
+    }
+  },
+  "sent": {
+    "columns": {
+      "candidateName": "候補者名",
+      "userType": "ユーザー種別",
+      "sentAt": "送信日",
+      "method": "送信方法",
+      "membership": "会員種別",
+      "role": "ユーザーの立場",
+      "actions": "操作"
+    },
+    "method": {
+      "vipSearch": "VIP 検索"
+    },
+    "membership": {
+      "vipMember": "VIP 会員"
+    },
+    "role": {
+      "candidate": "候補者"
+    },
+    "empty": "このクライアントにはまだ推薦が送信されていません。"
+  }
+}

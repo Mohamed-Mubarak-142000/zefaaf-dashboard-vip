@@ -1,0 +1,30 @@
+{
+  "title": "Prijedlozi na čekanju",
+  "stats": {
+    "clientsAwaiting": {
+      "title": "VIP klijenti koji čekaju pregled",
+      "subtitle": "Svi klijenti usluge"
+    },
+    "totalPending": {
+      "title": "Ukupno kandidata na čekanju",
+      "subtitle": "Svi klijenti usluge"
+    },
+    "averagePerClient": {
+      "title": "Prosjek po klijentu",
+      "subtitle": "Svi klijenti usluge"
+    }
+  },
+  "sort": {
+    "label": "Sortiraj po",
+    "count": "Broj kandidata na čekanju",
+    "oldest": "Najstariji prijedlog na čekanju",
+    "match": "Najbolje podudaranje"
+  },
+  "empty": "Nema prijedloga na čekanju.",
+  "card": {
+    "pendingCount": "{count, plural, one {{countLabel} kandidat na čekanju} few {{countLabel} kandidata na čekanju} other {{countLabel} kandidata na čekanju}}",
+    "oldestPending": "Najstariji prijedlog na čekanju: {time}",
+    "bestMatch": "Najbolje podudaranje: {match}",
+    "review": "Pregledaj prijedloge za {name}"
+  }
+}

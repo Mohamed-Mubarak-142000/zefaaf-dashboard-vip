@@ -11,7 +11,10 @@ import type { ReactNode } from 'react'
 
 import { cn } from '@/shared/lib/cn'
 
-import { Spinner } from '../spinner'
+import { Skeleton } from '../skeleton'
+
+/** Varying bar widths so placeholder rows read like real data, not a grid. */
+const skeletonWidths = ['w-3/4', 'w-1/2', 'w-2/3', 'w-5/6', 'w-2/5']
 
 /** Core-only table: selection and pagination are owned by the feature (URL / server state). */
 export const tableFeatureSet = tableFeatures({})
@@ -42,6 +45,8 @@ interface DataTableProps<T extends RowData> {
   data: readonly T[]
   getRowId?: (row: T) => string
   isLoading?: boolean
+  /** Placeholder rows shown while loading (match the page size to avoid layout shift). */
+  skeletonRows?: number
   /** Highlights a row (e.g. selected match results). */
   isRowHighlighted?: (row: T) => boolean
   empty?: ReactNode
@@ -54,6 +59,7 @@ export function DataTable<T extends RowData>({
   data,
   getRowId,
   isLoading,
+  skeletonRows = 5,
   isRowHighlighted,
   empty,
   footer,
@@ -67,12 +73,12 @@ export function DataTable<T extends RowData>({
   })
 
   const rows = table.getRowModel().rows
-  const columnCount = columns.length
+  const leafColumns = table.getAllLeafColumns()
 
   return (
     <div className={cn('overflow-hidden rounded-lg border border-line-table bg-surface', className)}>
       <div className="overflow-x-auto">
-        <table className="w-full border-collapse text-start">
+        <table aria-busy={isLoading || undefined} className="w-full border-collapse text-start">
           <thead>
             {table.getHeaderGroups().map((group) => (
               <tr key={group.id}>
@@ -92,34 +98,50 @@ export function DataTable<T extends RowData>({
             ))}
           </thead>
           <tbody>
-            {isLoading ? (
-              <tr>
-                <td colSpan={columnCount} className="h-40 text-center text-brand">
-                  <Spinner />
-                </td>
-              </tr>
-            ) : rows.length === 0 ? null : (
-              rows.map((row) => {
-                const highlighted = isRowHighlighted?.(row.original) ?? false
-                return (
-                  <tr key={row.id} data-highlighted={highlighted || undefined} className="group">
-                    {row.getAllCells().map((cell) => (
-                      // Cell content is rendered by the column definition; a plain <td> is not a control.
-                      // oxlint-disable-next-line jsx-a11y/control-has-associated-label
+            {isLoading
+              ? Array.from({ length: skeletonRows }, (_, rowIndex) => (
+                  <tr key={`skeleton-${rowIndex}`}>
+                    {leafColumns.map((column, columnIndex) => (
                       <td
-                        key={cell.id}
+                        key={column.id}
+                        aria-hidden
                         className={cn(
-                          'h-[50px] border-s border-b border-line-table px-4 py-2 text-body text-ink-strong group-data-highlighted:bg-brand-soft first:border-s-0',
-                          cell.column.columnDef.meta?.cellClassName,
+                          'h-[50px] border-s border-b border-line-table px-4 py-2 first:border-s-0',
+                          column.columnDef.meta?.cellClassName,
                         )}
                       >
-                        <table.FlexRender cell={cell} />
+                        <Skeleton
+                          className={cn(
+                            'h-3.5',
+                            skeletonWidths[(rowIndex + columnIndex) % skeletonWidths.length],
+                          )}
+                        />
                       </td>
                     ))}
                   </tr>
-                )
-              })
-            )}
+                ))
+              : rows.length === 0
+                ? null
+                : rows.map((row) => {
+                    const highlighted = isRowHighlighted?.(row.original) ?? false
+                    return (
+                      <tr key={row.id} data-highlighted={highlighted || undefined} className="group">
+                        {row.getAllCells().map((cell) => (
+                          // Cell content is rendered by the column definition; a plain <td> is not a control.
+                          // oxlint-disable-next-line jsx-a11y/control-has-associated-label
+                          <td
+                            key={cell.id}
+                            className={cn(
+                              'h-[50px] border-s border-b border-line-table px-4 py-2 text-body text-ink-strong group-data-highlighted:bg-brand-soft first:border-s-0',
+                              cell.column.columnDef.meta?.cellClassName,
+                            )}
+                          >
+                            <table.FlexRender cell={cell} />
+                          </td>
+                        ))}
+                      </tr>
+                    )
+                  })}
           </tbody>
         </table>
       </div>

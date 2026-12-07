@@ -1,0 +1,140 @@
+{
+  "fields": {
+    "age": "Umri",
+    "maritalStatus": "Hali ya ndoa",
+    "education": "Kiwango cha elimu",
+    "jobLevel": "Kiwango cha kazi",
+    "height": "Urefu",
+    "weight": "Uzito",
+    "health": "Hali ya afya",
+    "religiosity": "Kujitolea kidini",
+    "smoking": "Uvutaji sigara",
+    "alcohol": "Pombe",
+    "alcoholConsumption": "Unywaji pombe",
+    "skinColor": "Rangi ya ngozi",
+    "marriageReadiness": "Utayari wa kuoa/kuolewa",
+    "relocation": "Mipango ya kuhamia mahali pengine",
+    "relocationPlans": "Mipango ya kuhama na makazi",
+    "traits": "Sifa za utu",
+    "interests": "Mambo yanayokuvutia",
+    "housing": "Hali ya makazi",
+    "income": "Kipato cha mwezi",
+    "dowry": "Mahari",
+    "gold": "Dhahabu",
+    "jobStability": "Uthabiti wa kazi",
+    "maxAge": "Umri wa juu",
+    "minAge": "Umri wa chini",
+    "countries": "Nchi",
+    "nationalities": "Uraia",
+    "excludedNationalities": "Uraia uliotengwa",
+    "marriageType": "Aina ya ndoa",
+    "familyPlans": "Mipango ya familia",
+    "minHeight": "Urefu wa chini",
+    "maxHeight": "Urefu wa juu"
+  },
+  "units": {
+    "cm": "sm",
+    "kg": "kg"
+  },
+  "options": {
+    "maritalStatus": {
+      "single": "Hajaoa / Hajaolewa",
+      "divorced": "Ametalikiwa",
+      "widowed": "Mjane / Mgane"
+    },
+    "education": {
+      "highSchool": "Sekondari",
+      "diploma": "Stashahada",
+      "bachelor": "Shahada ya kwanza",
+      "master": "Shahada ya uzamili",
+      "doctorate": "Shahada ya uzamivu"
+    },
+    "jobLevel": {
+      "student": "Mwanafunzi",
+      "employee": "Mfanyakazi",
+      "manager": "Meneja",
+      "businessOwner": "Mmiliki wa biashara",
+      "unemployed": "Hana kazi"
+    },
+    "health": {
+      "healthy": "Mzima",
+      "chronicIllness": "Ugonjwa sugu",
+      "disability": "Ulemavu"
+    },
+    "religiosity": {
+      "veryCommitted": "Mshika dini sana",
+      "committed": "Mshika dini",
+      "moderate": "Wa wastani"
+    },
+    "frequency": {
+      "yes": "Ndiyo",
+      "no": "Hapana",
+      "sometimes": "Wakati mwingine"
+    },
+    "skinColor": {
+      "fair": "Mweupe",
+      "wheatish": "Maji ya kunde",
+      "tan": "Mwekundu",
+      "dark": "Mweusi"
+    },
+    "marriageReadiness": {
+      "immediately": "Mara moja",
+      "withinSixMonths": "Ndani ya miezi 6",
+      "withinYear": "Ndani ya mwaka mmoja",
+      "undecided": "Bado hajaamua"
+    },
+    "relocation": {
+      "willing": "Yuko tayari kuhama",
+      "notWilling": "Hayuko tayari",
+      "depends": "Inategemea hali"
+    },
+    "traits": {
+      "calm": "Mtulivu",
+      "social": "Mchangamfu",
+      "ambitious": "Mwenye malengo",
+      "cheerful": "Mcheshi"
+    },
+    "interests": {
+      "reading": "Kusoma",
+      "travel": "Kusafiri",
+      "sports": "Michezo",
+      "arts": "Sanaa"
+    },
+    "housing": {
+      "owned": "Nyumba yake",
+      "rented": "Kupanga",
+      "withFamily": "Pamoja na familia"
+    },
+    "income": {
+      "under1000": "Chini ya $1,000",
+      "from1000To3000": "$1,000 – $3,000",
+      "from3000To6000": "$3,000 – $6,000",
+      "over6000": "Zaidi ya $6,000"
+    },
+    "dowry": {
+      "symbolic": "Ya kiishara",
+      "moderate": "Ya wastani",
+      "negotiable": "Kwa makubaliano"
+    },
+    "gold": {
+      "notRequired": "Haihitajiki",
+      "symbolicSet": "Seti ya vito ya kiishara",
+      "negotiable": "Kwa makubaliano"
+    },
+    "jobStability": {
+      "stable": "Imara",
+      "unstable": "Si imara",
+      "freelance": "Kazi huria"
+    },
+    "marriageType": {
+      "traditional": "Ndoa ya kawaida",
+      "withResidence": "Ndoa ya kuishi pamoja",
+      "remote": "Ndoa ya mbali"
+    },
+    "familyPlans": {
+      "wantsChildren": "Anataka watoto",
+      "noChildren": "Hataki watoto",
+      "later": "Baadaye"
+    }
+  }
+}

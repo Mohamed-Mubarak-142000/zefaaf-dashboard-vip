@@ -1,0 +1,30 @@
+{
+  "title": "Mapendekezo yanayosubiri",
+  "stats": {
+    "clientsAwaiting": {
+      "title": "Wateja wa VIP wanaosubiri ukaguzi",
+      "subtitle": "Wateja wote wa huduma"
+    },
+    "totalPending": {
+      "title": "Jumla ya wagombea wanaosubiri",
+      "subtitle": "Wateja wote wa huduma"
+    },
+    "averagePerClient": {
+      "title": "Wastani kwa kila mteja",
+      "subtitle": "Wateja wote wa huduma"
+    }
+  },
+  "sort": {
+    "label": "Panga kwa",
+    "count": "Idadi ya wagombea wanaosubiri",
+    "oldest": "Pendekezo la zamani zaidi linalosubiri",
+    "match": "Ulinganifu bora"
+  },
+  "empty": "Hakuna mapendekezo yanayosubiri.",
+  "card": {
+    "pendingCount": "{count, plural, one {Mgombea {countLabel} anasubiri} other {Wagombea {countLabel} wanasubiri}}",
+    "oldestPending": "Pendekezo la zamani zaidi linalosubiri: {time}",
+    "bestMatch": "Ulinganifu bora: {match}",
+    "review": "Kagua mapendekezo ya {name}"
+  }
+}

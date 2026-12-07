@@ -1,0 +1,35 @@
+{
+  "title": "صفحهٔ اصلی",
+  "stats": {
+    "totalVip": {
+      "title": "کل مشتریان VIP",
+      "subtitle": "همهٔ مشتریان خدمت"
+    },
+    "activeService": {
+      "title": "خدمت فعال",
+      "subtitle": "درخواست‌های در حال پیگیری"
+    },
+    "pendingIdentity": {
+      "title": "در انتظار احراز هویت",
+      "subtitle": "احراز ناقص"
+    },
+    "pendingNominations": {
+      "title": "پیشنهادهای در انتظار",
+      "subtitle": "در انتظار بررسی"
+    },
+    "pendingIntroductions": {
+      "title": "درخواست‌های آشنایی در انتظار",
+      "subtitle": "در انتظار پاسخ"
+    }
+  },
+  "awaitingReview": {
+    "title": "مشتریان در انتظار بررسی پیشنهادها",
+    "bestMatch": "بهترین تطابق: {match}",
+    "empty": "هیچ مشتری در انتظار بررسی نیست."
+  },
+  "pendingIntroductions": {
+    "title": "درخواست‌های آشنایی در انتظار بررسی",
+    "meta": "{candidate} · {time}",
+    "empty": "هیچ درخواست آشنایی در انتظاری وجود ندارد."
+  }
+}

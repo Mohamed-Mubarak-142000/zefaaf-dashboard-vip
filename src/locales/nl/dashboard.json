@@ -1,0 +1,35 @@
+{
+  "title": "Home",
+  "stats": {
+    "totalVip": {
+      "title": "Totaal VIP-klanten",
+      "subtitle": "Alle klanten van de dienst"
+    },
+    "activeService": {
+      "title": "Actieve dienst",
+      "subtitle": "Lopende aanvragen"
+    },
+    "pendingIdentity": {
+      "title": "Wacht op identiteitsverificatie",
+      "subtitle": "Verificatie onvolledig"
+    },
+    "pendingNominations": {
+      "title": "Openstaande voordrachten",
+      "subtitle": "Wacht op beoordeling"
+    },
+    "pendingIntroductions": {
+      "title": "Openstaande kennismakingsverzoeken",
+      "subtitle": "Wacht op antwoord"
+    }
+  },
+  "awaitingReview": {
+    "title": "Klanten die wachten op beoordeling van voordrachten",
+    "bestMatch": "Beste match: {match}",
+    "empty": "Er wachten geen klanten op beoordeling."
+  },
+  "pendingIntroductions": {
+    "title": "Kennismakingsverzoeken ter beoordeling",
+    "meta": "{candidate} · {time}",
+    "empty": "Geen openstaande kennismakingsverzoeken."
+  }
+}

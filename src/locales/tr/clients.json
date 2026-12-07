@@ -1,0 +1,106 @@
+{
+  "list": {
+    "title": "VIP Müşteriler",
+    "stats": {
+      "total": {
+        "title": "Toplam VIP müşteri",
+        "subtitle": "Tüm hizmet müşterileri"
+      },
+      "active": {
+        "title": "Aktif hizmet",
+        "subtitle": "Takip edilen talepler"
+      },
+      "pendingIdentity": {
+        "title": "Kimlik doğrulaması bekleyenler",
+        "subtitle": "Doğrulama tamamlanmadı"
+      },
+      "searching": {
+        "title": "Arama sürüyor",
+        "subtitle": "Aranıyor"
+      }
+    },
+    "filters": {
+      "identity": {
+        "label": "Kimlik durumu",
+        "options": {
+          "all": "Tüm durumlar",
+          "verified": "Doğrulandı",
+          "in_review": "İncelemede",
+          "unverified": "Doğrulanmadı"
+        }
+      },
+      "service": {
+        "label": "Hizmet durumu",
+        "options": {
+          "all": "Tüm durumlar",
+          "active": "Aktif",
+          "awaiting_nomination": "Öneri bekleniyor",
+          "not_started": "Henüz başlamadı"
+        }
+      },
+      "range": {
+        "label": "En yeni"
+      }
+    },
+    "addClient": "Manuel müşteri ekle",
+    "columns": {
+      "name": "Kullanıcı adı",
+      "contact": "İletişim",
+      "country": "Ülke",
+      "identity": "Kimlik",
+      "service": "Hizmet",
+      "createdAt": "Oluşturulma tarihi",
+      "actions": "İşlemler"
+    },
+    "empty": {
+      "noResults": "\"{query}\" için sonuç bulunamadı.",
+      "noClients": "Henüz müşteri yok."
+    }
+  },
+  "search": {
+    "placeholder": "Müşteri arayın"
+  },
+  "addDialog": {
+    "title": "Manuel VIP müşteri ekle",
+    "notice": "Daha önce WhatsApp üzerinden iletişime geçilmiş ve hizmet ücretini zaten ödemiş bir müşteriyi eklemek için kullanın — yerel temsilci kodu gerekmez. Müşteri için bir hesap oluşturulacak ve giriş bilgileri e-posta adresine gönderilecektir.",
+    "fields": {
+      "name": {
+        "label": "Ad soyad",
+        "placeholder": "Ad soyad girin"
+      },
+      "email": {
+        "label": "E-posta",
+        "placeholder": "E-posta adresini girin"
+      },
+      "dialCode": {
+        "label": "Ülke kodu"
+      },
+      "phone": {
+        "label": "Telefon",
+        "placeholder": "Telefon numarasını girin"
+      },
+      "gender": {
+        "label": "Cinsiyet"
+      },
+      "country": {
+        "label": "Ülke"
+      },
+      "nationality": {
+        "label": "Uyruk"
+      },
+      "serviceStartAt": {
+        "label": "Hizmet başlangıç tarihi",
+        "hint": "WhatsApp üzerinden yapılan gerçek ödeme tarihi — hizmet bu tarihten itibaren üç ay sürer.",
+        "placeholder": "Hizmet başlangıç tarihini girin"
+      }
+    },
+    "submit": "Hesabı oluştur ve giriş bilgilerini gönder"
+  },
+  "toasts": {
+    "clientCreated": "Hesap oluşturuldu ve giriş bilgileri gönderildi",
+    "profileSaved": "Profil kaydedildi",
+    "documentsUploaded": "Fotoğraflar yüklendi ve kimlik doğrulandı",
+    "preferencesSaved": "Bilgiler ve tercihler kaydedildi",
+    "matchesReviewed": "{count, plural, =1 {Aday} other {{countLabel} aday}} {decision, select, accepted {kabul edildi} other {reddedildi}}"
+  }
+}

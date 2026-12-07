@@ -1,0 +1,43 @@
+{
+  "appTitle": "Support-Dashboard — Zefaaf",
+  "brand": "Zefaaf",
+  "supportPanel": "Support-Dashboard",
+  "actions": {
+    "view": "Anzeigen",
+    "viewItem": "{name} anzeigen",
+    "close": "Schließen",
+    "backHome": "Zur Startseite",
+    "increase": "Erhöhen",
+    "decrease": "Verringern",
+    "replaceItem": "{label} ersetzen",
+    "uploadItem": "{label} hochladen"
+  },
+  "placeholders": {
+    "select": "Auswählen",
+    "search": "Suchen",
+    "date": "Datum wählen"
+  },
+  "status": {
+    "loading": "Wird geladen"
+  },
+  "pagination": {
+    "label": "Seitennavigation",
+    "previous": "Vorherige Seite",
+    "next": "Nächste Seite",
+    "zoomIn": "Vergrößern",
+    "zoomOut": "Verkleinern"
+  },
+  "errors": {
+    "unexpected": "Ein unerwarteter Fehler ist aufgetreten. Bitte versuchen Sie es erneut.",
+    "notFound": "Seite nicht gefunden.",
+    "pageLoad": "Beim Laden der Seite ist ein unerwarteter Fehler aufgetreten."
+  },
+  "upload": {
+    "unsupportedType": "Nicht unterstütztes Format. Verwenden Sie JPG, PNG oder WEBP.",
+    "tooLarge": "Das Bild ist größer als {max} MB."
+  },
+  "language": {
+    "label": "Sprache",
+    "change": "Sprache ändern"
+  }
+}

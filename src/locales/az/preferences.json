@@ -1,0 +1,140 @@
+{
+  "fields": {
+    "age": "Yaş",
+    "maritalStatus": "Ailə vəziyyəti",
+    "education": "Təhsil səviyyəsi",
+    "jobLevel": "Vəzifə səviyyəsi",
+    "height": "Boy",
+    "weight": "Çəki",
+    "health": "Sağlamlıq vəziyyəti",
+    "religiosity": "Dini bağlılıq",
+    "smoking": "Siqaret",
+    "alcohol": "Spirtli içki",
+    "alcoholConsumption": "Spirtli içki istifadəsi",
+    "skinColor": "Dəri rəngi",
+    "marriageReadiness": "Nikaha hazırlıq",
+    "relocation": "Başqa yerə köçmək planları",
+    "relocationPlans": "Köçmə və yaşayış planları",
+    "traits": "Şəxsi keyfiyyətlər",
+    "interests": "Şəxsi maraqlar",
+    "housing": "Mənzil vəziyyəti",
+    "income": "Aylıq gəlir",
+    "dowry": "Mehr",
+    "gold": "Qızıl",
+    "jobStability": "İş sabitliyi",
+    "maxAge": "Maksimum yaş",
+    "minAge": "Minimum yaş",
+    "countries": "Ölkələr",
+    "nationalities": "Vətəndaşlıqlar",
+    "excludedNationalities": "İstisna edilən vətəndaşlıqlar",
+    "marriageType": "Nikah növü",
+    "familyPlans": "Ailə planları",
+    "minHeight": "Minimum boy",
+    "maxHeight": "Maksimum boy"
+  },
+  "units": {
+    "cm": "sm",
+    "kg": "kq"
+  },
+  "options": {
+    "maritalStatus": {
+      "single": "Subay",
+      "divorced": "Boşanmış",
+      "widowed": "Dul"
+    },
+    "education": {
+      "highSchool": "Orta məktəb",
+      "diploma": "Orta ixtisas",
+      "bachelor": "Bakalavr",
+      "master": "Magistr",
+      "doctorate": "Doktorantura"
+    },
+    "jobLevel": {
+      "student": "Tələbə",
+      "employee": "İşçi",
+      "manager": "Rəhbər",
+      "businessOwner": "Biznes sahibi",
+      "unemployed": "İşləmir"
+    },
+    "health": {
+      "healthy": "Sağlam",
+      "chronicIllness": "Xroniki xəstəlik",
+      "disability": "Əlillik"
+    },
+    "religiosity": {
+      "veryCommitted": "Çox dindar",
+      "committed": "Dindar",
+      "moderate": "Orta dərəcədə dindar"
+    },
+    "frequency": {
+      "yes": "Bəli",
+      "no": "Xeyr",
+      "sometimes": "Bəzən"
+    },
+    "skinColor": {
+      "fair": "Açıq",
+      "wheatish": "Buğdayı",
+      "tan": "Qarayanız",
+      "dark": "Tünd"
+    },
+    "marriageReadiness": {
+      "immediately": "Dərhal",
+      "withinSixMonths": "6 ay ərzində",
+      "withinYear": "Bir il ərzində",
+      "undecided": "Müəyyən deyil"
+    },
+    "relocation": {
+      "willing": "Köçməyə hazırdır",
+      "notWilling": "Hazır deyil",
+      "depends": "Şəraitdən asılıdır"
+    },
+    "traits": {
+      "calm": "Sakit",
+      "social": "Ünsiyyətcil",
+      "ambitious": "İddialı",
+      "cheerful": "Şən"
+    },
+    "interests": {
+      "reading": "Mütaliə",
+      "travel": "Səyahət",
+      "sports": "İdman",
+      "arts": "İncəsənət"
+    },
+    "housing": {
+      "owned": "Şəxsi mülk",
+      "rented": "Kirayə",
+      "withFamily": "Ailə ilə"
+    },
+    "income": {
+      "under1000": "1000 $-dan az",
+      "from1000To3000": "1000 $ – 3000 $",
+      "from3000To6000": "3000 $ – 6000 $",
+      "over6000": "6000 $-dan çox"
+    },
+    "dowry": {
+      "symbolic": "Simvolik",
+      "moderate": "Orta",
+      "negotiable": "Razılaşmaya görə"
+    },
+    "gold": {
+      "notRequired": "Tələb olunmur",
+      "symbolicSet": "Simvolik zinət dəsti",
+      "negotiable": "Razılaşmaya görə"
+    },
+    "jobStability": {
+      "stable": "Sabit",
+      "unstable": "Qeyri-sabit",
+      "freelance": "Frilans"
+    },
+    "marriageType": {
+      "traditional": "Ənənəvi nikah",
+      "withResidence": "Birgə yaşayışlı nikah",
+      "remote": "Məsafəli nikah"
+    },
+    "familyPlans": {
+      "wantsChildren": "Uşaq istəyir",
+      "noChildren": "Uşaq istəmir",
+      "later": "Sonra"
+    }
+  }
+}

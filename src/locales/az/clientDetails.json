@@ -1,0 +1,151 @@
+{
+  "title": "Müştəri məlumatları",
+  "viewAsClient": "Müştəri hesabı kimi bax",
+  "notFound": "Bu müştəri tapılmadı.",
+  "tabs": {
+    "profile": "Profil və şəxsiyyət",
+    "preferences": "Məlumatlar və üstünlüklər",
+    "search": "Namizəd axtarışı",
+    "matches": "Uyğunluq nəticələri",
+    "sent": "Göndərilmiş təkliflər"
+  },
+  "header": {
+    "showPassword": "Şifrəni göstər",
+    "copyEmail": "E-poçtu kopyala",
+    "emailCopied": "E-poçt kopyalandı",
+    "documents": {
+      "submitted": "Sənədlər təqdim edilib",
+      "notSubmitted": "Sənədlər təqdim edilməyib"
+    }
+  },
+  "credentials": {
+    "title": "Giriş məlumatları",
+    "email": "E-poçt",
+    "password": "Şifrə"
+  },
+  "identity": {
+    "title": "Şəxsiyyətin təsdiqi",
+    "description": "Müştəri fotolarını WhatsApp vasitəsilə göndəribsə, onları onun adından burada yükləyə bilərsiniz — yükləmədən dərhal sonra şəxsiyyət təsdiqlənmiş sayılacaq.",
+    "formats": "Dəstəklənən formatlar: JPG, PNG və WEBP, hər şəkil üçün maksimum {max} MB.",
+    "submit": "Yüklə və şəxsiyyəti təsdiqlə"
+  },
+  "profile": {
+    "title": "Profil",
+    "sections": {
+      "contact": "Əlaqə məlumatları",
+      "location": "Məkan və cins",
+      "service": "Xidmət müddəti"
+    },
+    "fields": {
+      "name": "Tam ad",
+      "email": "E-poçt",
+      "dialCode": "Ölkə kodu",
+      "phone": "Telefon",
+      "gender": "Cins",
+      "country": "Ölkə",
+      "nationality": "Vətəndaşlıq",
+      "governorate": "Region",
+      "serviceStartAt": "Xidmətin başlama tarixi",
+      "serviceEndAt": "Xidmətin bitmə tarixi"
+    },
+    "submit": "Profili yadda saxla"
+  },
+  "preferences": {
+    "account": {
+      "title": "Hesab sahibinin məlumatları",
+      "description": "VIP hesab sahibinin özünü təsvir edir ({gender})."
+    },
+    "partner": {
+      "title": "Tərəf-müqabilə dair üstünlüklər",
+      "description": "Hesab sahibinin həyat yoldaşında axtardıqları — filtri tətbiq etməmək üçün sahəni boş saxlayın."
+    },
+    "submit": "Məlumatları və üstünlükləri yadda saxla"
+  },
+  "search": {
+    "title": "Namizəd axtar",
+    "description": "Yuxarıda saxlanılmış tərəf-müqabil üstünlüklərinə əsasən platformada yeni namizədlər axtarın. Əvvəllər yoxlanılmış namizədlər yenidən görünməyəcək. Axtarış arxa planda 20 namizədlik qruplarla aparılır — nəticələr başa çatdıqdan sonra avtomatik görünəcək.",
+    "lastRunLabel": "Son axtarış",
+    "lastRun": "Son axtarış ({engine})",
+    "scanned": "{count, plural, one {{countLabel} namizəd yoxlanıldı} other {{countLabel} namizəd yoxlanıldı}}",
+    "found": "{count, plural, one {{countLabel} uyğunluq tapıldı} other {{countLabel} uyğunluq tapıldı}}",
+    "engines": {
+      "ai": "Süni intellekt",
+      "system": "Sistem alqoritmi"
+    },
+    "systemHint": "Süni intellekt xidmətinə qoşulmaq mümkün olmadıqda (məsələn, internetsiz lokal işləyərkən) sistem alqoritmindən istifadə edin. O, saxlanılmış üstünlükləri heç bir xarici xidmət olmadan birbaşa verilənlər bazası ilə uyğunlaşdırır.",
+    "runAi": "Süni intellektlə axtar",
+    "runSystem": "Sistem alqoritmi ilə axtar",
+    "progress": {
+      "title": "Axtarılır",
+      "doneTitle": "Axtarış tamamlandı",
+      "starting": "Axtarış başladılır",
+      "doneSummary": "{found, plural, one {Axtarış tamamlandı — {foundLabel} uyğunluq tapıldı} other {Axtarış tamamlandı — {foundLabel} uyğunluq tapıldı}}",
+      "runningSummary": "{scanned, plural, one {{scannedLabel} namizəd yoxlanıldı} other {{scannedLabel} namizəd yoxlanıldı}} — {found, plural, one {{foundLabel} uyğunluq tapıldı} other {{foundLabel} uyğunluq tapıldı}}",
+      "showResults": "Nəticələrə bax",
+      "stopAndShow": "Axtarışı dayandır və cari nəticələrə bax"
+    }
+  },
+  "matches": {
+    "title": "Uyğunluq nəticələri",
+    "summary": "{count, plural, one {{countLabel} namizəd, uyğunluq faizinə görə sıralanıb — hər səhifədə ən yaxşı 20.} other {{countLabel} namizəd, uyğunluq faizinə görə sıralanıb — hər səhifədə ən yaxşı 20.}}",
+    "cannotSend": {
+      "title": "Bu müştəriyə hələ təklif e-poçtları göndərmək mümkün deyil",
+      "description": "Göndərişin aktivləşməsi üçün müştərinin fotosunu göstərib-göstərməmək seçimini etməsi gözlənilir."
+    },
+    "statusFilter": "Statusa görə filtr",
+    "status": {
+      "all": "Hamısı",
+      "pending": "Yoxlanılır",
+      "accepted": "Qəbul edilib",
+      "rejected": "Rədd edilib"
+    },
+    "searchPlaceholder": "Namizədin adına görə axtar",
+    "source": "Mənbə",
+    "allSources": "Bütün mənbələr",
+    "submitSearch": "Axtar",
+    "selectAll": "Hamısını seç",
+    "bulk": {
+      "label": "Toplu əməliyyatlar",
+      "clear": "Seçimi ləğv et",
+      "reject": "Seçilənləri rədd et ({count})",
+      "accept": "Seçilənləri qəbul et ({count})"
+    },
+    "empty": "Bu kateqoriyada uyğunluq nəticəsi yoxdur.",
+    "columns": {
+      "name": "Ad",
+      "score": "Uyğunluq faizi",
+      "source": "Sorğu növü",
+      "date": "Tarix",
+      "status": "Status",
+      "actions": "Əməliyyatlar"
+    },
+    "selectRow": "Seç: {name}",
+    "viewProfile": "Profilə bax",
+    "reject": "Rədd et",
+    "accept": "Qəbul et",
+    "profileDialog": {
+      "title": "Namizədin profili"
+    }
+  },
+  "sent": {
+    "columns": {
+      "candidateName": "Namizədin adı",
+      "userType": "İstifadəçi növü",
+      "sentAt": "Göndərilmə tarixi",
+      "method": "Göndərmə üsulu",
+      "membership": "Üzvlük növü",
+      "role": "İstifadəçi rolu",
+      "actions": "Əməliyyatlar"
+    },
+    "method": {
+      "vipSearch": "VIP axtarış"
+    },
+    "membership": {
+      "vipMember": "VIP üzv"
+    },
+    "role": {
+      "candidate": "Namizəd"
+    },
+    "empty": "Bu müştəriyə hələ heç bir təklif göndərilməyib."
+  }
+}

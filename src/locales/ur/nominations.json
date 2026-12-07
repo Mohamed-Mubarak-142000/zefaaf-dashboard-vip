@@ -1,0 +1,30 @@
+{
+  "title": "زیرِ التوا نامزدگیاں",
+  "stats": {
+    "clientsAwaiting": {
+      "title": "جائزے کے منتظر VIP کلائنٹس",
+      "subtitle": "سروس کے تمام کلائنٹس"
+    },
+    "totalPending": {
+      "title": "کل زیرِ التوا امیدوار",
+      "subtitle": "سروس کے تمام کلائنٹس"
+    },
+    "averagePerClient": {
+      "title": "فی کلائنٹ اوسط",
+      "subtitle": "سروس کے تمام کلائنٹس"
+    }
+  },
+  "sort": {
+    "label": "ترتیب بلحاظ",
+    "count": "زیرِ التوا امیدواروں کی تعداد",
+    "oldest": "سب سے پرانی زیرِ التوا نامزدگی",
+    "match": "بہترین مطابقت"
+  },
+  "empty": "کوئی زیرِ التوا نامزدگی نہیں ہے۔",
+  "card": {
+    "pendingCount": "{count, plural, one {{countLabel} امیدوار منتظر} other {{countLabel} امیدوار منتظر}}",
+    "oldestPending": "سب سے پرانی زیرِ التوا نامزدگی: {time}",
+    "bestMatch": "بہترین مطابقت: {match}",
+    "review": "{name} کی نامزدگیوں کا جائزہ لیں"
+  }
+}

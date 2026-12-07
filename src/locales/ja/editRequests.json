@@ -1,0 +1,72 @@
+{
+  "title": "情報変更リクエスト",
+  "empty": "このカテゴリにリクエストはありません。",
+  "tabs": {
+    "label": "リクエストのステータス",
+    "pending": "保留中",
+    "accepted": "承認済み",
+    "rejected": "却下済み"
+  },
+  "kind": {
+    "profile": "個人情報の変更",
+    "identity_photos": "本人確認写真の変更"
+  },
+  "status": {
+    "pending": "審査中"
+  },
+  "columns": {
+    "name": "氏名",
+    "email": "メールアドレス",
+    "kind": "リクエスト種別",
+    "createdAt": "リクエスト日",
+    "status": "ステータス",
+    "actions": "操作"
+  },
+  "dialog": {
+    "title": "変更リクエストの詳細",
+    "kindTitle": {
+      "profile": "プロフィール変更リクエスト",
+      "identity_photos": "本人確認写真の変更リクエスト"
+    },
+    "info": {
+      "status": "リクエストのステータス",
+      "createdAt": "リクエスト日",
+      "decidedBy": "判断者",
+      "decidedAt": "判断日"
+    },
+    "changesTitle": "変更内容",
+    "changes": {
+      "field": "項目",
+      "previous": "変更前",
+      "next": "変更後",
+      "actions": "操作"
+    },
+    "identityPhoto": "本人確認写真",
+    "previousIdentityPhoto": "以前の本人確認写真",
+    "newIdentityPhoto": "新しい本人確認写真",
+    "save": "保存"
+  },
+  "fields": {
+    "age": "年齢",
+    "job": "職業"
+  },
+  "decision": {
+    "accept": "承認",
+    "reject": "却下",
+    "accepted": "承認済み",
+    "rejected": "却下済み",
+    "acceptItem": "{label}を承認",
+    "rejectItem": "{label}を却下",
+    "undoItem": "{label}の判断を取り消す"
+  },
+  "rejectDialog": {
+    "title": "変更リクエストを却下",
+    "description": "変更を却下する理由を入力してください。理由はユーザーに通知されます。",
+    "reasonLabel": "却下理由",
+    "reasonPlaceholder": "却下理由をここに入力...",
+    "submit": "送信"
+  },
+  "toast": {
+    "saved": "変更リクエストの判断を保存しました"
+  }
+}

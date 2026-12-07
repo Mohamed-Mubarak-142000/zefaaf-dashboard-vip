@@ -1,0 +1,36 @@
+{
+  "comingSoon": {
+    "fallbackTitle": "Malapit na",
+    "message": "Dine-develop pa ang seksyong ito at malapit nang maging available."
+  },
+  "home": {
+    "welcome": "Maligayang pagbabalik",
+    "intro": "Ito ang iyong pangunahing dashboard. Dito mo masusubaybayan ang iyong account at mga nominasyon.",
+    "verify": {
+      "title": "Isang huling hakbang bago makita ang iyong mga nominasyon",
+      "body": "Para makita ang mga nominasyong pinili ng aming team para sa iyo, kailangan mo munang i-verify ang iyong pagkakakilanlan. Isa itong mabilis at kumpidensyal na hakbang para mapanatiling ligtas ka at ang bawat miyembro ng platform.",
+      "documentsMissing": "Hindi pa na-verify ang iyong pagkakakilanlan. Ipadala na ang iyong mga larawan para masimulan ng aming team ang pagsusuri.",
+      "action": "I-verify ang iyong pagkakakilanlan ngayon"
+    },
+    "tiles": {
+      "nominations": "Kabuuang nominasyon",
+      "identity": "Status ng beripikasyon ng pagkakakilanlan",
+      "service": "Status ng serbisyo",
+      "serviceNotStarted": "Hindi pa nagsisimula"
+    }
+  },
+  "subscription": {
+    "notStarted": {
+      "title": "Hindi pa nagsisimula ang iyong serbisyo",
+      "body": "Magsisimula ang panahon ng iyong serbisyo (tatlong buong buwan) sa sandaling matanggap mo ang iyong unang nominasyong inaprubahan ng support team. Hindi kasama sa panahon ng iyong serbisyo ang oras na ginugol sa beripikasyon ng pagkakakilanlan at sa paghahanap ng pinakamahuhusay na kandidato."
+    },
+    "serviceStatus": "Status ng serbisyo: {status}"
+  },
+  "photoConsent": {
+    "question": "Pumapayag ka bang ipakita ang iyong profile photo sa mga lalaking kandidato?",
+    "body": "Mas nakakakuha ng tiwala at interes mula sa mga kandidato ang mga profile na may larawan, kaya tumataas ang tsansang matanggap at makatanggap ng sagot. Piliin ang angkop sa iyo.",
+    "accept": "Oo, pumapayag akong ipakita ang aking larawan",
+    "decline": "Hindi, mas gusto kong itago ang aking larawan",
+    "saved": "Na-save ang iyong pinili"
+  }
+}

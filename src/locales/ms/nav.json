@@ -1,0 +1,25 @@
+{
+  "menu": "Menu",
+  "expand": "Kembangkan menu",
+  "collapse": "Kuncupkan menu",
+  "signOut": "Log keluar",
+  "lockedHint": "Tersedia selepas identiti anda disahkan",
+  "attention": "Tindakan diperlukan",
+  "support": {
+    "home": "Laman utama",
+    "clients": "Pelanggan VIP",
+    "nominations": "Pencalonan belum disemak",
+    "introductions": "Permohonan perkenalan",
+    "editRequests": "Permohonan pindaan data"
+  },
+  "member": {
+    "home": "Laman utama",
+    "profile": "Profil",
+    "verification": "Pengesahan identiti",
+    "nominations": "Pencalonan anda",
+    "requests": "Permohonan",
+    "subscription": "Langganan",
+    "support": "Hubungi sokongan",
+    "password": "Tukar kata laluan"
+  }
+}

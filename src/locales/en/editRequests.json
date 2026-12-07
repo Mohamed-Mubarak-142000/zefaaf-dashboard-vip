@@ -1,0 +1,72 @@
+{
+  "title": "Data Edit Requests",
+  "empty": "There are no requests in this category.",
+  "tabs": {
+    "label": "Request status",
+    "pending": "Pending",
+    "accepted": "Accepted",
+    "rejected": "Rejected"
+  },
+  "kind": {
+    "profile": "Personal details update",
+    "identity_photos": "Identity photos update"
+  },
+  "status": {
+    "pending": "Under review"
+  },
+  "columns": {
+    "name": "Name",
+    "email": "Email",
+    "kind": "Request type",
+    "createdAt": "Request date",
+    "status": "Status",
+    "actions": "Actions"
+  },
+  "dialog": {
+    "title": "Edit request details",
+    "kindTitle": {
+      "profile": "Profile edit request",
+      "identity_photos": "Identity photos edit request"
+    },
+    "info": {
+      "status": "Request status",
+      "createdAt": "Request date",
+      "decidedBy": "Decided by",
+      "decidedAt": "Decision date"
+    },
+    "changesTitle": "Changes",
+    "changes": {
+      "field": "Field",
+      "previous": "Previous value",
+      "next": "New value",
+      "actions": "Actions"
+    },
+    "identityPhoto": "Identity photo",
+    "previousIdentityPhoto": "Previous identity photo",
+    "newIdentityPhoto": "New identity photo",
+    "save": "Save"
+  },
+  "fields": {
+    "age": "Age",
+    "job": "Occupation"
+  },
+  "decision": {
+    "accept": "Accept",
+    "reject": "Reject",
+    "accepted": "Accepted",
+    "rejected": "Rejected",
+    "acceptItem": "Accept {label}",
+    "rejectItem": "Reject {label}",
+    "undoItem": "Undo decision on {label}"
+  },
+  "rejectDialog": {
+    "title": "Reject edit request",
+    "description": "Please explain why the change was rejected. The user will be notified of the reason.",
+    "reasonLabel": "Rejection reason",
+    "reasonPlaceholder": "Write the rejection reason here...",
+    "submit": "Send"
+  },
+  "toast": {
+    "saved": "Edit request decision saved"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "gender": {
+    "female": "انثى",
+    "male": "ذكر"
+  },
+  "governorate": {
+    "cairo": "القاهرة",
+    "giza": "الجيزة",
+    "alex": "الإسكندرية",
+    "riyadh": "الرياض",
+    "jeddah": "جدة"
+  },
+  "reviewStatus": {
+    "accepted": "مقبول",
+    "pending": "معلق",
+    "rejected": "مرفوض"
+  },
+  "requestSource": {
+    "smart": "الزواج الذكي",
+    "web": "طلب زواج (ويب)",
+    "app": "مستخدم التطبيق"
+  },
+  "dateRange": {
+    "all": "الكل",
+    "today": "اليوم",
+    "week": "آخر 7 أيام",
+    "month": "آخر 30 يوم"
+  },
+  "identityStatus": {
+    "verified": "موثق",
+    "in_review": "قيد المراجعة",
+    "unverified": "غير موثق"
+  },
+  "serviceStatus": {
+    "active": "نشطة",
+    "awaiting_nomination": "بانتظار الترشيح",
+    "not_started": "لم تبدأ الخدمة بعد"
+  },
+  "identitySlot": {
+    "id_front": "صورة البطاقة (الوجه الأمامي)",
+    "id_back": "صورة البطاقة (الوجه الخلفي)",
+    "photo_1": "صورة شخصية 1",
+    "photo_2": "صورة شخصية 2"
+  },
+  "photoVisibility": {
+    "shown": "الصورة ظاهرة",
+    "hidden": "الصورة مخفية",
+    "unset": "لم يحدد إظهار الصورة"
+  }
+}

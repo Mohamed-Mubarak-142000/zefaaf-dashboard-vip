@@ -1,0 +1,13 @@
+{
+  "required": "This field is required",
+  "fullName": "Enter the full name",
+  "email": "Invalid email address",
+  "phone": "Invalid phone number",
+  "dialCode": "Select a dial code",
+  "gender": "Select a gender",
+  "country": "Select a country",
+  "nationality": "Select a nationality",
+  "serviceStartAt": "Enter the service start date",
+  "rejectReason": "Please write a rejection reason (at least 5 characters)",
+  "tooLong": "The text is too long"
+}

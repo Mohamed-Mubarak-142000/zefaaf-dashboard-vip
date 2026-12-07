@@ -1,0 +1,106 @@
+{
+  "list": {
+    "title": "VIP Clients",
+    "stats": {
+      "total": {
+        "title": "Total VIP clients",
+        "subtitle": "All service clients"
+      },
+      "active": {
+        "title": "Active service",
+        "subtitle": "Requests in progress"
+      },
+      "pendingIdentity": {
+        "title": "Awaiting identity verification",
+        "subtitle": "Verification incomplete"
+      },
+      "searching": {
+        "title": "Search in progress",
+        "subtitle": "Searching"
+      }
+    },
+    "filters": {
+      "identity": {
+        "label": "Identity status",
+        "options": {
+          "all": "All statuses",
+          "verified": "Verified",
+          "in_review": "Under review",
+          "unverified": "Unverified"
+        }
+      },
+      "service": {
+        "label": "Service status",
+        "options": {
+          "all": "All statuses",
+          "active": "Active",
+          "awaiting_nomination": "Awaiting nomination",
+          "not_started": "Not started yet"
+        }
+      },
+      "range": {
+        "label": "Latest"
+      }
+    },
+    "addClient": "Add client manually",
+    "columns": {
+      "name": "User name",
+      "contact": "Contact",
+      "country": "Country",
+      "identity": "Identity",
+      "service": "Service",
+      "createdAt": "Created on",
+      "actions": "Actions"
+    },
+    "empty": {
+      "noResults": "No results for \"{query}\".",
+      "noClients": "No clients yet."
+    }
+  },
+  "search": {
+    "placeholder": "Search for clients here"
+  },
+  "addDialog": {
+    "title": "Add VIP client manually",
+    "notice": "Use this to add a client who was previously contacted via WhatsApp and has already paid for the service — no local agent code is required. An account will be created for them and the login details sent to their email.",
+    "fields": {
+      "name": {
+        "label": "Full name",
+        "placeholder": "Enter full name"
+      },
+      "email": {
+        "label": "Email",
+        "placeholder": "Enter email address"
+      },
+      "dialCode": {
+        "label": "Dial code"
+      },
+      "phone": {
+        "label": "Phone",
+        "placeholder": "Enter phone number"
+      },
+      "gender": {
+        "label": "Gender"
+      },
+      "country": {
+        "label": "Country"
+      },
+      "nationality": {
+        "label": "Nationality"
+      },
+      "serviceStartAt": {
+        "label": "Service start date",
+        "hint": "The actual payment date via WhatsApp — the service runs for three months from this date.",
+        "placeholder": "Enter service start date"
+      }
+    },
+    "submit": "Create account and send login details"
+  },
+  "toasts": {
+    "clientCreated": "Account created and login details sent",
+    "profileSaved": "Profile saved",
+    "documentsUploaded": "Photos uploaded and identity verified",
+    "preferencesSaved": "Details and preferences saved",
+    "matchesReviewed": "{count, plural, =1 {Candidate} other {{countLabel} candidates}} {decision, select, accepted {accepted} other {rejected}}"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "title": "Datenänderungsanfragen",
+  "empty": "In dieser Kategorie gibt es keine Anfragen.",
+  "tabs": {
+    "label": "Anfragestatus",
+    "pending": "Offen",
+    "accepted": "Angenommen",
+    "rejected": "Abgelehnt"
+  },
+  "kind": {
+    "profile": "Änderung persönlicher Daten",
+    "identity_photos": "Änderung der Identitätsfotos"
+  },
+  "status": {
+    "pending": "In Prüfung"
+  },
+  "columns": {
+    "name": "Name",
+    "email": "E-Mail",
+    "kind": "Anfragetyp",
+    "createdAt": "Anfragedatum",
+    "status": "Status",
+    "actions": "Aktionen"
+  },
+  "dialog": {
+    "title": "Details der Änderungsanfrage",
+    "kindTitle": {
+      "profile": "Anfrage zur Profiländerung",
+      "identity_photos": "Anfrage zur Änderung der Identitätsfotos"
+    },
+    "info": {
+      "status": "Anfragestatus",
+      "createdAt": "Anfragedatum",
+      "decidedBy": "Entschieden von",
+      "decidedAt": "Entscheidungsdatum"
+    },
+    "changesTitle": "Änderungen",
+    "changes": {
+      "field": "Feld",
+      "previous": "Bisheriger Wert",
+      "next": "Neuer Wert",
+      "actions": "Aktionen"
+    },
+    "identityPhoto": "Identitätsfoto",
+    "previousIdentityPhoto": "Bisheriges Identitätsfoto",
+    "newIdentityPhoto": "Neues Identitätsfoto",
+    "save": "Speichern"
+  },
+  "fields": {
+    "age": "Alter",
+    "job": "Beruf"
+  },
+  "decision": {
+    "accept": "Annehmen",
+    "reject": "Ablehnen",
+    "accepted": "Angenommen",
+    "rejected": "Abgelehnt",
+    "acceptItem": "{label} annehmen",
+    "rejectItem": "{label} ablehnen",
+    "undoItem": "Entscheidung zu {label} rückgängig machen"
+  },
+  "rejectDialog": {
+    "title": "Änderungsanfrage ablehnen",
+    "description": "Bitte erläutern Sie, warum die Änderung abgelehnt wurde. Der Nutzer wird über den Grund informiert.",
+    "reasonLabel": "Ablehnungsgrund",
+    "reasonPlaceholder": "Ablehnungsgrund hier eingeben...",
+    "submit": "Senden"
+  },
+  "toast": {
+    "saved": "Entscheidung zur Änderungsanfrage gespeichert"
+  }
+}

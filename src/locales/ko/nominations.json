@@ -1,0 +1,30 @@
+{
+  "title": "대기 중인 추천",
+  "stats": {
+    "clientsAwaiting": {
+      "title": "검토 대기 중인 VIP 고객",
+      "subtitle": "서비스 전체 고객"
+    },
+    "totalPending": {
+      "title": "대기 중인 후보자 수",
+      "subtitle": "서비스 전체 고객"
+    },
+    "averagePerClient": {
+      "title": "고객당 평균",
+      "subtitle": "서비스 전체 고객"
+    }
+  },
+  "sort": {
+    "label": "정렬 기준",
+    "count": "대기 중인 후보자 수",
+    "oldest": "가장 오래된 대기 추천",
+    "match": "최고 일치도"
+  },
+  "empty": "대기 중인 추천이 없습니다.",
+  "card": {
+    "pendingCount": "{count, plural, other {대기 중인 후보자 {countLabel}명}}",
+    "oldestPending": "가장 오래된 대기 추천: {time}",
+    "bestMatch": "최고 일치도: {match}",
+    "review": "{name}님의 추천 검토"
+  }
+}

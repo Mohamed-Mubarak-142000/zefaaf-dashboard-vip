@@ -1,8 +1,10 @@
 import { keepPreviousData, queryOptions, useMutation, useQueryClient } from '@tanstack/react-query'
 import { toast } from 'sonner'
+import { useTranslations } from 'use-intl'
 
 import { http } from '@/shared/api/http'
 import { DEFAULT_PAGE_SIZE, type Paginated } from '@/shared/api/types'
+import { useFormat } from '@/shared/i18n'
 
 import type {
   CandidateSearchState,
@@ -135,24 +137,26 @@ export const sentNominationsQuery = (id: string, page: number) =>
  * ----------------------------------------------------------------------------------------------*/
 
 export function useCreateVipClient() {
+  const t = useTranslations('clients.toasts')
   const queryClient = useQueryClient()
   return useMutation({
     mutationFn: async (input: CreateVipClientInput) =>
       (await http.post<ClientSummary>('/support/clients', input)).data,
     onSuccess: () => {
-      toast.success('تم إنشاء الحساب وإرسال بيانات الدخول')
+      toast.success(t('clientCreated'))
       return queryClient.invalidateQueries({ queryKey: clientKeys.all })
     },
   })
 }
 
 export function useUpdateClientProfile(id: string) {
+  const t = useTranslations('clients.toasts')
   const queryClient = useQueryClient()
   return useMutation({
     mutationFn: async (values: ClientProfileFormValues) =>
       (await http.put<ClientProfile>(`/support/clients/${id}`, values)).data,
     onSuccess: (profile) => {
-      toast.success('تم حفظ الملف الشخصي')
+      toast.success(t('profileSaved'))
       queryClient.setQueryData(clientKeys.detail(id), profile)
       return queryClient.invalidateQueries({ queryKey: clientKeys.lists() })
     },
@@ -160,6 +164,7 @@ export function useUpdateClientProfile(id: string) {
 }
 
 export function useUploadIdentityDocuments(id: string) {
+  const t = useTranslations('clients.toasts')
   const queryClient = useQueryClient()
   return useMutation({
     mutationFn: async (files: Partial<Record<IdentitySlot, File>>) => {
@@ -168,7 +173,7 @@ export function useUploadIdentityDocuments(id: string) {
       return (await http.post<IdentityDocument[]>(`/support/clients/${id}/documents`, body)).data
     },
     onSuccess: (documents) => {
-      toast.success('تم رفع الصور وتوثيق الهوية')
+      toast.success(t('documentsUploaded'))
       queryClient.setQueryData(clientKeys.documents(id), documents)
       return queryClient.invalidateQueries({ queryKey: clientKeys.detail(id), exact: true })
     },
@@ -176,12 +181,13 @@ export function useUploadIdentityDocuments(id: string) {
 }
 
 export function useUpdatePreferences(id: string) {
+  const t = useTranslations('clients.toasts')
   const queryClient = useQueryClient()
   return useMutation({
     mutationFn: async (values: ClientPreferences) =>
       (await http.put<ClientPreferences>(`/support/clients/${id}/preferences`, values)).data,
     onSuccess: (preferences) => {
-      toast.success('تم حفظ البيانات و التفضيلات')
+      toast.success(t('preferencesSaved'))
       queryClient.setQueryData(clientKeys.preferences(id), preferences)
     },
   })
@@ -208,13 +214,15 @@ export function useStopCandidateSearch(id: string) {
 }
 
 export function useReviewMatches(id: string) {
+  const t = useTranslations('clients.toasts')
+  const format = useFormat()
   const queryClient = useQueryClient()
   return useMutation({
     mutationFn: async (input: { ids: string[]; decision: 'accepted' | 'rejected' }) =>
       (await http.post(`/support/clients/${id}/matches/review`, input)).data,
     onSuccess: (_data, { ids, decision }) => {
       toast.success(
-        `تم ${decision === 'accepted' ? 'قبول' : 'رفض'} ${ids.length === 1 ? 'المرشح' : `${ids.length} مرشحين`}`,
+        t('matchesReviewed', { decision, count: ids.length, countLabel: format.number(ids.length) }),
       )
       return queryClient.invalidateQueries({ queryKey: clientKeys.matches(id) })
     },

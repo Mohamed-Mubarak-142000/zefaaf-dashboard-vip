@@ -1,0 +1,39 @@
+{
+  "title": "Introduction requests",
+  "stats": {
+    "pending": {
+      "title": "Pending requests",
+      "subtitle": "All pending requests"
+    },
+    "accepted": {
+      "title": "Accepted requests",
+      "subtitle": "All accepted requests"
+    },
+    "rejected": {
+      "title": "Rejected requests",
+      "subtitle": "All rejected requests"
+    }
+  },
+  "filters": {
+    "status": "Request status",
+    "source": "Request type",
+    "date": "Request date",
+    "allStatuses": "All statuses",
+    "allSources": "All"
+  },
+  "columns": {
+    "requester": "Requester",
+    "candidate": "Candidate",
+    "source": "Request type",
+    "createdAt": "Request date",
+    "status": "Request status",
+    "actions": "Actions"
+  },
+  "detailsSoon": "Request details will be available soon",
+  "empty": {
+    "all": "No introduction requests.",
+    "pending": "No pending introduction requests.",
+    "accepted": "No accepted introduction requests.",
+    "rejected": "No rejected introduction requests."
+  }
+}

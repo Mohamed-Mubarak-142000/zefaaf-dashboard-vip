@@ -1,0 +1,25 @@
+{
+  "menu": "Meni",
+  "expand": "Proširi meni",
+  "collapse": "Skupi meni",
+  "signOut": "Odjava",
+  "lockedHint": "Dostupno nakon verifikacije vašeg identiteta",
+  "attention": "Potrebna je radnja",
+  "support": {
+    "home": "Početna",
+    "clients": "VIP klijenti",
+    "nominations": "Prijedlozi na čekanju",
+    "introductions": "Zahtjevi za upoznavanje",
+    "editRequests": "Zahtjevi za izmjenu podataka"
+  },
+  "member": {
+    "home": "Početna",
+    "profile": "Profil",
+    "verification": "Verifikacija identiteta",
+    "nominations": "Vaši prijedlozi",
+    "requests": "Zahtjevi",
+    "subscription": "Pretplata",
+    "support": "Kontaktirajte podršku",
+    "password": "Promjena lozinke"
+  }
+}

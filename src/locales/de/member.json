@@ -1,0 +1,36 @@
+{
+  "comingSoon": {
+    "fallbackTitle": "Demnächst verfügbar",
+    "message": "Dieser Bereich befindet sich in Entwicklung und ist bald verfügbar."
+  },
+  "home": {
+    "welcome": "Willkommen zurück",
+    "intro": "Dies ist Ihr Haupt-Dashboard. Hier können Sie Ihr Konto und Ihre Vorschläge verfolgen.",
+    "verify": {
+      "title": "Ein letzter Schritt vor Ihren Vorschlägen",
+      "body": "Um die Vorschläge zu sehen, die unser Team für Sie ausgewählt hat, müssen Sie zunächst Ihre Identität verifizieren. Das ist ein schneller, vertraulicher Schritt, der Sie und alle Mitglieder der Plattform schützt.",
+      "documentsMissing": "Ihre Identität wurde noch nicht verifiziert. Bitte senden Sie jetzt Ihre Fotos, damit unser Team mit der Prüfung beginnen kann.",
+      "action": "Identität jetzt verifizieren"
+    },
+    "tiles": {
+      "nominations": "Vorschläge gesamt",
+      "identity": "Status der Identitätsprüfung",
+      "service": "Servicestatus",
+      "serviceNotStarted": "Noch nicht gestartet"
+    }
+  },
+  "subscription": {
+    "notStarted": {
+      "title": "Ihr Service hat noch nicht begonnen",
+      "body": "Ihr Servicezeitraum (drei volle Monate) beginnt, sobald Sie Ihren ersten vom Support-Team freigegebenen Vorschlag erhalten. Die Zeit für die Identitätsprüfung und die Suche nach den besten Kandidaten wird nicht auf Ihren Servicezeitraum angerechnet."
+    },
+    "serviceStatus": "Servicestatus: {status}"
+  },
+  "photoConsent": {
+    "question": "Sind Sie einverstanden, Ihr Profilfoto männlichen Kandidaten zu zeigen?",
+    "body": "Profile mit Foto genießen mehr Vertrauen und Interesse bei Kandidaten – das erhöht die Chancen auf Zusagen und Antworten. Wählen Sie, was zu Ihnen passt.",
+    "accept": "Ja, ich bin einverstanden, mein Foto zu zeigen",
+    "decline": "Nein, ich möchte mein Foto lieber verbergen",
+    "saved": "Ihre Auswahl wurde gespeichert"
+  }
+}

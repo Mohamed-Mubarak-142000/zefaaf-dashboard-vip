@@ -1,0 +1,39 @@
+{
+  "title": "Richieste di presentazione",
+  "stats": {
+    "pending": {
+      "title": "Richieste in attesa",
+      "subtitle": "Tutte le richieste in attesa"
+    },
+    "accepted": {
+      "title": "Richieste accettate",
+      "subtitle": "Tutte le richieste accettate"
+    },
+    "rejected": {
+      "title": "Richieste rifiutate",
+      "subtitle": "Tutte le richieste rifiutate"
+    }
+  },
+  "filters": {
+    "status": "Stato della richiesta",
+    "source": "Tipo di richiesta",
+    "date": "Data della richiesta",
+    "allStatuses": "Tutti gli stati",
+    "allSources": "Tutti"
+  },
+  "columns": {
+    "requester": "Richiedente",
+    "candidate": "Candidato",
+    "source": "Tipo di richiesta",
+    "createdAt": "Data della richiesta",
+    "status": "Stato della richiesta",
+    "actions": "Azioni"
+  },
+  "detailsSoon": "I dettagli della richiesta saranno presto disponibili",
+  "empty": {
+    "all": "Nessuna richiesta di presentazione.",
+    "pending": "Nessuna richiesta di presentazione in attesa.",
+    "accepted": "Nessuna richiesta di presentazione accettata.",
+    "rejected": "Nessuna richiesta di presentazione rifiutata."
+  }
+}

@@ -1,4 +1,5 @@
 import { createContext, useContext, useId, type ReactNode } from 'react'
+import { useTranslations } from 'use-intl'
 
 import { cn } from '@/shared/lib/cn'
 
@@ -27,7 +28,13 @@ interface FieldProps {
   className?: string
 }
 
-export function Field({ label, children, hint, error, size = 'md', className }: FieldProps) {
+/**
+ * `error` is usually a key of `locales/<lang>/validation.json` (zod schemas use keys as messages),
+ * translated here; any other string (e.g. a server message) is shown as is.
+ */
+export function Field({ label, children, hint, error: errorProp, size = 'md', className }: FieldProps) {
+  const t = useTranslations('validation')
+  const error = errorProp && t.has(errorProp as never) ? t(errorProp as never) : errorProp
   const id = useId()
   const hintId = hint ? `${id}-hint` : undefined
   const errorId = error ? `${id}-error` : undefined

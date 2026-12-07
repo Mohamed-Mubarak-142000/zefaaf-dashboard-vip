@@ -1,0 +1,140 @@
+{
+  "fields": {
+    "age": "Mosha",
+    "maritalStatus": "Gjendja civile",
+    "education": "Niveli arsimor",
+    "jobLevel": "Niveli profesional",
+    "height": "Gjatësia",
+    "weight": "Pesha",
+    "health": "Gjendja shëndetësore",
+    "religiosity": "Praktikimi i fesë",
+    "smoking": "Duhanpirja",
+    "alcohol": "Alkooli",
+    "alcoholConsumption": "Konsumi i alkoolit",
+    "skinColor": "Ngjyra e lëkurës",
+    "marriageReadiness": "Gatishmëria për martesë",
+    "relocation": "Plane për t'u zhvendosur diku tjetër",
+    "relocationPlans": "Planet e zhvendosjes dhe vendbanimit",
+    "traits": "Tiparet e personalitetit",
+    "interests": "Interesat personale",
+    "housing": "Gjendja e banimit",
+    "income": "Të ardhurat mujore",
+    "dowry": "Mehri",
+    "gold": "Ari",
+    "jobStability": "Stabiliteti në punë",
+    "maxAge": "Mosha maksimale",
+    "minAge": "Mosha minimale",
+    "countries": "Shtetet",
+    "nationalities": "Shtetësitë",
+    "excludedNationalities": "Shtetësitë e përjashtuara",
+    "marriageType": "Lloji i martesës",
+    "familyPlans": "Planet familjare",
+    "minHeight": "Gjatësia minimale",
+    "maxHeight": "Gjatësia maksimale"
+  },
+  "units": {
+    "cm": "cm",
+    "kg": "kg"
+  },
+  "options": {
+    "maritalStatus": {
+      "single": "Beqare / Beqar",
+      "divorced": "E divorcuar / I divorcuar",
+      "widowed": "E ve / I ve"
+    },
+    "education": {
+      "highSchool": "Shkollë e mesme",
+      "diploma": "Diplomë profesionale",
+      "bachelor": "Bachelor",
+      "master": "Master",
+      "doctorate": "Doktoraturë"
+    },
+    "jobLevel": {
+      "student": "Student",
+      "employee": "I punësuar",
+      "manager": "Menaxher",
+      "businessOwner": "Pronar biznesi",
+      "unemployed": "Nuk punon"
+    },
+    "health": {
+      "healthy": "I shëndetshëm",
+      "chronicIllness": "Sëmundje kronike",
+      "disability": "Aftësi e kufizuar"
+    },
+    "religiosity": {
+      "veryCommitted": "Shumë praktikues",
+      "committed": "Praktikues",
+      "moderate": "Mesatarisht praktikues"
+    },
+    "frequency": {
+      "yes": "Po",
+      "no": "Jo",
+      "sometimes": "Ndonjëherë"
+    },
+    "skinColor": {
+      "fair": "E çelët",
+      "wheatish": "Ngjyrë gruri",
+      "tan": "Zeshkane",
+      "dark": "E errët"
+    },
+    "marriageReadiness": {
+      "immediately": "Menjëherë",
+      "withinSixMonths": "Brenda 6 muajve",
+      "withinYear": "Brenda një viti",
+      "undecided": "E pavendosur"
+    },
+    "relocation": {
+      "willing": "Gati për t'u zhvendosur",
+      "notWilling": "Jo gati",
+      "depends": "Varet nga rrethanat"
+    },
+    "traits": {
+      "calm": "I qetë",
+      "social": "I shoqërueshëm",
+      "ambitious": "Ambicioz",
+      "cheerful": "I gëzuar"
+    },
+    "interests": {
+      "reading": "Leximi",
+      "travel": "Udhëtimet",
+      "sports": "Sporti",
+      "arts": "Artet"
+    },
+    "housing": {
+      "owned": "Në pronësi",
+      "rented": "Me qira",
+      "withFamily": "Me familjen"
+    },
+    "income": {
+      "under1000": "Nën 1.000 $",
+      "from1000To3000": "1.000 $ – 3.000 $",
+      "from3000To6000": "3.000 $ – 6.000 $",
+      "over6000": "Mbi 6.000 $"
+    },
+    "dowry": {
+      "symbolic": "Simbolik",
+      "moderate": "Mesatar",
+      "negotiable": "Sipas marrëveshjes"
+    },
+    "gold": {
+      "notRequired": "Nuk kërkohet",
+      "symbolicSet": "Set simbolik bizhuterish",
+      "negotiable": "Sipas marrëveshjes"
+    },
+    "jobStability": {
+      "stable": "I qëndrueshëm",
+      "unstable": "I paqëndrueshëm",
+      "freelance": "I pavarur"
+    },
+    "marriageType": {
+      "traditional": "Martesë tradicionale",
+      "withResidence": "Martesë me bashkëjetesë",
+      "remote": "Martesë në distancë"
+    },
+    "familyPlans": {
+      "wantsChildren": "Dëshiron fëmijë",
+      "noChildren": "Nuk dëshiron fëmijë",
+      "later": "Më vonë"
+    }
+  }
+}

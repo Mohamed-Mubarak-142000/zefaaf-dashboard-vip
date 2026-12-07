@@ -1,0 +1,140 @@
+{
+  "fields": {
+    "age": "Возраст",
+    "maritalStatus": "Семейное положение",
+    "education": "Уровень образования",
+    "jobLevel": "Должностной уровень",
+    "height": "Рост",
+    "weight": "Вес",
+    "health": "Состояние здоровья",
+    "religiosity": "Религиозность",
+    "smoking": "Курение",
+    "alcohol": "Алкоголь",
+    "alcoholConsumption": "Употребление алкоголя",
+    "skinColor": "Цвет кожи",
+    "marriageReadiness": "Готовность к браку",
+    "relocation": "Планы переезда в другое место",
+    "relocationPlans": "Планы переезда и проживания",
+    "traits": "Черты характера",
+    "interests": "Личные интересы",
+    "housing": "Жилищные условия",
+    "income": "Ежемесячный доход",
+    "dowry": "Махр",
+    "gold": "Золото",
+    "jobStability": "Стабильность работы",
+    "maxAge": "Максимальный возраст",
+    "minAge": "Минимальный возраст",
+    "countries": "Страны",
+    "nationalities": "Гражданство",
+    "excludedNationalities": "Исключённое гражданство",
+    "marriageType": "Тип брака",
+    "familyPlans": "Планы на семью",
+    "minHeight": "Минимальный рост",
+    "maxHeight": "Максимальный рост"
+  },
+  "units": {
+    "cm": "см",
+    "kg": "кг"
+  },
+  "options": {
+    "maritalStatus": {
+      "single": "Не замужем / не женат",
+      "divorced": "Разведена / разведён",
+      "widowed": "Вдова / вдовец"
+    },
+    "education": {
+      "highSchool": "Среднее",
+      "diploma": "Среднее специальное",
+      "bachelor": "Бакалавр",
+      "master": "Магистр",
+      "doctorate": "Доктор наук"
+    },
+    "jobLevel": {
+      "student": "Студент",
+      "employee": "Сотрудник",
+      "manager": "Руководитель",
+      "businessOwner": "Владелец бизнеса",
+      "unemployed": "Не работает"
+    },
+    "health": {
+      "healthy": "Здоров(а)",
+      "chronicIllness": "Хроническое заболевание",
+      "disability": "Инвалидность"
+    },
+    "religiosity": {
+      "veryCommitted": "Очень религиозен(на)",
+      "committed": "Религиозен(на)",
+      "moderate": "Умеренно религиозен(на)"
+    },
+    "frequency": {
+      "yes": "Да",
+      "no": "Нет",
+      "sometimes": "Иногда"
+    },
+    "skinColor": {
+      "fair": "Светлый",
+      "wheatish": "Пшеничный",
+      "tan": "Смуглый",
+      "dark": "Тёмный"
+    },
+    "marriageReadiness": {
+      "immediately": "Сразу",
+      "withinSixMonths": "В течение 6 месяцев",
+      "withinYear": "В течение года",
+      "undecided": "Не определено"
+    },
+    "relocation": {
+      "willing": "Готов(а) к переезду",
+      "notWilling": "Не готов(а)",
+      "depends": "По обстоятельствам"
+    },
+    "traits": {
+      "calm": "Спокойный",
+      "social": "Общительный",
+      "ambitious": "Амбициозный",
+      "cheerful": "Жизнерадостный"
+    },
+    "interests": {
+      "reading": "Чтение",
+      "travel": "Путешествия",
+      "sports": "Спорт",
+      "arts": "Искусство"
+    },
+    "housing": {
+      "owned": "Собственное",
+      "rented": "Аренда",
+      "withFamily": "С семьёй"
+    },
+    "income": {
+      "under1000": "Менее 1000 $",
+      "from1000To3000": "1000–3000 $",
+      "from3000To6000": "3000–6000 $",
+      "over6000": "Более 6000 $"
+    },
+    "dowry": {
+      "symbolic": "Символический",
+      "moderate": "Умеренный",
+      "negotiable": "По договорённости"
+    },
+    "gold": {
+      "notRequired": "Не требуется",
+      "symbolicSet": "Символический комплект украшений",
+      "negotiable": "По договорённости"
+    },
+    "jobStability": {
+      "stable": "Стабильная",
+      "unstable": "Нестабильная",
+      "freelance": "Фриланс"
+    },
+    "marriageType": {
+      "traditional": "Традиционный брак",
+      "withResidence": "Брак с совместным проживанием",
+      "remote": "Брак на расстоянии"
+    },
+    "familyPlans": {
+      "wantsChildren": "Хочет детей",
+      "noChildren": "Не хочет детей",
+      "later": "Позже"
+    }
+  }
+}

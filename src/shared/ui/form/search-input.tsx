@@ -1,5 +1,6 @@
 import { Search01Icon } from '@hugeicons/core-free-icons'
 import type { ComponentProps } from 'react'
+import { useTranslations } from 'use-intl'
 
 import { cn } from '@/shared/lib/cn'
 
@@ -7,8 +8,10 @@ import { Icon } from '../icon'
 
 type SearchInputProps = Omit<ComponentProps<'input'>, 'type'>
 
-/** Pill search box (top bar and list toolbars). Icon is mirrored as in Figma. */
-export function SearchInput({ className, placeholder = 'ابحث', ...props }: SearchInputProps) {
+/** Pill search box (top bar and list toolbars). Icon is mirrored in RTL as in Figma. */
+export function SearchInput({ className, placeholder: placeholderProp, ...props }: SearchInputProps) {
+  const t = useTranslations('common.placeholders')
+  const placeholder = placeholderProp ?? t('search')
   return (
     <label
       className={cn(

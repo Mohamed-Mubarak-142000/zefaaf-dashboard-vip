@@ -1,0 +1,35 @@
+{
+  "title": "Početna",
+  "stats": {
+    "totalVip": {
+      "title": "Ukupno VIP klijenata",
+      "subtitle": "Svi klijenti usluge"
+    },
+    "activeService": {
+      "title": "Aktivna usluga",
+      "subtitle": "Zahtjevi u obradi"
+    },
+    "pendingIdentity": {
+      "title": "Čekaju verifikaciju identiteta",
+      "subtitle": "Nepotpuna verifikacija"
+    },
+    "pendingNominations": {
+      "title": "Prijedlozi na čekanju",
+      "subtitle": "Čekaju pregled"
+    },
+    "pendingIntroductions": {
+      "title": "Zahtjevi za upoznavanje na čekanju",
+      "subtitle": "Čekaju odgovor"
+    }
+  },
+  "awaitingReview": {
+    "title": "Klijenti koji čekaju pregled prijedloga",
+    "bestMatch": "Najbolje podudaranje: {match}",
+    "empty": "Nema klijenata koji čekaju pregled."
+  },
+  "pendingIntroductions": {
+    "title": "Zahtjevi za upoznavanje koji čekaju pregled",
+    "meta": "{candidate} · {time}",
+    "empty": "Nema zahtjeva za upoznavanje na čekanju."
+  }
+}

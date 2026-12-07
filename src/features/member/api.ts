@@ -1,5 +1,6 @@
 import { queryOptions, useMutation, useQueryClient } from '@tanstack/react-query'
 import { toast } from 'sonner'
+import { useTranslations } from 'use-intl'
 
 import { http } from '@/shared/api/http'
 
@@ -27,11 +28,12 @@ export const memberOverviewQuery = () =>
 
 export function useSetPhotoVisibility() {
   const queryClient = useQueryClient()
+  const t = useTranslations('member.photoConsent')
   return useMutation({
     mutationFn: async (visibility: Exclude<PhotoVisibility, 'unset'>) =>
       (await http.put<MemberOverview>('/member/photo-visibility', { visibility })).data,
     onSuccess: (overview) => {
-      toast.success('تم حفظ اختيارك')
+      toast.success(t('saved'))
       queryClient.setQueryData(memberKeys.overview, overview)
     },
   })

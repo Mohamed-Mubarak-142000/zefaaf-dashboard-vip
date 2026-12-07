@@ -1,0 +1,72 @@
+{
+  "title": "Permohonan Pindaan Data",
+  "empty": "Tiada permohonan dalam kategori ini.",
+  "tabs": {
+    "label": "Status permohonan",
+    "pending": "Belum diproses",
+    "accepted": "Diterima",
+    "rejected": "Ditolak"
+  },
+  "kind": {
+    "profile": "Pindaan butiran peribadi",
+    "identity_photos": "Pindaan foto identiti"
+  },
+  "status": {
+    "pending": "Sedang disemak"
+  },
+  "columns": {
+    "name": "Nama",
+    "email": "E-mel",
+    "kind": "Jenis permohonan",
+    "createdAt": "Tarikh permohonan",
+    "status": "Status",
+    "actions": "Tindakan"
+  },
+  "dialog": {
+    "title": "Butiran permohonan pindaan",
+    "kindTitle": {
+      "profile": "Permohonan pindaan profil",
+      "identity_photos": "Permohonan pindaan foto identiti"
+    },
+    "info": {
+      "status": "Status permohonan",
+      "createdAt": "Tarikh permohonan",
+      "decidedBy": "Diputuskan oleh",
+      "decidedAt": "Tarikh keputusan"
+    },
+    "changesTitle": "Pindaan",
+    "changes": {
+      "field": "Medan",
+      "previous": "Data sebelumnya",
+      "next": "Data baharu",
+      "actions": "Tindakan"
+    },
+    "identityPhoto": "Foto identiti",
+    "previousIdentityPhoto": "Foto identiti sebelumnya",
+    "newIdentityPhoto": "Foto identiti baharu",
+    "save": "Simpan"
+  },
+  "fields": {
+    "age": "Umur",
+    "job": "Pekerjaan"
+  },
+  "decision": {
+    "accept": "Terima",
+    "reject": "Tolak",
+    "accepted": "Diterima",
+    "rejected": "Ditolak",
+    "acceptItem": "Terima {label}",
+    "rejectItem": "Tolak {label}",
+    "undoItem": "Batalkan keputusan untuk {label}"
+  },
+  "rejectDialog": {
+    "title": "Tolak permohonan pindaan",
+    "description": "Sila jelaskan sebab pindaan ditolak. Pengguna akan dimaklumkan tentang sebab tersebut.",
+    "reasonLabel": "Sebab penolakan",
+    "reasonPlaceholder": "Tulis sebab penolakan di sini...",
+    "submit": "Hantar"
+  },
+  "toast": {
+    "saved": "Keputusan permohonan pindaan disimpan"
+  }
+}

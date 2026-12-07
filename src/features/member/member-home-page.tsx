@@ -1,21 +1,24 @@
-import { ArrowUpLeft01Icon } from '@hugeicons/core-free-icons'
+import { ArrowUpRight01Icon } from '@hugeicons/core-free-icons'
 import { useQuery } from '@tanstack/react-query'
 import { useState } from 'react'
 import { Link } from 'react-router'
+import { useTranslations } from 'use-intl'
 
 import { paths } from '@/app/router/paths'
-import { identityStatusMeta, serviceStatusLabel } from '@/features/clients/model'
 import { Button } from '@/shared/ui/button'
 import { Icon } from '@/shared/ui/icon'
-import { Spinner } from '@/shared/ui/spinner'
+import { LoadingRegion } from '@/shared/ui/skeleton'
 import { InfoTile, StatGrid } from '@/shared/ui/stat-card'
 
 import { memberOverviewQuery } from './api'
-import { MemberHero } from './member-hero'
+import { MemberHero, MemberHeroSkeleton } from './member-hero'
 import { MemberPageHeader } from './member-page-header'
 import { PhotoConsentDialog } from './photo-consent-dialog'
 
 export function MemberHomePage() {
+  const t = useTranslations('member.home')
+  const tNav = useTranslations('nav')
+  const tLookups = useTranslations('lookups')
   const { data: overview, isPending } = useQuery(memberOverviewQuery())
   const [consentDismissed, setConsentDismissed] = useState(false)
 
@@ -26,56 +29,58 @@ export function MemberHomePage() {
 
   return (
     <>
-      <MemberPageHeader title="الرئيسية" />
+      <MemberPageHeader title={tNav('member.home')} />
 
       <div className="flex flex-col gap-4">
-        <h2 className="text-subtitle leading-normal font-medium text-ink">مرحبًا بعودتك</h2>
-        <p className="text-heading text-ink-muted">
-          هذه لوحة التحكم الرئيسية، يمكنك متابعة حسابك وترشيحاتك من هنا.
-        </p>
+        <h2 className="text-subtitle leading-normal font-medium text-ink">{t('welcome')}</h2>
+        <p className="text-heading text-ink-muted">{t('intro')}</p>
       </div>
 
-      {isPending ? <Spinner className="mx-auto mt-10 size-8 text-brand" /> : null}
+      <LoadingRegion loading={isPending} skeleton={<MemberHeroSkeleton withAction />}>
+        {needsVerification ? (
+          <MemberHero
+            title={t('verify.title')}
+            action={
+              <Button variant="dark" className="gap-3" asChild>
+                <Link to={paths.member.verification}>
+                  {t('verify.action')}
+                  <Icon icon={ArrowUpRight01Icon} size={24} mirrored />
+                </Link>
+              </Button>
+            }
+          >
+            <p>{t('verify.body')}</p>
+            {overview.documentsSubmitted ? null : (
+              <p className="text-heading">{t('verify.documentsMissing')}</p>
+            )}
+          </MemberHero>
+        ) : null}
+      </LoadingRegion>
 
-      {needsVerification ? (
-        <MemberHero
-          title="خطوة أخيرة قبل عرض ترشيحاتك"
-          action={
-            <Button variant="dark" className="gap-3" asChild>
-              <Link to={paths.member.verification}>
-                تحقق من هويتك الآن
-                <Icon icon={ArrowUpLeft01Icon} size={24} />
-              </Link>
-            </Button>
-          }
-        >
-          <p>
-            للاطلاع على الترشيحات التي اختارها لك فريقنا، يجب أولًا التحقق من هويتك، وهي خطوة سريعة وسرية تهدف
-            إلى الحفاظ على سلامتك وسلامة جميع أعضاء المنصة.
-          </p>
-          {overview.documentsSubmitted ? null : (
-            <p className="text-heading">
-              لم يتم التحقق من هويتك بعد. يُرجى إرسال صورك الآن ليتمكن فريقنا من بدء مراجعتها.
-            </p>
-          )}
-        </MemberHero>
-      ) : null}
-
-      {overview ? (
+      {isPending || overview ? (
         <StatGrid className="max-lg:grid-cols-1">
-          <InfoTile tone="pink" title="إجمالي الترشيحات" value={overview.nominationsCount} />
+          <InfoTile
+            tone="pink"
+            title={t('tiles.nominations')}
+            loading={isPending}
+            value={overview?.nominationsCount}
+          />
           <InfoTile
             tone="yellow"
-            title="حالة التحقق من الهوية"
-            value={identityStatusMeta[overview.identityStatus].label}
+            title={t('tiles.identity')}
+            loading={isPending}
+            value={overview ? tLookups(`identityStatus.${overview.identityStatus}`) : null}
           />
           <InfoTile
             tone="mauve"
-            title="حالة الخدمة"
+            title={t('tiles.service')}
+            loading={isPending}
             value={
-              overview.serviceStatus === 'not_started'
-                ? 'لم تبدأ بعد'
-                : serviceStatusLabel[overview.serviceStatus]
+              !overview
+                ? null
+                : overview.serviceStatus === 'not_started'
+                  ? t('tiles.serviceNotStarted')
+                  : tLookups(`serviceStatus.${overview.serviceStatus}`)
             }
           />
         </StatGrid>

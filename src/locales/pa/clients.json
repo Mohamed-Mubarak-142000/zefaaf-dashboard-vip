@@ -1,0 +1,106 @@
+{
+  "list": {
+    "title": "VIP ਕਲਾਇੰਟ",
+    "stats": {
+      "total": {
+        "title": "ਕੁੱਲ VIP ਕਲਾਇੰਟ",
+        "subtitle": "ਸੇਵਾ ਦੇ ਸਾਰੇ ਕਲਾਇੰਟ"
+      },
+      "active": {
+        "title": "ਸਰਗਰਮ ਸੇਵਾ",
+        "subtitle": "ਪੈਰਵੀ ਅਧੀਨ ਬੇਨਤੀਆਂ"
+      },
+      "pendingIdentity": {
+        "title": "ਪਛਾਣ ਦੀ ਤਸਦੀਕ ਦੀ ਉਡੀਕ",
+        "subtitle": "ਅਧੂਰੀ ਤਸਦੀਕ"
+      },
+      "searching": {
+        "title": "ਚੱਲ ਰਹੀ ਖੋਜ",
+        "subtitle": "ਖੋਜ ਜਾਰੀ ਹੈ"
+      }
+    },
+    "filters": {
+      "identity": {
+        "label": "ਪਛਾਣ ਦੀ ਸਥਿਤੀ",
+        "options": {
+          "all": "ਸਾਰੀਆਂ ਸਥਿਤੀਆਂ",
+          "verified": "ਤਸਦੀਕਸ਼ੁਦਾ",
+          "in_review": "ਸਮੀਖਿਆ ਅਧੀਨ",
+          "unverified": "ਗੈਰ-ਤਸਦੀਕਸ਼ੁਦਾ"
+        }
+      },
+      "service": {
+        "label": "ਸੇਵਾ ਦੀਆਂ ਸਥਿਤੀਆਂ",
+        "options": {
+          "all": "ਸਾਰੀਆਂ ਸਥਿਤੀਆਂ",
+          "active": "ਸਰਗਰਮ",
+          "awaiting_nomination": "ਨਾਮਜ਼ਦਗੀ ਦੀ ਉਡੀਕ",
+          "not_started": "ਅਜੇ ਸ਼ੁਰੂ ਨਹੀਂ ਹੋਈ"
+        }
+      },
+      "range": {
+        "label": "ਨਵੀਨਤਮ"
+      }
+    },
+    "addClient": "ਕਲਾਇੰਟ ਹੱਥੀਂ ਸ਼ਾਮਲ ਕਰੋ",
+    "columns": {
+      "name": "ਵਰਤੋਂਕਾਰ ਦਾ ਨਾਮ",
+      "contact": "ਸੰਪਰਕ",
+      "country": "ਦੇਸ਼",
+      "identity": "ਪਛਾਣ",
+      "service": "ਸੇਵਾ",
+      "createdAt": "ਬਣਾਉਣ ਦੀ ਤਾਰੀਖ",
+      "actions": "ਕਾਰਵਾਈਆਂ"
+    },
+    "empty": {
+      "noResults": "\"{query}\" ਲਈ ਕੋਈ ਨਤੀਜਾ ਨਹੀਂ ਮਿਲਿਆ।",
+      "noClients": "ਅਜੇ ਕੋਈ ਕਲਾਇੰਟ ਨਹੀਂ ਹੈ।"
+    }
+  },
+  "search": {
+    "placeholder": "ਇੱਥੇ ਕਲਾਇੰਟ ਖੋਜੋ"
+  },
+  "addDialog": {
+    "title": "VIP ਕਲਾਇੰਟ ਹੱਥੀਂ ਸ਼ਾਮਲ ਕਰੋ",
+    "notice": "ਅਜਿਹੇ ਕਲਾਇੰਟ ਨੂੰ ਸ਼ਾਮਲ ਕਰਨ ਲਈ ਜਿਸ ਨਾਲ ਪਹਿਲਾਂ WhatsApp ਰਾਹੀਂ ਸੰਪਰਕ ਹੁੰਦਾ ਰਿਹਾ ਹੈ ਅਤੇ ਜੋ ਸੇਵਾ ਲਈ ਭੁਗਤਾਨ ਕਰ ਚੁੱਕਾ ਹੈ — ਸਥਾਨਕ ਏਜੰਟ ਕੋਡ ਦੀ ਲੋੜ ਨਹੀਂ। ਉਸ ਲਈ ਖਾਤਾ ਬਣਾਇਆ ਜਾਵੇਗਾ ਅਤੇ ਲੌਗਇਨ ਵੇਰਵੇ ਉਸਦੀ ਈਮੇਲ 'ਤੇ ਭੇਜੇ ਜਾਣਗੇ।",
+    "fields": {
+      "name": {
+        "label": "ਪੂਰਾ ਨਾਮ",
+        "placeholder": "ਪੂਰਾ ਨਾਮ ਦਰਜ ਕਰੋ"
+      },
+      "email": {
+        "label": "ਈਮੇਲ",
+        "placeholder": "ਈਮੇਲ ਦਰਜ ਕਰੋ"
+      },
+      "dialCode": {
+        "label": "ਡਾਇਲ ਕੋਡ"
+      },
+      "phone": {
+        "label": "ਫ਼ੋਨ",
+        "placeholder": "ਫ਼ੋਨ ਨੰਬਰ ਦਰਜ ਕਰੋ"
+      },
+      "gender": {
+        "label": "ਲਿੰਗ"
+      },
+      "country": {
+        "label": "ਦੇਸ਼"
+      },
+      "nationality": {
+        "label": "ਕੌਮੀਅਤ"
+      },
+      "serviceStartAt": {
+        "label": "ਸੇਵਾ ਸ਼ੁਰੂ ਹੋਣ ਦੀ ਤਾਰੀਖ",
+        "hint": "WhatsApp ਰਾਹੀਂ ਅਸਲ ਭੁਗਤਾਨ ਦੀ ਤਾਰੀਖ — ਸੇਵਾ ਦੀ ਮਿਆਦ ਇਸ ਤਾਰੀਖ ਤੋਂ ਤਿੰਨ ਮਹੀਨੇ ਗਿਣੀ ਜਾਂਦੀ ਹੈ।",
+        "placeholder": "ਸੇਵਾ ਸ਼ੁਰੂ ਹੋਣ ਦੀ ਤਾਰੀਖ ਦਰਜ ਕਰੋ"
+      }
+    },
+    "submit": "ਖਾਤਾ ਬਣਾਓ ਅਤੇ ਲੌਗਇਨ ਵੇਰਵੇ ਭੇਜੋ"
+  },
+  "toasts": {
+    "clientCreated": "ਖਾਤਾ ਬਣ ਗਿਆ ਅਤੇ ਲੌਗਇਨ ਵੇਰਵੇ ਭੇਜ ਦਿੱਤੇ ਗਏ",
+    "profileSaved": "ਪ੍ਰੋਫਾਈਲ ਸੇਵ ਹੋ ਗਈ",
+    "documentsUploaded": "ਤਸਵੀਰਾਂ ਅੱਪਲੋਡ ਹੋ ਗਈਆਂ ਅਤੇ ਪਛਾਣ ਦੀ ਤਸਦੀਕ ਹੋ ਗਈ",
+    "preferencesSaved": "ਜਾਣਕਾਰੀ ਅਤੇ ਤਰਜੀਹਾਂ ਸੇਵ ਹੋ ਗਈਆਂ",
+    "matchesReviewed": "{count, plural, =1 {ਉਮੀਦਵਾਰ ਨੂੰ} other {{countLabel} ਉਮੀਦਵਾਰਾਂ ਨੂੰ}} {decision, select, accepted {ਸਵੀਕਾਰ ਕੀਤਾ ਗਿਆ} other {ਰੱਦ ਕੀਤਾ ਗਿਆ}}"
+  }
+}

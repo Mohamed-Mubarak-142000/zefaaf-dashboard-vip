@@ -1,0 +1,140 @@
+{
+  "fields": {
+    "age": "อายุ",
+    "maritalStatus": "สถานภาพสมรส",
+    "education": "ระดับการศึกษา",
+    "jobLevel": "ระดับตำแหน่งงาน",
+    "height": "ส่วนสูง",
+    "weight": "น้ำหนัก",
+    "health": "สถานะสุขภาพ",
+    "religiosity": "ความเคร่งครัดทางศาสนา",
+    "smoking": "การสูบบุหรี่",
+    "alcohol": "แอลกอฮอล์",
+    "alcoholConsumption": "การดื่มแอลกอฮอล์",
+    "skinColor": "สีผิว",
+    "marriageReadiness": "ความพร้อมในการแต่งงาน",
+    "relocation": "แผนการย้ายไปอยู่ที่อื่น",
+    "relocationPlans": "แผนการย้ายและที่พักอาศัย",
+    "traits": "ลักษณะนิสัย",
+    "interests": "ความสนใจส่วนตัว",
+    "housing": "สถานะที่อยู่อาศัย",
+    "income": "รายได้ต่อเดือน",
+    "dowry": "มะฮัร (สินสอด)",
+    "gold": "ทองคำ",
+    "jobStability": "ความมั่นคงในงาน",
+    "maxAge": "อายุสูงสุด",
+    "minAge": "อายุต่ำสุด",
+    "countries": "ประเทศ",
+    "nationalities": "สัญชาติ",
+    "excludedNationalities": "สัญชาติที่ยกเว้น",
+    "marriageType": "รูปแบบการแต่งงาน",
+    "familyPlans": "แผนการสร้างครอบครัว",
+    "minHeight": "ส่วนสูงต่ำสุด",
+    "maxHeight": "ส่วนสูงสูงสุด"
+  },
+  "units": {
+    "cm": "ซม.",
+    "kg": "กก."
+  },
+  "options": {
+    "maritalStatus": {
+      "single": "โสด",
+      "divorced": "หย่าร้าง",
+      "widowed": "หม้าย"
+    },
+    "education": {
+      "highSchool": "มัธยมศึกษา",
+      "diploma": "อนุปริญญา",
+      "bachelor": "ปริญญาตรี",
+      "master": "ปริญญาโท",
+      "doctorate": "ปริญญาเอก"
+    },
+    "jobLevel": {
+      "student": "นักศึกษา",
+      "employee": "พนักงาน",
+      "manager": "ผู้จัดการ",
+      "businessOwner": "เจ้าของธุรกิจ",
+      "unemployed": "ไม่ได้ทำงาน"
+    },
+    "health": {
+      "healthy": "สุขภาพดี",
+      "chronicIllness": "โรคเรื้อรัง",
+      "disability": "ความพิการ"
+    },
+    "religiosity": {
+      "veryCommitted": "เคร่งครัดมาก",
+      "committed": "เคร่งครัด",
+      "moderate": "เคร่งครัดปานกลาง"
+    },
+    "frequency": {
+      "yes": "ใช่",
+      "no": "ไม่",
+      "sometimes": "บางครั้ง"
+    },
+    "skinColor": {
+      "fair": "ผิวขาว",
+      "wheatish": "ผิวสองสี",
+      "tan": "ผิวแทน",
+      "dark": "ผิวคล้ำ"
+    },
+    "marriageReadiness": {
+      "immediately": "ทันที",
+      "withinSixMonths": "ภายใน 6 เดือน",
+      "withinYear": "ภายใน 1 ปี",
+      "undecided": "ยังไม่แน่นอน"
+    },
+    "relocation": {
+      "willing": "พร้อมย้าย",
+      "notWilling": "ไม่พร้อม",
+      "depends": "ขึ้นอยู่กับสถานการณ์"
+    },
+    "traits": {
+      "calm": "ใจเย็น",
+      "social": "ชอบเข้าสังคม",
+      "ambitious": "มีความทะเยอทะยาน",
+      "cheerful": "ร่าเริง"
+    },
+    "interests": {
+      "reading": "การอ่าน",
+      "travel": "การท่องเที่ยว",
+      "sports": "กีฬา",
+      "arts": "ศิลปะ"
+    },
+    "housing": {
+      "owned": "เป็นเจ้าของ",
+      "rented": "เช่า",
+      "withFamily": "อยู่กับครอบครัว"
+    },
+    "income": {
+      "under1000": "ต่ำกว่า 1000$",
+      "from1000To3000": "1000$ - 3000$",
+      "from3000To6000": "3000$ - 6000$",
+      "over6000": "มากกว่า 6000$"
+    },
+    "dowry": {
+      "symbolic": "เชิงสัญลักษณ์",
+      "moderate": "ปานกลาง",
+      "negotiable": "ตามตกลง"
+    },
+    "gold": {
+      "notRequired": "ไม่จำเป็น",
+      "symbolicSet": "เครื่องประดับเชิงสัญลักษณ์",
+      "negotiable": "ตามตกลง"
+    },
+    "jobStability": {
+      "stable": "มั่นคง",
+      "unstable": "ไม่มั่นคง",
+      "freelance": "อาชีพอิสระ"
+    },
+    "marriageType": {
+      "traditional": "การแต่งงานแบบดั้งเดิม",
+      "withResidence": "การแต่งงานพร้อมอยู่ร่วมกัน",
+      "remote": "การแต่งงานทางไกล"
+    },
+    "familyPlans": {
+      "wantsChildren": "ต้องการมีบุตร",
+      "noChildren": "ไม่ต้องการ",
+      "later": "ภายหลัง"
+    }
+  }
+}

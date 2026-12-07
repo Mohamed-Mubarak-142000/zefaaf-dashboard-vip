@@ -1,0 +1,106 @@
+{
+  "list": {
+    "title": "Klien VIP",
+    "stats": {
+      "total": {
+        "title": "Total klien VIP",
+        "subtitle": "Semua klien layanan"
+      },
+      "active": {
+        "title": "Layanan aktif",
+        "subtitle": "Permintaan dalam proses"
+      },
+      "pendingIdentity": {
+        "title": "Menunggu verifikasi identitas",
+        "subtitle": "Verifikasi belum lengkap"
+      },
+      "searching": {
+        "title": "Pencarian berjalan",
+        "subtitle": "Sedang mencari"
+      }
+    },
+    "filters": {
+      "identity": {
+        "label": "Status identitas",
+        "options": {
+          "all": "Semua status",
+          "verified": "Terverifikasi",
+          "in_review": "Sedang ditinjau",
+          "unverified": "Belum terverifikasi"
+        }
+      },
+      "service": {
+        "label": "Status layanan",
+        "options": {
+          "all": "Semua status",
+          "active": "Aktif",
+          "awaiting_nomination": "Menunggu nominasi",
+          "not_started": "Belum dimulai"
+        }
+      },
+      "range": {
+        "label": "Terbaru"
+      }
+    },
+    "addClient": "Tambah klien manual",
+    "columns": {
+      "name": "Nama pengguna",
+      "contact": "Kontak",
+      "country": "Negara",
+      "identity": "Identitas",
+      "service": "Layanan",
+      "createdAt": "Tanggal dibuat",
+      "actions": "Tindakan"
+    },
+    "empty": {
+      "noResults": "Tidak ada hasil untuk \"{query}\".",
+      "noClients": "Belum ada klien."
+    }
+  },
+  "search": {
+    "placeholder": "Cari klien di sini"
+  },
+  "addDialog": {
+    "title": "Tambah klien VIP secara manual",
+    "notice": "Untuk menambahkan klien yang sebelumnya dihubungi melalui WhatsApp dan sudah membayar layanan — tidak memerlukan kode agen lokal. Akun akan dibuat untuknya dan data login dikirim ke emailnya.",
+    "fields": {
+      "name": {
+        "label": "Nama lengkap",
+        "placeholder": "Masukkan nama lengkap"
+      },
+      "email": {
+        "label": "Email",
+        "placeholder": "Masukkan alamat email"
+      },
+      "dialCode": {
+        "label": "Kode telepon"
+      },
+      "phone": {
+        "label": "Telepon",
+        "placeholder": "Masukkan nomor telepon"
+      },
+      "gender": {
+        "label": "Jenis kelamin"
+      },
+      "country": {
+        "label": "Negara"
+      },
+      "nationality": {
+        "label": "Kewarganegaraan"
+      },
+      "serviceStartAt": {
+        "label": "Tanggal mulai layanan",
+        "hint": "Tanggal pembayaran sebenarnya melalui WhatsApp — masa layanan dihitung tiga bulan sejak tanggal ini.",
+        "placeholder": "Masukkan tanggal mulai layanan"
+      }
+    },
+    "submit": "Buat akun dan kirim data login"
+  },
+  "toasts": {
+    "clientCreated": "Akun dibuat dan data login telah dikirim",
+    "profileSaved": "Profil disimpan",
+    "documentsUploaded": "Foto diunggah dan identitas terverifikasi",
+    "preferencesSaved": "Data dan preferensi disimpan",
+    "matchesReviewed": "{count, plural, =1 {Kandidat} other {{countLabel} kandidat}} {decision, select, accepted {diterima} other {ditolak}}"
+  }
+}

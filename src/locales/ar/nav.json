@@ -1,0 +1,25 @@
+{
+  "menu": "القائمة",
+  "expand": "توسيع القائمة",
+  "collapse": "طي القائمة",
+  "signOut": "تسجيل الخروج",
+  "lockedHint": "سيتاح بعد التحقق من هويتك",
+  "attention": "خطوة مطلوبة",
+  "support": {
+    "home": "الرئيسية",
+    "clients": "عملاء VIP",
+    "nominations": "الترشيحات المعلقة",
+    "introductions": "طلبات التعارف",
+    "editRequests": "طلبات تعديل البيانات"
+  },
+  "member": {
+    "home": "الرئيسية",
+    "profile": "الملف الشخصي",
+    "verification": "التحقق من الهوية",
+    "nominations": "ترشيحاتك",
+    "requests": "الطلبات",
+    "subscription": "الاشتراك",
+    "support": "تواصل مع الدعم",
+    "password": "تغيير كلمة المرور"
+  }
+}

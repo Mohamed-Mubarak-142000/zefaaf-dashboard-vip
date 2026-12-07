@@ -1,0 +1,25 @@
+{
+  "menu": "Menu",
+  "expand": "Bentangkan menu",
+  "collapse": "Ciutkan menu",
+  "signOut": "Keluar",
+  "lockedHint": "Tersedia setelah identitas Anda diverifikasi",
+  "attention": "Tindakan diperlukan",
+  "support": {
+    "home": "Beranda",
+    "clients": "Klien VIP",
+    "nominations": "Nominasi tertunda",
+    "introductions": "Permintaan perkenalan",
+    "editRequests": "Permintaan ubah data"
+  },
+  "member": {
+    "home": "Beranda",
+    "profile": "Profil",
+    "verification": "Verifikasi identitas",
+    "nominations": "Nominasi Anda",
+    "requests": "Permintaan",
+    "subscription": "Langganan",
+    "support": "Hubungi dukungan",
+    "password": "Ubah kata sandi"
+  }
+}

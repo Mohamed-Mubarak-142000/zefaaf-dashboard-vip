@@ -1,23 +1,27 @@
 import { Call02Icon, Copy01Icon, Mail01Icon, ViewIcon } from '@hugeicons/core-free-icons'
 import { useState } from 'react'
 import { toast } from 'sonner'
+import { useTranslations } from 'use-intl'
 
-import { genderOptions, labelOf } from '@/shared/config/lookups'
+import { cn } from '@/shared/lib/cn'
 import { Avatar } from '@/shared/ui/avatar'
 import { Tag } from '@/shared/ui/badge'
 import { Button } from '@/shared/ui/button'
 import { Icon } from '@/shared/ui/icon'
 import { Panel } from '@/shared/ui/panel'
+import { LoadingRegion, Skeleton } from '@/shared/ui/skeleton'
 
-import { photoVisibilityLabel, serviceStatusLabel, type ClientProfile } from '../model'
+import type { ClientProfile } from '../model'
 import { CredentialsDialog } from './credentials-dialog'
 
 export function ClientHeaderCard({ client }: { client: ClientProfile }) {
+  const t = useTranslations('clientDetails.header')
+  const tLookups = useTranslations('lookups')
   const [credentialsOpen, setCredentialsOpen] = useState(false)
 
   const copyEmail = async () => {
     await navigator.clipboard.writeText(client.email)
-    toast.success('تم نسخ البريد الإلكتروني')
+    toast.success(t('emailCopied'))
   }
 
   return (
@@ -28,7 +32,7 @@ export function ClientHeaderCard({ client }: { client: ClientProfile }) {
           <p className="text-body text-ink">{client.name}</p>
         </div>
         <Button variant="outline" size="sm" className="text-caption" onClick={() => setCredentialsOpen(true)}>
-          عرض كلمة المرور
+          {t('showPassword')}
           <Icon icon={ViewIcon} size={24} />
         </Button>
       </div>
@@ -40,7 +44,7 @@ export function ClientHeaderCard({ client }: { client: ClientProfile }) {
           <button
             type="button"
             onClick={copyEmail}
-            aria-label="نسخ البريد الإلكتروني"
+            aria-label={t('copyEmail')}
             className="ms-6 cursor-pointer text-ink hover:text-brand"
           >
             <Icon icon={Copy01Icon} size={24} />
@@ -53,27 +57,55 @@ export function ClientHeaderCard({ client }: { client: ClientProfile }) {
         </li>
         <li>
           <Tag tone="neutral" size="lg">
-            {labelOf(genderOptions, client.gender)}
+            {tLookups(`gender.${client.gender}`)}
           </Tag>
         </li>
         <li>
           <Tag tone="neutral" size="lg">
-            {client.documentsSubmitted ? 'تم التقديم' : 'لم يُقدَّم'}
+            {client.documentsSubmitted ? t('documents.submitted') : t('documents.notSubmitted')}
           </Tag>
         </li>
         <li>
           <Tag tone="neutral" size="lg">
-            {serviceStatusLabel[client.serviceStatus]}
+            {tLookups(`serviceStatus.${client.serviceStatus}`)}
           </Tag>
         </li>
         <li>
           <Tag tone="neutral" size="lg">
-            {photoVisibilityLabel[client.photoVisibility]}
+            {tLookups(`photoVisibility.${client.photoVisibility}`)}
           </Tag>
         </li>
       </ul>
 
       <CredentialsDialog clientId={client.id} open={credentialsOpen} onOpenChange={setCredentialsOpen} />
     </Panel>
+  )
+}
+
+/** Same footprint as the header card while the client loads. */
+export function ClientHeaderCardSkeleton() {
+  const chipWidths = ['w-64', 'w-40', 'w-16', 'w-24', 'w-28', 'w-32']
+  return (
+    <LoadingRegion
+      loading
+      skeleton={
+        <Panel className="flex flex-col gap-4 p-4">
+          <div className="flex items-center justify-between gap-4">
+            <div className="flex items-center gap-2">
+              <Skeleton className="size-[29px] rounded-full" />
+              <Skeleton className="h-4 w-36" />
+            </div>
+            <Skeleton className="h-8 w-32 rounded-full" />
+          </div>
+          <div className="flex flex-wrap items-center gap-3">
+            {chipWidths.map((width) => (
+              <Skeleton key={width} className={cn('h-10 rounded-full', width)} />
+            ))}
+          </div>
+        </Panel>
+      }
+    >
+      {null}
+    </LoadingRegion>
   )
 }

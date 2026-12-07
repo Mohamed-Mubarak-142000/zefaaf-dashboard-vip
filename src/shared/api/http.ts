@@ -1,6 +1,7 @@
 import axios, { AxiosError } from 'axios'
 
 import { env } from '@/shared/config/env'
+import { getActiveLocale, getTranslator } from '@/shared/i18n/messages'
 import { useSessionStore } from '@/shared/session/session-store'
 
 export const http = axios.create({
@@ -13,6 +14,7 @@ export const http = axios.create({
 http.interceptors.request.use((config) => {
   const token = useSessionStore.getState().token
   if (token) config.headers.Authorization = `Bearer ${token}`
+  config.headers['Accept-Language'] = getActiveLocale()
   return config
 })
 
@@ -36,7 +38,7 @@ export class ApiError extends Error {
 function toApiError(error: unknown): ApiError {
   if (error instanceof AxiosError) {
     const data = error.response?.data as { message?: string } | undefined
-    return new ApiError(data?.message ?? 'حدث خطأ غير متوقع، حاول مرة أخرى.', error.response?.status)
+    return new ApiError(data?.message ?? getTranslator()('common.errors.unexpected'), error.response?.status)
   }
-  return new ApiError('حدث خطأ غير متوقع، حاول مرة أخرى.')
+  return new ApiError(getTranslator()('common.errors.unexpected'))
 }

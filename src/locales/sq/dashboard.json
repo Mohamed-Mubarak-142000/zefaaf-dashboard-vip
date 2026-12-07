@@ -1,0 +1,35 @@
+{
+  "title": "Kreu",
+  "stats": {
+    "totalVip": {
+      "title": "Gjithsej klientë VIP",
+      "subtitle": "Të gjithë klientët e shërbimit"
+    },
+    "activeService": {
+      "title": "Shërbim aktiv",
+      "subtitle": "Kërkesa në proces"
+    },
+    "pendingIdentity": {
+      "title": "Në pritje të verifikimit të identitetit",
+      "subtitle": "Verifikim i paplotë"
+    },
+    "pendingNominations": {
+      "title": "Propozime në pritje",
+      "subtitle": "Në pritje të shqyrtimit"
+    },
+    "pendingIntroductions": {
+      "title": "Kërkesa për njohje në pritje",
+      "subtitle": "Në pritje të përgjigjes"
+    }
+  },
+  "awaitingReview": {
+    "title": "Klientë në pritje të shqyrtimit të propozimeve",
+    "bestMatch": "Përputhja më e mirë: {match}",
+    "empty": "Asnjë klient nuk pret shqyrtim."
+  },
+  "pendingIntroductions": {
+    "title": "Kërkesa për njohje në pritje të shqyrtimit",
+    "meta": "{candidate} · {time}",
+    "empty": "Asnjë kërkesë për njohje në pritje."
+  }
+}

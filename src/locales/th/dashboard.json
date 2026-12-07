@@ -1,0 +1,35 @@
+{
+  "title": "หน้าหลัก",
+  "stats": {
+    "totalVip": {
+      "title": "ลูกค้า VIP ทั้งหมด",
+      "subtitle": "ลูกค้าบริการทั้งหมด"
+    },
+    "activeService": {
+      "title": "บริการที่ใช้งานอยู่",
+      "subtitle": "คำขอที่กำลังติดตาม"
+    },
+    "pendingIdentity": {
+      "title": "รอการยืนยันตัวตน",
+      "subtitle": "ยืนยันไม่สมบูรณ์"
+    },
+    "pendingNominations": {
+      "title": "การเสนอชื่อที่รอดำเนินการ",
+      "subtitle": "รอการตรวจสอบ"
+    },
+    "pendingIntroductions": {
+      "title": "คำขอทำความรู้จักที่รอดำเนินการ",
+      "subtitle": "รอการตอบกลับ"
+    }
+  },
+  "awaitingReview": {
+    "title": "ลูกค้าที่รอตรวจสอบการเสนอชื่อ",
+    "bestMatch": "ตรงกันมากที่สุด: {match}",
+    "empty": "ไม่มีลูกค้าที่รอการตรวจสอบ"
+  },
+  "pendingIntroductions": {
+    "title": "คำขอทำความรู้จักที่รอการตรวจสอบ",
+    "meta": "{candidate} · {time}",
+    "empty": "ไม่มีคำขอทำความรู้จักที่รอดำเนินการ"
+  }
+}

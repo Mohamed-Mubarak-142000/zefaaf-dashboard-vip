@@ -1,0 +1,39 @@
+{
+  "title": "Mga kahilingan sa pagpapakilala",
+  "stats": {
+    "pending": {
+      "title": "Mga nakabinbing kahilingan",
+      "subtitle": "Lahat ng nakabinbing kahilingan"
+    },
+    "accepted": {
+      "title": "Mga tinanggap na kahilingan",
+      "subtitle": "Lahat ng tinanggap na kahilingan"
+    },
+    "rejected": {
+      "title": "Mga tinanggihang kahilingan",
+      "subtitle": "Lahat ng tinanggihang kahilingan"
+    }
+  },
+  "filters": {
+    "status": "Status ng kahilingan",
+    "source": "Uri ng kahilingan",
+    "date": "Petsa ng kahilingan",
+    "allStatuses": "Lahat ng status",
+    "allSources": "Lahat"
+  },
+  "columns": {
+    "requester": "Humiling",
+    "candidate": "Kandidato",
+    "source": "Uri ng kahilingan",
+    "createdAt": "Petsa ng kahilingan",
+    "status": "Status ng kahilingan",
+    "actions": "Mga aksyon"
+  },
+  "detailsSoon": "Malapit nang maging available ang mga detalye ng kahilingan",
+  "empty": {
+    "all": "Walang kahilingan sa pagpapakilala.",
+    "pending": "Walang nakabinbing kahilingan sa pagpapakilala.",
+    "accepted": "Walang tinanggap na kahilingan sa pagpapakilala.",
+    "rejected": "Walang tinanggihang kahilingan sa pagpapakilala."
+  }
+}

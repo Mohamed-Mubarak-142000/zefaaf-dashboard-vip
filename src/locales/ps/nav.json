@@ -1,0 +1,25 @@
+{
+  "menu": "مېنو",
+  "expand": "مېنو پراخول",
+  "collapse": "مېنو راټولول",
+  "signOut": "وتل",
+  "lockedHint": "ستاسو د پېژندنې له تصدیق وروسته به شتون ولري",
+  "attention": "اړین ګام",
+  "support": {
+    "home": "کور پاڼه",
+    "clients": "VIP مشتریان",
+    "nominations": "پاتې وړاندیزونه",
+    "introductions": "د پېژندګلوۍ غوښتنې",
+    "editRequests": "د معلوماتو د سمون غوښتنې"
+  },
+  "member": {
+    "home": "کور پاڼه",
+    "profile": "پروفایل",
+    "verification": "د پېژندنې تصدیق",
+    "nominations": "ستاسو وړاندیزونه",
+    "requests": "غوښتنې",
+    "subscription": "ګډون",
+    "support": "له ملاتړ سره اړیکه",
+    "password": "پټنوم بدلول"
+  }
+}

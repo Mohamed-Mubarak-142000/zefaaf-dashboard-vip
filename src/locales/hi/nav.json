@@ -1,0 +1,25 @@
+{
+  "menu": "मेनू",
+  "expand": "मेनू फैलाएँ",
+  "collapse": "मेनू समेटें",
+  "signOut": "साइन आउट",
+  "lockedHint": "पहचान सत्यापन के बाद उपलब्ध होगा",
+  "attention": "कार्रवाई आवश्यक",
+  "support": {
+    "home": "होम",
+    "clients": "VIP क्लाइंट",
+    "nominations": "लंबित नामांकन",
+    "introductions": "परिचय अनुरोध",
+    "editRequests": "डेटा संपादन अनुरोध"
+  },
+  "member": {
+    "home": "होम",
+    "profile": "प्रोफ़ाइल",
+    "verification": "पहचान सत्यापन",
+    "nominations": "आपके नामांकन",
+    "requests": "अनुरोध",
+    "subscription": "सदस्यता",
+    "support": "सहायता से संपर्क करें",
+    "password": "पासवर्ड बदलें"
+  }
+}

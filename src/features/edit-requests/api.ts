@@ -1,21 +1,20 @@
 import { keepPreviousData, queryOptions, useMutation, useQueryClient } from '@tanstack/react-query'
 import { toast } from 'sonner'
+import { useTranslations } from 'use-intl'
 import { z } from 'zod'
 
 import { http } from '@/shared/api/http'
 import { DEFAULT_PAGE_SIZE, type Paginated } from '@/shared/api/types'
 import type { ReviewStatus } from '@/shared/config/lookups'
 
+/** Labels: `editRequests.kind.*`. */
 export type EditRequestKind = 'profile' | 'identity_photos'
 export type ChangeDecision = 'accepted' | 'rejected'
 
-export const editRequestKindLabel: Record<EditRequestKind, string> = {
-  profile: 'تعديل البيانات الشخصية',
-  identity_photos: 'تعديل صور الهوية',
-}
-
 export interface FieldChange {
+  /** Field key (e.g. `age`); translated via `editRequests.fields.*` when known. */
   id: string
+  /** Display name from the server, used when the key has no translation. */
   label: string
   previous: string
   next: string
@@ -90,11 +89,12 @@ export interface EditRequestReview {
 
 export function useReviewEditRequest(id: string) {
   const queryClient = useQueryClient()
+  const t = useTranslations('editRequests.toast')
   return useMutation({
     mutationFn: async (review: EditRequestReview) =>
       (await http.post<EditRequest>(`/support/edit-requests/${id}/review`, review)).data,
     onSuccess: (request) => {
-      toast.success('تم حفظ قرار طلب التعديل')
+      toast.success(t('saved'))
       queryClient.setQueryData(editRequestKeys.detail(id), request)
       return queryClient.invalidateQueries({ queryKey: editRequestKeys.all })
     },

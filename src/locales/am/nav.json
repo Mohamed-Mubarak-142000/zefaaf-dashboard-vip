@@ -1,0 +1,25 @@
+{
+  "menu": "ምናሌ",
+  "expand": "ምናሌውን ዘርጋ",
+  "collapse": "ምናሌውን ሰብስብ",
+  "signOut": "ውጣ",
+  "lockedHint": "ማንነትዎ ከተረጋገጠ በኋላ ይገኛል",
+  "attention": "እርምጃ ያስፈልጋል",
+  "support": {
+    "home": "መነሻ",
+    "clients": "የVIP ደንበኞች",
+    "nominations": "በመጠባበቅ ላይ ያሉ ጥቆማዎች",
+    "introductions": "የትውውቅ ጥያቄዎች",
+    "editRequests": "የመረጃ ማስተካከያ ጥያቄዎች"
+  },
+  "member": {
+    "home": "መነሻ",
+    "profile": "መገለጫ",
+    "verification": "የማንነት ማረጋገጫ",
+    "nominations": "የእርስዎ ጥቆማዎች",
+    "requests": "ጥያቄዎች",
+    "subscription": "ደንበኝነት ምዝገባ",
+    "support": "ድጋፍን ያግኙ",
+    "password": "የይለፍ ቃል ቀይር"
+  }
+}

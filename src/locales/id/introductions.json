@@ -1,0 +1,39 @@
+{
+  "title": "Permintaan perkenalan",
+  "stats": {
+    "pending": {
+      "title": "Permintaan tertunda",
+      "subtitle": "Semua permintaan tertunda"
+    },
+    "accepted": {
+      "title": "Permintaan diterima",
+      "subtitle": "Semua permintaan yang diterima"
+    },
+    "rejected": {
+      "title": "Permintaan ditolak",
+      "subtitle": "Semua permintaan yang ditolak"
+    }
+  },
+  "filters": {
+    "status": "Status permintaan",
+    "source": "Jenis permintaan",
+    "date": "Tanggal permintaan",
+    "allStatuses": "Semua status",
+    "allSources": "Semua"
+  },
+  "columns": {
+    "requester": "Pemohon",
+    "candidate": "Kandidat",
+    "source": "Jenis permintaan",
+    "createdAt": "Tanggal permintaan",
+    "status": "Status permintaan",
+    "actions": "Tindakan"
+  },
+  "detailsSoon": "Detail permintaan akan segera tersedia",
+  "empty": {
+    "all": "Tidak ada permintaan perkenalan.",
+    "pending": "Tidak ada permintaan perkenalan yang tertunda.",
+    "accepted": "Tidak ada permintaan perkenalan yang diterima.",
+    "rejected": "Tidak ada permintaan perkenalan yang ditolak."
+  }
+}

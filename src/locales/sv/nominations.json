@@ -1,0 +1,30 @@
+{
+  "title": "Väntande nomineringar",
+  "stats": {
+    "clientsAwaiting": {
+      "title": "VIP-kunder som inväntar granskning",
+      "subtitle": "Alla kunder i tjänsten"
+    },
+    "totalPending": {
+      "title": "Totalt antal väntande kandidater",
+      "subtitle": "Alla kunder i tjänsten"
+    },
+    "averagePerClient": {
+      "title": "Genomsnitt per kund",
+      "subtitle": "Alla kunder i tjänsten"
+    }
+  },
+  "sort": {
+    "label": "Sortera efter",
+    "count": "Antal väntande kandidater",
+    "oldest": "Äldsta väntande nominering",
+    "match": "Bästa matchning"
+  },
+  "empty": "Inga väntande nomineringar.",
+  "card": {
+    "pendingCount": "{count, plural, one {{countLabel} väntande kandidat} other {{countLabel} väntande kandidater}}",
+    "oldestPending": "Äldsta väntande nominering: {time}",
+    "bestMatch": "Bästa matchning: {match}",
+    "review": "Granska nomineringar för {name}"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "title": "होम",
+  "stats": {
+    "totalVip": {
+      "title": "कुल VIP क्लाइंट",
+      "subtitle": "सेवा के सभी क्लाइंट"
+    },
+    "activeService": {
+      "title": "सक्रिय सेवा",
+      "subtitle": "प्रगति में अनुरोध"
+    },
+    "pendingIdentity": {
+      "title": "पहचान सत्यापन की प्रतीक्षा",
+      "subtitle": "सत्यापन अधूरा"
+    },
+    "pendingNominations": {
+      "title": "लंबित नामांकन",
+      "subtitle": "समीक्षा की प्रतीक्षा"
+    },
+    "pendingIntroductions": {
+      "title": "लंबित परिचय अनुरोध",
+      "subtitle": "जवाब की प्रतीक्षा"
+    }
+  },
+  "awaitingReview": {
+    "title": "नामांकन समीक्षा की प्रतीक्षा में क्लाइंट",
+    "bestMatch": "सर्वश्रेष्ठ मिलान: {match}",
+    "empty": "कोई क्लाइंट समीक्षा की प्रतीक्षा में नहीं है।"
+  },
+  "pendingIntroductions": {
+    "title": "समीक्षा की प्रतीक्षा में परिचय अनुरोध",
+    "meta": "{candidate} · {time}",
+    "empty": "कोई लंबित परिचय अनुरोध नहीं है।"
+  }
+}

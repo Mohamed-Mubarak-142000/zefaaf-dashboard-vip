@@ -1,0 +1,36 @@
+{
+  "comingSoon": {
+    "fallbackTitle": "Binnenkort beschikbaar",
+    "message": "Dit onderdeel is in ontwikkeling en is binnenkort beschikbaar."
+  },
+  "home": {
+    "welcome": "Welkom terug",
+    "intro": "Dit is uw hoofddashboard. Hier kunt u uw account en uw voordrachten volgen.",
+    "verify": {
+      "title": "Nog één stap voordat u uw voordrachten kunt bekijken",
+      "body": "Om de voordrachten te zien die ons team voor u heeft geselecteerd, moet u eerst uw identiteit verifiëren. Dit is een snelle, vertrouwelijke stap die u en alle leden van het platform helpt te beschermen.",
+      "documentsMissing": "Uw identiteit is nog niet geverifieerd. Stuur nu uw foto's, zodat ons team met de beoordeling kan beginnen.",
+      "action": "Verifieer nu uw identiteit"
+    },
+    "tiles": {
+      "nominations": "Totaal voordrachten",
+      "identity": "Status identiteitsverificatie",
+      "service": "Dienststatus",
+      "serviceNotStarted": "Nog niet gestart"
+    }
+  },
+  "subscription": {
+    "notStarted": {
+      "title": "Uw dienst is nog niet gestart",
+      "body": "Uw dienstperiode (drie volle maanden) begint zodra u uw eerste door het supportteam goedgekeurde voordracht ontvangt. De tijd die nodig is voor de identiteitsverificatie en het zoeken naar de beste kandidaten telt niet mee voor uw dienstperiode."
+    },
+    "serviceStatus": "Dienststatus: {status}"
+  },
+  "photoConsent": {
+    "question": "Gaat u ermee akkoord dat uw profielfoto aan mannelijke kandidaten wordt getoond?",
+    "body": "Profielen met een foto wekken meer vertrouwen en interesse bij kandidaten, wat de kans op acceptatie en reacties vergroot. Kies wat bij u past.",
+    "accept": "Ja, ik ga akkoord met het tonen van mijn foto",
+    "decline": "Nee, ik verberg mijn foto liever",
+    "saved": "Uw keuze is opgeslagen"
+  }
+}

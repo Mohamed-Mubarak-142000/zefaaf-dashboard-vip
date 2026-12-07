@@ -1,0 +1,30 @@
+{
+  "title": "लंबित नामांकन",
+  "stats": {
+    "clientsAwaiting": {
+      "title": "समीक्षा की प्रतीक्षा में VIP क्लाइंट",
+      "subtitle": "सेवा के सभी क्लाइंट"
+    },
+    "totalPending": {
+      "title": "कुल लंबित उम्मीदवार",
+      "subtitle": "सेवा के सभी क्लाइंट"
+    },
+    "averagePerClient": {
+      "title": "प्रति क्लाइंट औसत",
+      "subtitle": "सेवा के सभी क्लाइंट"
+    }
+  },
+  "sort": {
+    "label": "इसके अनुसार क्रमबद्ध करें",
+    "count": "लंबित उम्मीदवारों की संख्या",
+    "oldest": "सबसे पुराना लंबित नामांकन",
+    "match": "सर्वश्रेष्ठ मिलान"
+  },
+  "empty": "कोई लंबित नामांकन नहीं है।",
+  "card": {
+    "pendingCount": "{count, plural, one {{countLabel} लंबित उम्मीदवार} other {{countLabel} लंबित उम्मीदवार}}",
+    "oldestPending": "सबसे पुराना लंबित नामांकन: {time}",
+    "bestMatch": "सर्वश्रेष्ठ मिलान: {match}",
+    "review": "{name} के नामांकनों की समीक्षा करें"
+  }
+}

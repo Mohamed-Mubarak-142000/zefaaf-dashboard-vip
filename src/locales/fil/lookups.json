@@ -1,0 +1,50 @@
+{
+  "gender": {
+    "female": "Babae",
+    "male": "Lalaki"
+  },
+  "governorate": {
+    "cairo": "Cairo",
+    "giza": "Giza",
+    "alex": "Alexandria",
+    "riyadh": "Riyadh",
+    "jeddah": "Jeddah"
+  },
+  "reviewStatus": {
+    "accepted": "Tinanggap",
+    "pending": "Nakabinbin",
+    "rejected": "Tinanggihan"
+  },
+  "requestSource": {
+    "smart": "Smart na pag-aasawa",
+    "web": "Kahilingan sa kasal (web)",
+    "app": "User ng app"
+  },
+  "dateRange": {
+    "all": "Lahat",
+    "today": "Ngayong araw",
+    "week": "Nakaraang 7 araw",
+    "month": "Nakaraang 30 araw"
+  },
+  "identityStatus": {
+    "verified": "Na-verify",
+    "in_review": "Sinusuri",
+    "unverified": "Hindi pa na-verify"
+  },
+  "serviceStatus": {
+    "active": "Aktibo",
+    "awaiting_nomination": "Naghihintay ng nominasyon",
+    "not_started": "Hindi pa nagsisimula ang serbisyo"
+  },
+  "identitySlot": {
+    "id_front": "ID card (harap)",
+    "id_back": "ID card (likod)",
+    "photo_1": "Personal na larawan 1",
+    "photo_2": "Personal na larawan 2"
+  },
+  "photoVisibility": {
+    "shown": "Nakikita ang larawan",
+    "hidden": "Nakatago ang larawan",
+    "unset": "Hindi pa naitakda ang visibility ng larawan"
+  }
+}

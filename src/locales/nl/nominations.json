@@ -1,0 +1,30 @@
+{
+  "title": "Openstaande voordrachten",
+  "stats": {
+    "clientsAwaiting": {
+      "title": "VIP-klanten die wachten op beoordeling",
+      "subtitle": "Alle klanten van de dienst"
+    },
+    "totalPending": {
+      "title": "Totaal openstaande kandidaten",
+      "subtitle": "Alle klanten van de dienst"
+    },
+    "averagePerClient": {
+      "title": "Gemiddelde per klant",
+      "subtitle": "Alle klanten van de dienst"
+    }
+  },
+  "sort": {
+    "label": "Sorteren op",
+    "count": "Aantal openstaande kandidaten",
+    "oldest": "Oudste openstaande voordracht",
+    "match": "Beste match"
+  },
+  "empty": "Geen openstaande voordrachten.",
+  "card": {
+    "pendingCount": "{count, plural, one {{countLabel} openstaande kandidaat} other {{countLabel} openstaande kandidaten}}",
+    "oldestPending": "Oudste openstaande voordracht: {time}",
+    "bestMatch": "Beste match: {match}",
+    "review": "Voordrachten voor {name} beoordelen"
+  }
+}

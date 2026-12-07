@@ -1,4 +1,5 @@
 import { CancelCircleIcon, CheckmarkCircle02Icon } from '@hugeicons/core-free-icons'
+import { useTranslations } from 'use-intl'
 
 import { cn } from '@/shared/lib/cn'
 import { Icon } from '@/shared/ui/icon'
@@ -15,8 +16,12 @@ interface DecisionControlProps {
   label: string
 }
 
-/** Accept / reject pair that collapses into a result chip ("تم القبول" / "تم الرفض"). */
+/**
+ * Accept / reject pair that collapses into a result chip ("Accepted" / "Rejected").
+ * Accept comes first in DOM order, so it leads in the reading direction (right in RTL, left in LTR).
+ */
 export function DecisionControl({ saved, draft, onChange, size = 'sm', label }: DecisionControlProps) {
+  const t = useTranslations('editRequests.decision')
   const decision = saved ?? draft
 
   if (decision) {
@@ -30,7 +35,7 @@ export function DecisionControl({ saved, draft, onChange, size = 'sm', label }: 
             : 'bg-decided-reject-soft text-decided-reject',
         )}
       >
-        {accepted ? 'تم القبول' : 'تم الرفض'}
+        {accepted ? t('accepted') : t('rejected')}
         <Icon icon={accepted ? CheckmarkCircle02Icon : CancelCircleIcon} size={18} />
       </span>
     )
@@ -41,7 +46,7 @@ export function DecisionControl({ saved, draft, onChange, size = 'sm', label }: 
       <button
         type="button"
         onClick={() => onChange(undefined)}
-        aria-label={`تراجع عن قرار ${label}`}
+        aria-label={t('undoItem', { label })}
         className="cursor-pointer"
       >
         {chip}
@@ -58,20 +63,20 @@ export function DecisionControl({ saved, draft, onChange, size = 'sm', label }: 
     <div className={cn('flex gap-1', size === 'md' ? 'w-[184px] gap-3' : 'w-full')}>
       <button
         type="button"
-        aria-label={`قبول ${label}`}
+        aria-label={t('acceptItem', { label })}
         onClick={() => onChange('accepted')}
         className={cn(base, 'bg-decide-accept')}
       >
-        قبول
+        {t('accept')}
         <Icon icon={CheckmarkCircle02Icon} size={18} />
       </button>
       <button
         type="button"
-        aria-label={`رفض ${label}`}
+        aria-label={t('rejectItem', { label })}
         onClick={() => onChange('rejected')}
         className={cn(base, 'bg-decide-reject')}
       >
-        رفض
+        {t('reject')}
         <Icon icon={CancelCircleIcon} size={18} />
       </button>
     </div>

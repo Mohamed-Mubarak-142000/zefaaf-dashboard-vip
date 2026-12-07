@@ -5,6 +5,8 @@ import {
   ZoomOutAreaIcon,
 } from '@hugeicons/core-free-icons'
 
+import { useTranslations } from 'use-intl'
+
 import { cn } from '@/shared/lib/cn'
 
 import { Icon } from '../icon'
@@ -36,21 +38,22 @@ const cellClass =
   'flex size-8 items-center justify-center rounded-lg text-body text-ink-strong outline-none focus-visible:ring-2 focus-visible:ring-brand/40'
 
 export function Pagination({ page, pageCount, onPageChange, zoom }: PaginationProps) {
+  const t = useTranslations('common.pagination')
   if (pageCount <= 0) return null
   const items = getPageItems(page, pageCount)
 
   return (
     <div className="flex items-center justify-between bg-surface px-4 py-3">
-      <nav aria-label="التنقل بين الصفحات" className="flex items-center gap-0.5">
+      <nav aria-label={t('label')} className="flex items-center gap-0.5">
         {/* Figma shows only the "next" chevron; "previous" appears once there is somewhere to go back to. */}
         {page > 1 ? (
           <button
             type="button"
-            aria-label="الصفحة السابقة"
+            aria-label={t('previous')}
             onClick={() => onPageChange(page - 1)}
             className={cn(cellClass, 'cursor-pointer')}
           >
-            <Icon icon={ArrowRight01Icon} size={16} />
+            <Icon icon={ArrowLeft01Icon} size={16} mirrored />
           </button>
         ) : null}
         {items.map((item, index) =>
@@ -76,12 +79,12 @@ export function Pagination({ page, pageCount, onPageChange, zoom }: PaginationPr
         )}
         <button
           type="button"
-          aria-label="الصفحة التالية"
+          aria-label={t('next')}
           disabled={page >= pageCount}
           onClick={() => onPageChange(page + 1)}
           className={cn(cellClass, 'cursor-pointer disabled:cursor-default disabled:opacity-40')}
         >
-          <Icon icon={ArrowLeft01Icon} size={16} />
+          <Icon icon={ArrowRight01Icon} size={16} mirrored />
         </button>
       </nav>
 
@@ -89,7 +92,7 @@ export function Pagination({ page, pageCount, onPageChange, zoom }: PaginationPr
         <div className="flex items-center gap-2 text-body text-ink-strong">
           <button
             type="button"
-            aria-label="تكبير"
+            aria-label={t('zoomIn')}
             onClick={() => zoom.onChange(Math.min(zoom.value + 10, 150))}
             className="cursor-pointer"
           >
@@ -98,7 +101,7 @@ export function Pagination({ page, pageCount, onPageChange, zoom }: PaginationPr
           <span className="tabular-nums">{zoom.value}%</span>
           <button
             type="button"
-            aria-label="تصغير"
+            aria-label={t('zoomOut')}
             onClick={() => zoom.onChange(Math.max(zoom.value - 10, 70))}
             className="cursor-pointer"
           >

@@ -1,0 +1,106 @@
+{
+  "list": {
+    "title": "مشتریان VIP",
+    "stats": {
+      "total": {
+        "title": "کل مشتریان VIP",
+        "subtitle": "همهٔ مشتریان خدمت"
+      },
+      "active": {
+        "title": "خدمت فعال",
+        "subtitle": "درخواست‌های در حال پیگیری"
+      },
+      "pendingIdentity": {
+        "title": "در انتظار احراز هویت",
+        "subtitle": "احراز ناقص"
+      },
+      "searching": {
+        "title": "جست‌وجوی در حال اجرا",
+        "subtitle": "در حال جست‌وجو"
+      }
+    },
+    "filters": {
+      "identity": {
+        "label": "وضعیت هویت",
+        "options": {
+          "all": "همهٔ وضعیت‌ها",
+          "verified": "احرازشده",
+          "in_review": "در حال بررسی",
+          "unverified": "احرازنشده"
+        }
+      },
+      "service": {
+        "label": "وضعیت خدمت",
+        "options": {
+          "all": "همهٔ وضعیت‌ها",
+          "active": "فعال",
+          "awaiting_nomination": "در انتظار پیشنهاد",
+          "not_started": "هنوز شروع نشده"
+        }
+      },
+      "range": {
+        "label": "جدیدترین"
+      }
+    },
+    "addClient": "افزودن دستی مشتری",
+    "columns": {
+      "name": "نام کاربر",
+      "contact": "تماس",
+      "country": "کشور",
+      "identity": "هویت",
+      "service": "خدمت",
+      "createdAt": "تاریخ ایجاد",
+      "actions": "اقدامات"
+    },
+    "empty": {
+      "noResults": "نتیجه‌ای برای «{query}» یافت نشد.",
+      "noClients": "هنوز مشتری‌ای وجود ندارد."
+    }
+  },
+  "search": {
+    "placeholder": "جست‌وجوی مشتریان"
+  },
+  "addDialog": {
+    "title": "افزودن دستی مشتری VIP",
+    "notice": "برای افزودن مشتری‌ای که پیش‌تر از طریق واتس‌اپ با او در تماس بوده‌اید و هزینهٔ خدمت را پرداخت کرده است — به کد نمایندهٔ محلی نیازی نیست. برای او حسابی ایجاد می‌شود و اطلاعات ورود به ایمیلش ارسال خواهد شد.",
+    "fields": {
+      "name": {
+        "label": "نام کامل",
+        "placeholder": "نام کامل را وارد کنید"
+      },
+      "email": {
+        "label": "ایمیل",
+        "placeholder": "ایمیل را وارد کنید"
+      },
+      "dialCode": {
+        "label": "پیش‌شمارهٔ کشور"
+      },
+      "phone": {
+        "label": "تلفن",
+        "placeholder": "شمارهٔ تلفن را وارد کنید"
+      },
+      "gender": {
+        "label": "جنسیت"
+      },
+      "country": {
+        "label": "کشور"
+      },
+      "nationality": {
+        "label": "ملیت"
+      },
+      "serviceStartAt": {
+        "label": "تاریخ شروع خدمت",
+        "hint": "تاریخ واقعی پرداخت از طریق واتس‌اپ — مدت خدمت سه ماه از این تاریخ محاسبه می‌شود.",
+        "placeholder": "تاریخ شروع خدمت را وارد کنید"
+      }
+    },
+    "submit": "ایجاد حساب و ارسال اطلاعات ورود"
+  },
+  "toasts": {
+    "clientCreated": "حساب ایجاد شد و اطلاعات ورود ارسال شد",
+    "profileSaved": "پروفایل ذخیره شد",
+    "documentsUploaded": "تصاویر بارگذاری و هویت احراز شد",
+    "preferencesSaved": "اطلاعات و ترجیحات ذخیره شد",
+    "matchesReviewed": "{count, plural, =1 {کاندیدا} other {{countLabel} کاندیدا}} {decision, select, accepted {پذیرفته شد} other {رد شد}}"
+  }
+}

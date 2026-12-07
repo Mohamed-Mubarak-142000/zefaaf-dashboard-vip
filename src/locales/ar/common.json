@@ -1,0 +1,43 @@
+{
+  "appTitle": "لوحة الدعم — زفاف",
+  "brand": "زفاف",
+  "supportPanel": "لوحة الدعم",
+  "actions": {
+    "view": "عرض",
+    "viewItem": "عرض {name}",
+    "close": "إغلاق",
+    "backHome": "العودة للرئيسية",
+    "increase": "زيادة",
+    "decrease": "إنقاص",
+    "replaceItem": "استبدال {label}",
+    "uploadItem": "رفع {label}"
+  },
+  "placeholders": {
+    "select": "اختر",
+    "search": "ابحث",
+    "date": "اختر التاريخ"
+  },
+  "status": {
+    "loading": "جار التحميل"
+  },
+  "pagination": {
+    "label": "التنقل بين الصفحات",
+    "previous": "الصفحة السابقة",
+    "next": "الصفحة التالية",
+    "zoomIn": "تكبير",
+    "zoomOut": "تصغير"
+  },
+  "errors": {
+    "unexpected": "حدث خطأ غير متوقع، حاول مرة أخرى.",
+    "notFound": "الصفحة غير موجودة.",
+    "pageLoad": "حدث خطأ غير متوقع أثناء تحميل الصفحة."
+  },
+  "upload": {
+    "unsupportedType": "الصيغة غير مدعومة. استخدم JPG أو PNG أو WEBP.",
+    "tooLarge": "حجم الصورة يتجاوز {max} ميجابايت."
+  },
+  "language": {
+    "label": "اللغة",
+    "change": "تغيير اللغة"
+  }
+}

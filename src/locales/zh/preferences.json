@@ -1,0 +1,140 @@
+{
+  "fields": {
+    "age": "年龄",
+    "maritalStatus": "婚姻状况",
+    "education": "教育程度",
+    "jobLevel": "职位级别",
+    "height": "身高",
+    "weight": "体重",
+    "health": "健康状况",
+    "religiosity": "宗教虔诚度",
+    "smoking": "吸烟",
+    "alcohol": "饮酒",
+    "alcoholConsumption": "饮酒情况",
+    "skinColor": "肤色",
+    "marriageReadiness": "结婚意向时间",
+    "relocation": "是否计划迁居他地",
+    "relocationPlans": "迁居与居住计划",
+    "traits": "性格特征",
+    "interests": "个人兴趣",
+    "housing": "住房情况",
+    "income": "月收入",
+    "dowry": "聘礼",
+    "gold": "黄金首饰",
+    "jobStability": "工作稳定性",
+    "maxAge": "最大年龄",
+    "minAge": "最小年龄",
+    "countries": "国家",
+    "nationalities": "国籍",
+    "excludedNationalities": "排除的国籍",
+    "marriageType": "婚姻类型",
+    "familyPlans": "家庭规划",
+    "minHeight": "最低身高",
+    "maxHeight": "最高身高"
+  },
+  "units": {
+    "cm": "厘米",
+    "kg": "公斤"
+  },
+  "options": {
+    "maritalStatus": {
+      "single": "未婚",
+      "divorced": "离异",
+      "widowed": "丧偶"
+    },
+    "education": {
+      "highSchool": "高中",
+      "diploma": "大专",
+      "bachelor": "学士",
+      "master": "硕士",
+      "doctorate": "博士"
+    },
+    "jobLevel": {
+      "student": "学生",
+      "employee": "职员",
+      "manager": "经理",
+      "businessOwner": "企业主",
+      "unemployed": "无工作"
+    },
+    "health": {
+      "healthy": "健康",
+      "chronicIllness": "慢性病",
+      "disability": "残疾"
+    },
+    "religiosity": {
+      "veryCommitted": "非常虔诚",
+      "committed": "虔诚",
+      "moderate": "一般虔诚"
+    },
+    "frequency": {
+      "yes": "是",
+      "no": "否",
+      "sometimes": "偶尔"
+    },
+    "skinColor": {
+      "fair": "白皙",
+      "wheatish": "小麦色",
+      "tan": "棕褐色",
+      "dark": "深色"
+    },
+    "marriageReadiness": {
+      "immediately": "立即",
+      "withinSixMonths": "6 个月内",
+      "withinYear": "一年内",
+      "undecided": "未确定"
+    },
+    "relocation": {
+      "willing": "愿意迁居",
+      "notWilling": "不愿意",
+      "depends": "视情况而定"
+    },
+    "traits": {
+      "calm": "沉稳",
+      "social": "善于交际",
+      "ambitious": "有抱负",
+      "cheerful": "开朗"
+    },
+    "interests": {
+      "reading": "阅读",
+      "travel": "旅行",
+      "sports": "运动",
+      "arts": "艺术"
+    },
+    "housing": {
+      "owned": "自有住房",
+      "rented": "租房",
+      "withFamily": "与家人同住"
+    },
+    "income": {
+      "under1000": "低于 1000$",
+      "from1000To3000": "1000$ - 3000$",
+      "from3000To6000": "3000$ - 6000$",
+      "over6000": "高于 6000$"
+    },
+    "dowry": {
+      "symbolic": "象征性",
+      "moderate": "适中",
+      "negotiable": "协商而定"
+    },
+    "gold": {
+      "notRequired": "不要求",
+      "symbolicSet": "象征性首饰",
+      "negotiable": "协商而定"
+    },
+    "jobStability": {
+      "stable": "稳定",
+      "unstable": "不稳定",
+      "freelance": "自由职业"
+    },
+    "marriageType": {
+      "traditional": "传统婚姻",
+      "withResidence": "婚后共同居住",
+      "remote": "异地婚姻"
+    },
+    "familyPlans": {
+      "wantsChildren": "希望要孩子",
+      "noChildren": "不希望要孩子",
+      "later": "以后再说"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "title": "Kennenlernanfragen",
+  "stats": {
+    "pending": {
+      "title": "Offene Anfragen",
+      "subtitle": "Alle offenen Anfragen"
+    },
+    "accepted": {
+      "title": "Angenommene Anfragen",
+      "subtitle": "Alle angenommenen Anfragen"
+    },
+    "rejected": {
+      "title": "Abgelehnte Anfragen",
+      "subtitle": "Alle abgelehnten Anfragen"
+    }
+  },
+  "filters": {
+    "status": "Anfragestatus",
+    "source": "Anfragetyp",
+    "date": "Anfragedatum",
+    "allStatuses": "Alle Status",
+    "allSources": "Alle"
+  },
+  "columns": {
+    "requester": "Antragsteller",
+    "candidate": "Kandidat",
+    "source": "Anfragetyp",
+    "createdAt": "Anfragedatum",
+    "status": "Anfragestatus",
+    "actions": "Aktionen"
+  },
+  "detailsSoon": "Anfragedetails sind bald verfügbar",
+  "empty": {
+    "all": "Keine Kennenlernanfragen.",
+    "pending": "Keine offenen Kennenlernanfragen.",
+    "accepted": "Keine angenommenen Kennenlernanfragen.",
+    "rejected": "Keine abgelehnten Kennenlernanfragen."
+  }
+}

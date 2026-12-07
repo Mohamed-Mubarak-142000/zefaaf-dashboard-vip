@@ -1,0 +1,13 @@
+{
+  "required": "Kjo fushë është e detyrueshme",
+  "fullName": "Shkruani emrin e plotë",
+  "email": "Adresë e-maili e pavlefshme",
+  "phone": "Numër telefoni i pavlefshëm",
+  "dialCode": "Zgjidhni prefiksin telefonik",
+  "gender": "Zgjidhni gjininë",
+  "country": "Zgjidhni shtetin",
+  "nationality": "Zgjidhni shtetësinë",
+  "serviceStartAt": "Shkruani datën e fillimit të shërbimit",
+  "rejectReason": "Shkruani arsyen e refuzimit (të paktën 5 karaktere)",
+  "tooLong": "Teksti është shumë i gjatë"
+}

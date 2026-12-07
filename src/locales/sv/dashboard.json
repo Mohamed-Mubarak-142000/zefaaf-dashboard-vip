@@ -1,0 +1,35 @@
+{
+  "title": "Start",
+  "stats": {
+    "totalVip": {
+      "title": "Totalt antal VIP-kunder",
+      "subtitle": "Alla kunder i tjänsten"
+    },
+    "activeService": {
+      "title": "Aktiv tjänst",
+      "subtitle": "Pågående ärenden"
+    },
+    "pendingIdentity": {
+      "title": "Inväntar identitetsverifiering",
+      "subtitle": "Ofullständig verifiering"
+    },
+    "pendingNominations": {
+      "title": "Väntande nomineringar",
+      "subtitle": "Inväntar granskning"
+    },
+    "pendingIntroductions": {
+      "title": "Väntande introduktionsförfrågningar",
+      "subtitle": "Inväntar svar"
+    }
+  },
+  "awaitingReview": {
+    "title": "Kunder som inväntar granskning av nomineringar",
+    "bestMatch": "Bästa matchning: {match}",
+    "empty": "Inga kunder inväntar granskning."
+  },
+  "pendingIntroductions": {
+    "title": "Introduktionsförfrågningar som inväntar granskning",
+    "meta": "{candidate} · {time}",
+    "empty": "Inga väntande introduktionsförfrågningar."
+  }
+}

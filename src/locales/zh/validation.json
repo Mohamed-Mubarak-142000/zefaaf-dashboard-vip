@@ -1,0 +1,13 @@
+{
+  "required": "此字段为必填项",
+  "fullName": "请输入全名",
+  "email": "电子邮箱无效",
+  "phone": "电话号码无效",
+  "dialCode": "请选择国际区号",
+  "gender": "请选择性别",
+  "country": "请选择国家",
+  "nationality": "请选择国籍",
+  "serviceStartAt": "请输入服务开始日期",
+  "rejectReason": "请填写拒绝原因（至少 5 个字符）",
+  "tooLong": "文本超出允许长度"
+}

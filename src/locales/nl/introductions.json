@@ -1,0 +1,39 @@
+{
+  "title": "Kennismakingsverzoeken",
+  "stats": {
+    "pending": {
+      "title": "Openstaande verzoeken",
+      "subtitle": "Alle openstaande verzoeken"
+    },
+    "accepted": {
+      "title": "Geaccepteerde verzoeken",
+      "subtitle": "Alle geaccepteerde verzoeken"
+    },
+    "rejected": {
+      "title": "Afgewezen verzoeken",
+      "subtitle": "Alle afgewezen verzoeken"
+    }
+  },
+  "filters": {
+    "status": "Status verzoek",
+    "source": "Type verzoek",
+    "date": "Datum verzoek",
+    "allStatuses": "Alle statussen",
+    "allSources": "Alle"
+  },
+  "columns": {
+    "requester": "Aanvrager",
+    "candidate": "Kandidaat",
+    "source": "Type verzoek",
+    "createdAt": "Datum verzoek",
+    "status": "Status verzoek",
+    "actions": "Acties"
+  },
+  "detailsSoon": "Details van het verzoek zijn binnenkort beschikbaar",
+  "empty": {
+    "all": "Geen kennismakingsverzoeken.",
+    "pending": "Geen openstaande kennismakingsverzoeken.",
+    "accepted": "Geen geaccepteerde kennismakingsverzoeken.",
+    "rejected": "Geen afgewezen kennismakingsverzoeken."
+  }
+}

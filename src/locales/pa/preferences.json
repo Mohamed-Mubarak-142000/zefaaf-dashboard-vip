@@ -1,0 +1,140 @@
+{
+  "fields": {
+    "age": "ਉਮਰ",
+    "maritalStatus": "ਵਿਆਹੁਤਾ ਸਥਿਤੀ",
+    "education": "ਵਿੱਦਿਅਕ ਪੱਧਰ",
+    "jobLevel": "ਨੌਕਰੀ ਦਾ ਪੱਧਰ",
+    "height": "ਕੱਦ",
+    "weight": "ਭਾਰ",
+    "health": "ਸਿਹਤ ਦੀ ਸਥਿਤੀ",
+    "religiosity": "ਧਾਰਮਿਕਤਾ",
+    "smoking": "ਸਿਗਰਟਨੋਸ਼ੀ",
+    "alcohol": "ਸ਼ਰਾਬ",
+    "alcoholConsumption": "ਸ਼ਰਾਬ ਦਾ ਸੇਵਨ",
+    "skinColor": "ਰੰਗ",
+    "marriageReadiness": "ਵਿਆਹ ਲਈ ਤਿਆਰੀ",
+    "relocation": "ਕਿਸੇ ਹੋਰ ਥਾਂ ਜਾ ਕੇ ਰਹਿਣ ਦੀ ਯੋਜਨਾ",
+    "relocationPlans": "ਤਬਾਦਲੇ ਅਤੇ ਰਿਹਾਇਸ਼ ਦੀਆਂ ਯੋਜਨਾਵਾਂ",
+    "traits": "ਸ਼ਖਸੀ ਗੁਣ",
+    "interests": "ਨਿੱਜੀ ਰੁਚੀਆਂ",
+    "housing": "ਰਿਹਾਇਸ਼ ਦੀ ਸਥਿਤੀ",
+    "income": "ਮਾਸਿਕ ਆਮਦਨ",
+    "dowry": "ਮਹਿਰ",
+    "gold": "ਸੋਨਾ",
+    "jobStability": "ਨੌਕਰੀ ਦੀ ਸਥਿਰਤਾ",
+    "maxAge": "ਵੱਧ ਤੋਂ ਵੱਧ ਉਮਰ",
+    "minAge": "ਘੱਟੋ-ਘੱਟ ਉਮਰ",
+    "countries": "ਦੇਸ਼",
+    "nationalities": "ਕੌਮੀਅਤਾਂ",
+    "excludedNationalities": "ਬਾਹਰ ਰੱਖੀਆਂ ਕੌਮੀਅਤਾਂ",
+    "marriageType": "ਵਿਆਹ ਦੀ ਕਿਸਮ",
+    "familyPlans": "ਪਰਿਵਾਰ ਬਣਾਉਣ ਦੀਆਂ ਯੋਜਨਾਵਾਂ",
+    "minHeight": "ਘੱਟੋ-ਘੱਟ ਕੱਦ",
+    "maxHeight": "ਵੱਧ ਤੋਂ ਵੱਧ ਕੱਦ"
+  },
+  "units": {
+    "cm": "ਸੈ.ਮੀ.",
+    "kg": "ਕਿ.ਗ੍ਰਾ."
+  },
+  "options": {
+    "maritalStatus": {
+      "single": "ਕੁਆਰਾ / ਕੁਆਰੀ",
+      "divorced": "ਤਲਾਕਸ਼ੁਦਾ",
+      "widowed": "ਵਿਧਵਾ / ਵਿਧੁਰ"
+    },
+    "education": {
+      "highSchool": "ਹਾਈ ਸਕੂਲ",
+      "diploma": "ਡਿਪਲੋਮਾ",
+      "bachelor": "ਬੈਚਲਰ",
+      "master": "ਮਾਸਟਰ",
+      "doctorate": "ਡਾਕਟਰੇਟ"
+    },
+    "jobLevel": {
+      "student": "ਵਿਦਿਆਰਥੀ",
+      "employee": "ਕਰਮਚਾਰੀ",
+      "manager": "ਮੈਨੇਜਰ",
+      "businessOwner": "ਕਾਰੋਬਾਰ ਦਾ ਮਾਲਕ",
+      "unemployed": "ਬੇਰੁਜ਼ਗਾਰ"
+    },
+    "health": {
+      "healthy": "ਤੰਦਰੁਸਤ",
+      "chronicIllness": "ਪੁਰਾਣੀ ਬਿਮਾਰੀ",
+      "disability": "ਅਪੰਗਤਾ"
+    },
+    "religiosity": {
+      "veryCommitted": "ਬਹੁਤ ਪਾਬੰਦ",
+      "committed": "ਪਾਬੰਦ",
+      "moderate": "ਦਰਮਿਆਨਾ ਪਾਬੰਦ"
+    },
+    "frequency": {
+      "yes": "ਹਾਂ",
+      "no": "ਨਹੀਂ",
+      "sometimes": "ਕਦੇ-ਕਦੇ"
+    },
+    "skinColor": {
+      "fair": "ਗੋਰਾ",
+      "wheatish": "ਕਣਕਵੰਨਾ",
+      "tan": "ਸਾਂਵਲਾ",
+      "dark": "ਗੂੜ੍ਹਾ"
+    },
+    "marriageReadiness": {
+      "immediately": "ਤੁਰੰਤ",
+      "withinSixMonths": "6 ਮਹੀਨਿਆਂ ਦੇ ਅੰਦਰ",
+      "withinYear": "ਇੱਕ ਸਾਲ ਦੇ ਅੰਦਰ",
+      "undecided": "ਤੈਅ ਨਹੀਂ"
+    },
+    "relocation": {
+      "willing": "ਜਾਣ ਲਈ ਤਿਆਰ",
+      "notWilling": "ਤਿਆਰ ਨਹੀਂ",
+      "depends": "ਹਾਲਾਤ 'ਤੇ ਨਿਰਭਰ"
+    },
+    "traits": {
+      "calm": "ਸ਼ਾਂਤ",
+      "social": "ਮਿਲਣਸਾਰ",
+      "ambitious": "ਅਭਿਲਾਸ਼ੀ",
+      "cheerful": "ਹੱਸਮੁੱਖ"
+    },
+    "interests": {
+      "reading": "ਪੜ੍ਹਨਾ",
+      "travel": "ਯਾਤਰਾ",
+      "sports": "ਖੇਡਾਂ",
+      "arts": "ਕਲਾਵਾਂ"
+    },
+    "housing": {
+      "owned": "ਆਪਣਾ",
+      "rented": "ਕਿਰਾਏ ਦਾ",
+      "withFamily": "ਪਰਿਵਾਰ ਨਾਲ"
+    },
+    "income": {
+      "under1000": "1000$ ਤੋਂ ਘੱਟ",
+      "from1000To3000": "1000$ - 3000$",
+      "from3000To6000": "3000$ - 6000$",
+      "over6000": "6000$ ਤੋਂ ਵੱਧ"
+    },
+    "dowry": {
+      "symbolic": "ਪ੍ਰਤੀਕਾਤਮਕ",
+      "moderate": "ਦਰਮਿਆਨਾ",
+      "negotiable": "ਆਪਸੀ ਸਹਿਮਤੀ ਨਾਲ"
+    },
+    "gold": {
+      "notRequired": "ਸ਼ਰਤ ਨਹੀਂ",
+      "symbolicSet": "ਪ੍ਰਤੀਕਾਤਮਕ ਗਹਿਣੇ",
+      "negotiable": "ਆਪਸੀ ਸਹਿਮਤੀ ਨਾਲ"
+    },
+    "jobStability": {
+      "stable": "ਸਥਿਰ",
+      "unstable": "ਅਸਥਿਰ",
+      "freelance": "ਫ੍ਰੀਲਾਂਸ"
+    },
+    "marriageType": {
+      "traditional": "ਰਵਾਇਤੀ ਵਿਆਹ",
+      "withResidence": "ਰਿਹਾਇਸ਼ ਸਮੇਤ ਵਿਆਹ",
+      "remote": "ਦੂਰੋਂ ਵਿਆਹ"
+    },
+    "familyPlans": {
+      "wantsChildren": "ਬੱਚੇ ਚਾਹੁੰਦਾ ਹੈ",
+      "noChildren": "ਨਹੀਂ ਚਾਹੁੰਦਾ",
+      "later": "ਬਾਅਦ ਵਿੱਚ"
+    }
+  }
+}

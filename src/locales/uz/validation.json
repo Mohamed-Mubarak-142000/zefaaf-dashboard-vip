@@ -1,0 +1,13 @@
+{
+  "required": "Bu maydon majburiy",
+  "fullName": "Toʻliq ismni kiriting",
+  "email": "Elektron pochta manzili notoʻgʻri",
+  "phone": "Telefon raqami notoʻgʻri",
+  "dialCode": "Mamlakat kodini tanlang",
+  "gender": "Jinsni tanlang",
+  "country": "Mamlakatni tanlang",
+  "nationality": "Fuqarolikni tanlang",
+  "serviceStartAt": "Xizmat boshlanish sanasini kiriting",
+  "rejectReason": "Rad etish sababini yozing (kamida 5 ta belgi)",
+  "tooLong": "Matn juda uzun"
+}

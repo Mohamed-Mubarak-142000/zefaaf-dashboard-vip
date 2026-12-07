@@ -1,6 +1,12 @@
 import { z } from 'zod'
 
-import type { DateRange, Gender, RequestSource, ReviewStatus } from '@/shared/config/lookups'
+import {
+  genderValues,
+  type DateRange,
+  type Gender,
+  type RequestSource,
+  type ReviewStatus,
+} from '@/shared/config/lookups'
 import type { StatusTone } from '@/shared/ui/badge'
 
 /* ------------------------------------------------------------------------------------------------
@@ -92,29 +98,12 @@ export interface CandidateSearchState {
  * Labels
  * ----------------------------------------------------------------------------------------------*/
 
-export const identityStatusMeta: Record<IdentityStatus, { label: string; tone: StatusTone }> = {
-  verified: { label: 'موثق', tone: 'success' },
-  in_review: { label: 'قيد المراجعة', tone: 'warning' },
-  unverified: { label: 'غير موثق', tone: 'danger' },
-}
-
-export const serviceStatusLabel: Record<ServiceStatus, string> = {
-  active: 'نشطة',
-  awaiting_nomination: 'بانتظار الترشيح',
-  not_started: 'لم تبدأ الخدمة بعد',
-}
-
-export const identitySlotLabel: Record<IdentitySlot, string> = {
-  id_front: 'صورة البطاقة (الوجه الأمامي)',
-  id_back: 'صورة البطاقة (الوجه الخلفي)',
-  photo_1: 'صورة شخصية 1',
-  photo_2: 'صورة شخصية 2',
-}
-
-export const photoVisibilityLabel: Record<PhotoVisibility, string> = {
-  shown: 'الصورة ظاهرة',
-  hidden: 'الصورة مخفية',
-  unset: 'لم يحدد إظهار الصورة',
+/** Badge colour per identity status. Labels: `lookups.identityStatus.*`. Other enums are labelled
+ * directly from `lookups.serviceStatus.*`, `lookups.identitySlot.*` and `lookups.photoVisibility.*`. */
+export const identityStatusTone: Record<IdentityStatus, StatusTone> = {
+  verified: 'success',
+  in_review: 'warning',
+  unverified: 'danger',
 }
 
 /* ------------------------------------------------------------------------------------------------
@@ -135,34 +124,34 @@ export const clientListParamsSchema = z.object({
 export type ClientListParams = z.infer<typeof clientListParamsSchema>
 
 /* ------------------------------------------------------------------------------------------------
- * Forms
+ * Forms — messages are keys of `locales/<lang>/validation.json` (translated by <Field>).
  * ----------------------------------------------------------------------------------------------*/
 
 const phoneSchema = z
   .string()
   .trim()
-  .regex(/^\d{6,15}$/, 'رقم الهاتف غير صالح')
+  .regex(/^\d{6,15}$/, 'phone')
 
 export const createVipClientSchema = z.object({
-  name: z.string().trim().min(3, 'ادخل الاسم الكامل'),
-  email: z.email('البريد الإلكتروني غير صالح'),
-  dialCode: z.string().min(1, 'اختر مفتاح الاتصال'),
+  name: z.string().trim().min(3, 'fullName'),
+  email: z.email('email'),
+  dialCode: z.string().min(1, 'dialCode'),
   phone: phoneSchema,
-  gender: z.enum(['female', 'male'], 'اختر الجنس'),
-  country: z.string().min(1, 'اختر الدولة'),
-  nationality: z.string().min(1, 'اختر الجنسية'),
-  serviceStartAt: z.iso.date('ادخل تاريخ بداية الخدمة'),
+  gender: z.enum(genderValues, 'gender'),
+  country: z.string().min(1, 'country'),
+  nationality: z.string().min(1, 'nationality'),
+  serviceStartAt: z.iso.date('serviceStartAt'),
 })
 
 export type CreateVipClientInput = z.infer<typeof createVipClientSchema>
 
 export const clientProfileFormSchema = z.object({
-  name: z.string().trim().min(3, 'ادخل الاسم الكامل'),
-  email: z.email('البريد الإلكتروني غير صالح'),
-  dialCode: z.string().min(1),
+  name: z.string().trim().min(3, 'fullName'),
+  email: z.email('email'),
+  dialCode: z.string().min(1, 'dialCode'),
   phone: phoneSchema,
-  gender: z.enum(['female', 'male']),
-  country: z.string().min(1, 'اختر الدولة'),
+  gender: z.enum(genderValues, 'gender'),
+  country: z.string().min(1, 'country'),
   nationality: z.string().nullable(),
   governorate: z.string().nullable(),
   serviceStartAt: z.string().nullable(),

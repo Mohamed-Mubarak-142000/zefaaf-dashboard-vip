@@ -1,0 +1,50 @@
+{
+  "gender": {
+    "female": "خاتون",
+    "male": "مرد"
+  },
+  "governorate": {
+    "cairo": "قاہرہ",
+    "giza": "جیزہ",
+    "alex": "اسکندریہ",
+    "riyadh": "ریاض",
+    "jeddah": "جدہ"
+  },
+  "reviewStatus": {
+    "accepted": "منظور شدہ",
+    "pending": "زیرِ التوا",
+    "rejected": "مسترد شدہ"
+  },
+  "requestSource": {
+    "smart": "اسمارٹ شادی",
+    "web": "شادی کی درخواست (ویب)",
+    "app": "ایپ صارف"
+  },
+  "dateRange": {
+    "all": "سب",
+    "today": "آج",
+    "week": "پچھلے 7 دن",
+    "month": "پچھلے 30 دن"
+  },
+  "identityStatus": {
+    "verified": "تصدیق شدہ",
+    "in_review": "زیرِ جائزہ",
+    "unverified": "غیر تصدیق شدہ"
+  },
+  "serviceStatus": {
+    "active": "فعال",
+    "awaiting_nomination": "نامزدگی کا انتظار",
+    "not_started": "سروس ابھی شروع نہیں ہوئی"
+  },
+  "identitySlot": {
+    "id_front": "شناختی کارڈ کی تصویر (سامنے کا رخ)",
+    "id_back": "شناختی کارڈ کی تصویر (پچھلا رخ)",
+    "photo_1": "ذاتی تصویر 1",
+    "photo_2": "ذاتی تصویر 2"
+  },
+  "photoVisibility": {
+    "shown": "تصویر ظاہر ہے",
+    "hidden": "تصویر پوشیدہ ہے",
+    "unset": "تصویر دکھانے کا انتخاب نہیں کیا گیا"
+  }
+}

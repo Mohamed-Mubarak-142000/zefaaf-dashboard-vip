@@ -1,8 +1,10 @@
-import { ArrowRight01Icon, Logout01Icon, SquareLock02Icon } from '@hugeicons/core-free-icons'
+import { ArrowRight01Icon, Logout01Icon, SquareLock02Icon, TranslateIcon } from '@hugeicons/core-free-icons'
 import { NavLink, useNavigate } from 'react-router'
+import { useTranslations } from 'use-intl'
 
 import logoUrl from '@/assets/images/logo.svg'
 import { paths } from '@/app/router/paths'
+import { LanguageSwitcher, localeNames, useLocaleSwitch } from '@/shared/i18n'
 import { cn } from '@/shared/lib/cn'
 import { useSessionStore } from '@/shared/session/session-store'
 import { Avatar } from '@/shared/ui/avatar'
@@ -20,6 +22,8 @@ interface SidebarProps {
 }
 
 export function Sidebar({ items, counters, showUser = true }: SidebarProps) {
+  const t = useTranslations()
+  const { locale } = useLocaleSwitch()
   const collapsed = useUiStore((s) => s.sidebarCollapsed)
   const toggle = useUiStore((s) => s.toggleSidebar)
   const user = useSessionStore((s) => s.user)
@@ -37,24 +41,26 @@ export function Sidebar({ items, counters, showUser = true }: SidebarProps) {
         {/* Brand row */}
         <div className={cn('flex items-center justify-between gap-4', collapsed && 'flex-col')}>
           <div className="flex items-center gap-6">
-            <img src={logoUrl} alt="زفاف" width={33} height={43.56} />
-            {collapsed ? null : <p className="text-heading leading-normal text-ink">لوحة الدعم</p>}
+            <img src={logoUrl} alt={t('common.brand')} width={33} height={43.56} />
+            {collapsed ? null : (
+              <p className="text-heading leading-normal text-ink">{t('common.supportPanel')}</p>
+            )}
           </div>
           <button
             type="button"
             onClick={toggle}
-            aria-label={collapsed ? 'توسيع القائمة' : 'طي القائمة'}
+            aria-label={collapsed ? t('nav.expand') : t('nav.collapse')}
             aria-expanded={!collapsed}
             className="flex size-8 cursor-pointer items-center justify-center rounded-lg bg-brand-soft p-1 text-brand"
           >
-            <Icon icon={ArrowRight01Icon} size={20} className={cn(!collapsed && 'rotate-180')} />
+            <Icon icon={ArrowRight01Icon} size={20} mirrored className={cn(!collapsed && 'rotate-180')} />
           </button>
         </div>
 
         <hr className="border-line" />
 
-        <nav aria-label="القائمة" className="flex flex-col gap-3">
-          {collapsed ? null : <p className="text-body text-ink-label">القائمة</p>}
+        <nav aria-label={t('nav.menu')} className="flex flex-col gap-3">
+          {collapsed ? null : <p className="text-body text-ink-label">{t('nav.menu')}</p>}
           <ul className="flex flex-col gap-1.5">
             {items.map((item) => (
               <li key={item.to}>
@@ -86,6 +92,16 @@ export function Sidebar({ items, counters, showUser = true }: SidebarProps) {
         ) : (
           <hr className="border-line" />
         )}
+        <LanguageSwitcher side={collapsed ? 'left' : 'top'} align="start">
+          <button
+            type="button"
+            aria-label={t('common.language.change')}
+            className="flex cursor-pointer items-center gap-3 px-3 text-body text-ink-muted hover:text-ink"
+          >
+            <Icon icon={TranslateIcon} size={18} />
+            {collapsed ? null : <span lang={locale}>{localeNames[locale]}</span>}
+          </button>
+        </LanguageSwitcher>
         <button
           type="button"
           onClick={() => {
@@ -95,7 +111,7 @@ export function Sidebar({ items, counters, showUser = true }: SidebarProps) {
           className="flex cursor-pointer items-center gap-3 px-3 text-body text-ink-muted hover:text-ink"
         >
           <Icon icon={Logout01Icon} size={18} />
-          {collapsed ? <span className="sr-only">تسجيل الخروج</span> : 'تسجيل الخروج'}
+          {collapsed ? <span className="sr-only">{t('nav.signOut')}</span> : t('nav.signOut')}
         </button>
       </div>
     </aside>
@@ -103,13 +119,15 @@ export function Sidebar({ items, counters, showUser = true }: SidebarProps) {
 }
 
 function SidebarLink({ item, collapsed, count }: { item: NavItem; collapsed: boolean; count?: number }) {
-  const label = collapsed ? <span className="sr-only">{item.label}</span> : <span>{item.label}</span>
+  const t = useTranslations('nav')
+  const text = t(item.labelKey)
+  const label = collapsed ? <span className="sr-only">{text}</span> : <span>{text}</span>
 
   if (item.locked) {
     return (
       <span
         aria-disabled
-        title="سيتاح بعد التحقق من هويتك"
+        title={t('lockedHint')}
         className="flex cursor-not-allowed items-center justify-between gap-3 p-3 text-body text-ink-muted"
       >
         <span className="flex items-center gap-3">
@@ -142,7 +160,7 @@ function SidebarLink({ item, collapsed, count }: { item: NavItem; collapsed: boo
           {count}
         </Tag>
       ) : item.attention ? (
-        <span aria-label="خطوة مطلوبة" className="size-4 rounded-full bg-brand" />
+        <span aria-label={t('attention')} className="size-4 rounded-full bg-brand" />
       ) : null}
     </NavLink>
   )

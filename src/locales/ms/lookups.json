@@ -1,0 +1,50 @@
+{
+  "gender": {
+    "female": "Perempuan",
+    "male": "Lelaki"
+  },
+  "governorate": {
+    "cairo": "Kaherah",
+    "giza": "Giza",
+    "alex": "Iskandariah",
+    "riyadh": "Riyadh",
+    "jeddah": "Jeddah"
+  },
+  "reviewStatus": {
+    "accepted": "Diterima",
+    "pending": "Belum disemak",
+    "rejected": "Ditolak"
+  },
+  "requestSource": {
+    "smart": "Perkahwinan pintar",
+    "web": "Permohonan perkahwinan (web)",
+    "app": "Pengguna aplikasi"
+  },
+  "dateRange": {
+    "all": "Semua",
+    "today": "Hari ini",
+    "week": "7 hari lepas",
+    "month": "30 hari lepas"
+  },
+  "identityStatus": {
+    "verified": "Disahkan",
+    "in_review": "Sedang disemak",
+    "unverified": "Belum disahkan"
+  },
+  "serviceStatus": {
+    "active": "Aktif",
+    "awaiting_nomination": "Menunggu pencalonan",
+    "not_started": "Perkhidmatan belum bermula"
+  },
+  "identitySlot": {
+    "id_front": "Kad pengenalan (depan)",
+    "id_back": "Kad pengenalan (belakang)",
+    "photo_1": "Foto peribadi 1",
+    "photo_2": "Foto peribadi 2"
+  },
+  "photoVisibility": {
+    "shown": "Foto dipaparkan",
+    "hidden": "Foto disembunyikan",
+    "unset": "Paparan foto belum ditetapkan"
+  }
+}

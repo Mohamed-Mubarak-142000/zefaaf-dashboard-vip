@@ -1,0 +1,50 @@
+{
+  "gender": {
+    "female": "Qadın",
+    "male": "Kişi"
+  },
+  "governorate": {
+    "cairo": "Qahirə",
+    "giza": "Giza",
+    "alex": "İsgəndəriyyə",
+    "riyadh": "Ər-Riyad",
+    "jeddah": "Ciddə"
+  },
+  "reviewStatus": {
+    "accepted": "Qəbul edildi",
+    "pending": "Gözləmədə",
+    "rejected": "Rədd edildi"
+  },
+  "requestSource": {
+    "smart": "Ağıllı nikah",
+    "web": "Nikah sorğusu (veb)",
+    "app": "Tətbiq istifadəçisi"
+  },
+  "dateRange": {
+    "all": "Hamısı",
+    "today": "Bu gün",
+    "week": "Son 7 gün",
+    "month": "Son 30 gün"
+  },
+  "identityStatus": {
+    "verified": "Təsdiqlənib",
+    "in_review": "Yoxlanılır",
+    "unverified": "Təsdiqlənməyib"
+  },
+  "serviceStatus": {
+    "active": "Aktiv",
+    "awaiting_nomination": "Təklif gözlənilir",
+    "not_started": "Xidmət hələ başlamayıb"
+  },
+  "identitySlot": {
+    "id_front": "Şəxsiyyət vəsiqəsi (ön tərəf)",
+    "id_back": "Şəxsiyyət vəsiqəsi (arxa tərəf)",
+    "photo_1": "Şəxsi foto 1",
+    "photo_2": "Şəxsi foto 2"
+  },
+  "photoVisibility": {
+    "shown": "Foto görünür",
+    "hidden": "Foto gizlidir",
+    "unset": "Fotonun görünməsi təyin edilməyib"
+  }
+}

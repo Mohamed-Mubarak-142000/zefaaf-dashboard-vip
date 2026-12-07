@@ -1,0 +1,30 @@
+{
+  "title": "Bekleyen öneriler",
+  "stats": {
+    "clientsAwaiting": {
+      "title": "İnceleme bekleyen VIP müşteriler",
+      "subtitle": "Tüm hizmet müşterileri"
+    },
+    "totalPending": {
+      "title": "Toplam bekleyen aday",
+      "subtitle": "Tüm hizmet müşterileri"
+    },
+    "averagePerClient": {
+      "title": "Müşteri başına ortalama",
+      "subtitle": "Tüm hizmet müşterileri"
+    }
+  },
+  "sort": {
+    "label": "Sırala",
+    "count": "Bekleyen aday sayısı",
+    "oldest": "En eski bekleyen öneri",
+    "match": "En iyi eşleşme"
+  },
+  "empty": "Bekleyen öneri yok.",
+  "card": {
+    "pendingCount": "{count, plural, one {{countLabel} bekleyen aday} other {{countLabel} bekleyen aday}}",
+    "oldestPending": "En eski bekleyen öneri: {time}",
+    "bestMatch": "En iyi eşleşme: {match}",
+    "review": "{name} için önerileri incele"
+  }
+}

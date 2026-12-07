@@ -1,0 +1,72 @@
+{
+  "title": "资料修改请求",
+  "empty": "该类别中没有请求。",
+  "tabs": {
+    "label": "请求状态",
+    "pending": "待处理",
+    "accepted": "已接受",
+    "rejected": "已拒绝"
+  },
+  "kind": {
+    "profile": "修改个人信息",
+    "identity_photos": "修改身份照片"
+  },
+  "status": {
+    "pending": "审核中"
+  },
+  "columns": {
+    "name": "姓名",
+    "email": "电子邮箱",
+    "kind": "请求类型",
+    "createdAt": "请求日期",
+    "status": "状态",
+    "actions": "操作"
+  },
+  "dialog": {
+    "title": "修改请求详情",
+    "kindTitle": {
+      "profile": "个人资料修改请求",
+      "identity_photos": "身份照片修改请求"
+    },
+    "info": {
+      "status": "请求状态",
+      "createdAt": "请求日期",
+      "decidedBy": "决定人",
+      "decidedAt": "决定日期"
+    },
+    "changesTitle": "修改内容",
+    "changes": {
+      "field": "字段",
+      "previous": "原数据",
+      "next": "新数据",
+      "actions": "操作"
+    },
+    "identityPhoto": "身份照片",
+    "previousIdentityPhoto": "原身份照片",
+    "newIdentityPhoto": "新身份照片",
+    "save": "保存"
+  },
+  "fields": {
+    "age": "年龄",
+    "job": "职业"
+  },
+  "decision": {
+    "accept": "接受",
+    "reject": "拒绝",
+    "accepted": "已接受",
+    "rejected": "已拒绝",
+    "acceptItem": "接受{label}",
+    "rejectItem": "拒绝{label}",
+    "undoItem": "撤销对{label}的决定"
+  },
+  "rejectDialog": {
+    "title": "拒绝修改请求",
+    "description": "请说明拒绝该修改的原因，用户将收到原因通知。",
+    "reasonLabel": "拒绝原因",
+    "reasonPlaceholder": "在此填写拒绝原因...",
+    "submit": "发送"
+  },
+  "toast": {
+    "saved": "修改请求的决定已保存"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "appTitle": "Painel de suporte — Zefaaf",
+  "brand": "Zefaaf",
+  "supportPanel": "Painel de suporte",
+  "actions": {
+    "view": "Ver",
+    "viewItem": "Ver {name}",
+    "close": "Fechar",
+    "backHome": "Voltar ao início",
+    "increase": "Aumentar",
+    "decrease": "Diminuir",
+    "replaceItem": "Substituir {label}",
+    "uploadItem": "Enviar {label}"
+  },
+  "placeholders": {
+    "select": "Selecionar",
+    "search": "Pesquisar",
+    "date": "Escolha uma data"
+  },
+  "status": {
+    "loading": "Carregando"
+  },
+  "pagination": {
+    "label": "Paginação",
+    "previous": "Página anterior",
+    "next": "Próxima página",
+    "zoomIn": "Ampliar",
+    "zoomOut": "Reduzir"
+  },
+  "errors": {
+    "unexpected": "Algo deu errado. Tente novamente.",
+    "notFound": "Página não encontrada.",
+    "pageLoad": "Algo deu errado ao carregar esta página."
+  },
+  "upload": {
+    "unsupportedType": "Formato não suportado. Use JPG, PNG ou WEBP.",
+    "tooLarge": "A imagem tem mais de {max} MB."
+  },
+  "language": {
+    "label": "Idioma",
+    "change": "Mudar idioma"
+  }
+}

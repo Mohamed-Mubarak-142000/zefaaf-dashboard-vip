@@ -1,0 +1,36 @@
+{
+  "comingSoon": {
+    "fallbackTitle": "Çok yakında",
+    "message": "Bu bölüm geliştirme aşamasındadır ve yakında kullanıma sunulacaktır."
+  },
+  "home": {
+    "welcome": "Tekrar hoş geldiniz",
+    "intro": "Bu, ana kontrol panelinizdir. Hesabınızı ve önerilerinizi buradan takip edebilirsiniz.",
+    "verify": {
+      "title": "Önerilerinizi görmeden önce son bir adım",
+      "body": "Ekibimizin sizin için seçtiği önerileri görmek için önce kimliğinizi doğrulamanız gerekir. Bu, sizin ve platformdaki tüm üyelerin güvenliğini korumaya yardımcı olan hızlı ve gizli bir adımdır.",
+      "documentsMissing": "Kimliğiniz henüz doğrulanmadı. Ekibimizin incelemeye başlayabilmesi için lütfen fotoğraflarınızı şimdi gönderin.",
+      "action": "Kimliğinizi şimdi doğrulayın"
+    },
+    "tiles": {
+      "nominations": "Toplam öneri",
+      "identity": "Kimlik doğrulama durumu",
+      "service": "Hizmet durumu",
+      "serviceNotStarted": "Henüz başlamadı"
+    }
+  },
+  "subscription": {
+    "notStarted": {
+      "title": "Hizmetiniz henüz başlamadı",
+      "body": "Hizmet süreniz (tam üç ay), destek ekibi tarafından onaylanan ilk öneriyi aldığınız anda başlar. Kimlik doğrulama ve en uygun adayların aranması için geçen süre hizmet sürenize dahil edilmez."
+    },
+    "serviceStatus": "Hizmet durumu: {status}"
+  },
+  "photoConsent": {
+    "question": "Profil fotoğrafınızın erkek adaylara gösterilmesini kabul ediyor musunuz?",
+    "body": "Fotoğraflı profiller adaylardan daha fazla güven ve ilgi görür; bu da kabul edilme ve yanıt alma şansını artırır. Size uygun olanı seçin.",
+    "accept": "Evet, fotoğrafımın gösterilmesini kabul ediyorum",
+    "decline": "Hayır, fotoğrafımı gizlemeyi tercih ediyorum",
+    "saved": "Seçiminiz kaydedildi"
+  }
+}

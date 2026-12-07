@@ -5,6 +5,8 @@ import { RouterProvider } from 'react-router'
 import { AppProviders } from '@/app/providers'
 import { router } from '@/app/router/router'
 import { env } from '@/shared/config/env'
+import { readInitialLocale } from '@/shared/i18n/config'
+import { loadMessages } from '@/shared/i18n/messages'
 import { useSessionStore } from '@/shared/session/session-store'
 
 import '@/app/styles/globals.css'
@@ -25,11 +27,13 @@ async function enableMocks() {
   }
 }
 
-await enableMocks()
+// Messages for the first screen load alongside the mock API, so the app never renders untranslated.
+const initialLocale = readInitialLocale()
+await Promise.all([enableMocks(), loadMessages(initialLocale)])
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <AppProviders>
+    <AppProviders initialLocale={initialLocale}>
       <RouterProvider router={router} />
     </AppProviders>
   </StrictMode>,

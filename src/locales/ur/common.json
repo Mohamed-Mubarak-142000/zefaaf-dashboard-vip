@@ -1,0 +1,43 @@
+{
+  "appTitle": "سپورٹ پینل — Zefaaf",
+  "brand": "Zefaaf",
+  "supportPanel": "سپورٹ پینل",
+  "actions": {
+    "view": "دیکھیں",
+    "viewItem": "{name} دیکھیں",
+    "close": "بند کریں",
+    "backHome": "ہوم پیج پر واپس جائیں",
+    "increase": "بڑھائیں",
+    "decrease": "گھٹائیں",
+    "replaceItem": "{label} تبدیل کریں",
+    "uploadItem": "{label} اپ لوڈ کریں"
+  },
+  "placeholders": {
+    "select": "منتخب کریں",
+    "search": "تلاش کریں",
+    "date": "تاریخ منتخب کریں"
+  },
+  "status": {
+    "loading": "لوڈ ہو رہا ہے"
+  },
+  "pagination": {
+    "label": "صفحات کے درمیان نیویگیشن",
+    "previous": "پچھلا صفحہ",
+    "next": "اگلا صفحہ",
+    "zoomIn": "زوم اِن",
+    "zoomOut": "زوم آؤٹ"
+  },
+  "errors": {
+    "unexpected": "ایک غیر متوقع خرابی پیش آئی، براہِ کرم دوبارہ کوشش کریں۔",
+    "notFound": "صفحہ نہیں ملا۔",
+    "pageLoad": "صفحہ لوڈ کرتے وقت ایک غیر متوقع خرابی پیش آئی۔"
+  },
+  "upload": {
+    "unsupportedType": "یہ فارمیٹ معاون نہیں ہے۔ JPG، PNG یا WEBP استعمال کریں۔",
+    "tooLarge": "تصویر کا سائز {max} میگابائٹ سے زیادہ ہے۔"
+  },
+  "language": {
+    "label": "زبان",
+    "change": "زبان تبدیل کریں"
+  }
+}

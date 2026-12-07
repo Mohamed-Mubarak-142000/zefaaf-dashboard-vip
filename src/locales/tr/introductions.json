@@ -1,0 +1,39 @@
+{
+  "title": "Tanışma talepleri",
+  "stats": {
+    "pending": {
+      "title": "Bekleyen talepler",
+      "subtitle": "Tüm bekleyen talepler"
+    },
+    "accepted": {
+      "title": "Kabul edilen talepler",
+      "subtitle": "Tüm kabul edilen talepler"
+    },
+    "rejected": {
+      "title": "Reddedilen talepler",
+      "subtitle": "Tüm reddedilen talepler"
+    }
+  },
+  "filters": {
+    "status": "Talep durumu",
+    "source": "Talep türü",
+    "date": "Talep tarihi",
+    "allStatuses": "Tüm durumlar",
+    "allSources": "Tümü"
+  },
+  "columns": {
+    "requester": "Talep eden",
+    "candidate": "Aday",
+    "source": "Talep türü",
+    "createdAt": "Talep tarihi",
+    "status": "Talep durumu",
+    "actions": "İşlemler"
+  },
+  "detailsSoon": "Talep ayrıntıları yakında kullanılabilir olacak",
+  "empty": {
+    "all": "Tanışma talebi yok.",
+    "pending": "Bekleyen tanışma talebi yok.",
+    "accepted": "Kabul edilen tanışma talebi yok.",
+    "rejected": "Reddedilen tanışma talebi yok."
+  }
+}

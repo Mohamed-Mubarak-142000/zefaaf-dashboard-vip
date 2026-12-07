@@ -1,0 +1,25 @@
+{
+  "menu": "메뉴",
+  "expand": "메뉴 펼치기",
+  "collapse": "메뉴 접기",
+  "signOut": "로그아웃",
+  "lockedHint": "신원 인증 후 이용할 수 있습니다",
+  "attention": "조치 필요",
+  "support": {
+    "home": "홈",
+    "clients": "VIP 고객",
+    "nominations": "대기 중인 추천",
+    "introductions": "소개 요청",
+    "editRequests": "정보 수정 요청"
+  },
+  "member": {
+    "home": "홈",
+    "profile": "프로필",
+    "verification": "신원 인증",
+    "nominations": "내 추천",
+    "requests": "요청",
+    "subscription": "구독",
+    "support": "고객 지원 문의",
+    "password": "비밀번호 변경"
+  }
+}

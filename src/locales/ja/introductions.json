@@ -1,0 +1,39 @@
+{
+  "title": "紹介リクエスト",
+  "stats": {
+    "pending": {
+      "title": "保留中のリクエスト",
+      "subtitle": "保留中のすべてのリクエスト"
+    },
+    "accepted": {
+      "title": "承認済みのリクエスト",
+      "subtitle": "承認済みのすべてのリクエスト"
+    },
+    "rejected": {
+      "title": "却下済みのリクエスト",
+      "subtitle": "却下済みのすべてのリクエスト"
+    }
+  },
+  "filters": {
+    "status": "リクエストのステータス",
+    "source": "リクエスト種別",
+    "date": "リクエスト日",
+    "allStatuses": "すべてのステータス",
+    "allSources": "すべて"
+  },
+  "columns": {
+    "requester": "申請者",
+    "candidate": "候補者",
+    "source": "リクエスト種別",
+    "createdAt": "リクエスト日",
+    "status": "リクエストのステータス",
+    "actions": "操作"
+  },
+  "detailsSoon": "リクエストの詳細は近日公開予定です",
+  "empty": {
+    "all": "紹介リクエストはありません。",
+    "pending": "保留中の紹介リクエストはありません。",
+    "accepted": "承認済みの紹介リクエストはありません。",
+    "rejected": "却下済みの紹介リクエストはありません。"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "comingSoon": {
+    "fallbackTitle": "Inakuja hivi karibuni",
+    "message": "Sehemu hii inaendelezwa na itapatikana hivi karibuni."
+  },
+  "home": {
+    "welcome": "Karibu tena",
+    "intro": "Hii ni dashibodi yako kuu. Unaweza kufuatilia akaunti yako na mapendekezo yako kutoka hapa.",
+    "verify": {
+      "title": "Hatua moja ya mwisho kabla ya kuona mapendekezo yako",
+      "body": "Ili kuona mapendekezo ambayo timu yetu imekuchagulia, kwanza unahitaji kuthibitisha utambulisho wako. Ni hatua ya haraka na ya siri inayosaidia kukulinda wewe na kila mwanachama wa jukwaa.",
+      "documentsMissing": "Utambulisho wako bado haujathibitishwa. Tafadhali tuma picha zako sasa ili timu yetu ianze kuzikagua.",
+      "action": "Thibitisha utambulisho wako sasa"
+    },
+    "tiles": {
+      "nominations": "Jumla ya mapendekezo",
+      "identity": "Hali ya uthibitishaji wa utambulisho",
+      "service": "Hali ya huduma",
+      "serviceNotStarted": "Bado haijaanza"
+    }
+  },
+  "subscription": {
+    "notStarted": {
+      "title": "Huduma yako bado haijaanza",
+      "body": "Muda wa huduma yako (miezi mitatu kamili) unaanza mara tu unapopokea pendekezo lako la kwanza lililoidhinishwa na timu ya usaidizi. Muda unaotumika kuthibitisha utambulisho wako na kutafuta wagombea bora hauhesabiwi katika muda wa huduma yako."
+    },
+    "serviceStatus": "Hali ya huduma: {status}"
+  },
+  "photoConsent": {
+    "question": "Je, unakubali picha yako ya wasifu ionyeshwe kwa wagombea wanaume?",
+    "body": "Wasifu wenye picha hupata imani na hamasa zaidi kutoka kwa wagombea, jambo linaloongeza nafasi za kukubaliwa na kupata majibu. Chagua kinachokufaa.",
+    "accept": "Ndiyo, nakubali picha yangu ionyeshwe",
+    "decline": "Hapana, napendelea kuficha picha yangu",
+    "saved": "Chaguo lako limehifadhiwa"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "title": "Mwanzo",
+  "stats": {
+    "totalVip": {
+      "title": "Jumla ya wateja wa VIP",
+      "subtitle": "Wateja wote wa huduma"
+    },
+    "activeService": {
+      "title": "Huduma inayoendelea",
+      "subtitle": "Maombi yanayoshughulikiwa"
+    },
+    "pendingIdentity": {
+      "title": "Wanasubiri uthibitishaji wa utambulisho",
+      "subtitle": "Uthibitishaji haujakamilika"
+    },
+    "pendingNominations": {
+      "title": "Mapendekezo yanayosubiri",
+      "subtitle": "Yanasubiri ukaguzi"
+    },
+    "pendingIntroductions": {
+      "title": "Maombi ya kutambulishwa yanayosubiri",
+      "subtitle": "Yanasubiri jibu"
+    }
+  },
+  "awaitingReview": {
+    "title": "Wateja wanaosubiri ukaguzi wa mapendekezo",
+    "bestMatch": "Ulinganifu bora: {match}",
+    "empty": "Hakuna wateja wanaosubiri ukaguzi."
+  },
+  "pendingIntroductions": {
+    "title": "Maombi ya kutambulishwa yanayosubiri ukaguzi",
+    "meta": "{candidate} · {time}",
+    "empty": "Hakuna maombi ya kutambulishwa yanayosubiri."
+  }
+}

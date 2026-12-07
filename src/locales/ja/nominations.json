@@ -1,0 +1,30 @@
+{
+  "title": "保留中の推薦",
+  "stats": {
+    "clientsAwaiting": {
+      "title": "確認待ちの VIP クライアント",
+      "subtitle": "サービスの全クライアント"
+    },
+    "totalPending": {
+      "title": "保留中の候補者総数",
+      "subtitle": "サービスの全クライアント"
+    },
+    "averagePerClient": {
+      "title": "クライアントあたりの平均",
+      "subtitle": "サービスの全クライアント"
+    }
+  },
+  "sort": {
+    "label": "並べ替え",
+    "count": "保留中の候補者数",
+    "oldest": "最も古い保留中の推薦",
+    "match": "最も高いマッチ度"
+  },
+  "empty": "保留中の推薦はありません。",
+  "card": {
+    "pendingCount": "{count, plural, other {保留中の候補者 {countLabel} 人}}",
+    "oldestPending": "最も古い保留中の推薦：{time}",
+    "bestMatch": "最も高いマッチ度：{match}",
+    "review": "{name}の推薦を確認"
+  }
+}

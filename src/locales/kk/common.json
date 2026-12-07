@@ -1,0 +1,43 @@
+{
+  "appTitle": "Қолдау панелі — Zefaaf",
+  "brand": "Zefaaf",
+  "supportPanel": "Қолдау панелі",
+  "actions": {
+    "view": "Қарау",
+    "viewItem": "{name} — қарау",
+    "close": "Жабу",
+    "backHome": "Басты бетке оралу",
+    "increase": "Арттыру",
+    "decrease": "Азайту",
+    "replaceItem": "Ауыстыру: {label}",
+    "uploadItem": "Жүктеу: {label}"
+  },
+  "placeholders": {
+    "select": "Таңдаңыз",
+    "search": "Іздеу",
+    "date": "Күнді таңдаңыз"
+  },
+  "status": {
+    "loading": "Жүктелуде"
+  },
+  "pagination": {
+    "label": "Беттер бойынша навигация",
+    "previous": "Алдыңғы бет",
+    "next": "Келесі бет",
+    "zoomIn": "Үлкейту",
+    "zoomOut": "Кішірейту"
+  },
+  "errors": {
+    "unexpected": "Күтпеген қате орын алды. Қайталап көріңіз.",
+    "notFound": "Бет табылмады.",
+    "pageLoad": "Бетті жүктеу кезінде күтпеген қате орын алды."
+  },
+  "upload": {
+    "unsupportedType": "Формат қолдау көрсетілмейді. JPG, PNG немесе WEBP пайдаланыңыз.",
+    "tooLarge": "Сурет өлшемі {max} МБ-тан асады."
+  },
+  "language": {
+    "label": "Тіл",
+    "change": "Тілді өзгерту"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "required": "Ce champ est obligatoire",
+  "fullName": "Saisissez le nom complet",
+  "email": "Adresse e-mail invalide",
+  "phone": "Numéro de téléphone invalide",
+  "dialCode": "Sélectionnez un indicatif",
+  "gender": "Sélectionnez un sexe",
+  "country": "Sélectionnez un pays",
+  "nationality": "Sélectionnez une nationalité",
+  "serviceStartAt": "Saisissez la date de début du service",
+  "rejectReason": "Veuillez indiquer un motif de refus (5 caractères minimum)",
+  "tooLong": "Le texte est trop long"
+}

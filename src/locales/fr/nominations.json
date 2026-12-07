@@ -1,0 +1,30 @@
+{
+  "title": "Propositions en attente",
+  "stats": {
+    "clientsAwaiting": {
+      "title": "Clients VIP en attente d'examen",
+      "subtitle": "Tous les clients du service"
+    },
+    "totalPending": {
+      "title": "Total des candidats en attente",
+      "subtitle": "Tous les clients du service"
+    },
+    "averagePerClient": {
+      "title": "Moyenne par client",
+      "subtitle": "Tous les clients du service"
+    }
+  },
+  "sort": {
+    "label": "Trier par",
+    "count": "Nombre de candidats en attente",
+    "oldest": "Proposition en attente la plus ancienne",
+    "match": "Meilleure correspondance"
+  },
+  "empty": "Aucune proposition en attente.",
+  "card": {
+    "pendingCount": "{count, plural, one {{countLabel} candidat en attente} other {{countLabel} candidats en attente}}",
+    "oldestPending": "Plus ancienne proposition en attente : {time}",
+    "bestMatch": "Meilleure correspondance : {match}",
+    "review": "Examiner les propositions pour {name}"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "title": "Startseite",
+  "stats": {
+    "totalVip": {
+      "title": "VIP-Kunden gesamt",
+      "subtitle": "Alle Servicekunden"
+    },
+    "activeService": {
+      "title": "Aktiver Service",
+      "subtitle": "Laufende Anfragen"
+    },
+    "pendingIdentity": {
+      "title": "Warten auf Identitätsprüfung",
+      "subtitle": "Verifizierung unvollständig"
+    },
+    "pendingNominations": {
+      "title": "Offene Vorschläge",
+      "subtitle": "Warten auf Prüfung"
+    },
+    "pendingIntroductions": {
+      "title": "Offene Kennenlernanfragen",
+      "subtitle": "Warten auf Antwort"
+    }
+  },
+  "awaitingReview": {
+    "title": "Kunden mit Vorschlägen zur Prüfung",
+    "bestMatch": "Beste Übereinstimmung: {match}",
+    "empty": "Keine Kunden warten auf Prüfung."
+  },
+  "pendingIntroductions": {
+    "title": "Kennenlernanfragen zur Prüfung",
+    "meta": "{candidate} · {time}",
+    "empty": "Keine offenen Kennenlernanfragen."
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "gender": {
+    "female": "女",
+    "male": "男"
+  },
+  "governorate": {
+    "cairo": "开罗",
+    "giza": "吉萨",
+    "alex": "亚历山大",
+    "riyadh": "利雅得",
+    "jeddah": "吉达"
+  },
+  "reviewStatus": {
+    "accepted": "已接受",
+    "pending": "待处理",
+    "rejected": "已拒绝"
+  },
+  "requestSource": {
+    "smart": "智能婚配",
+    "web": "婚姻申请（网页）",
+    "app": "应用用户"
+  },
+  "dateRange": {
+    "all": "全部",
+    "today": "今天",
+    "week": "最近 7 天",
+    "month": "最近 30 天"
+  },
+  "identityStatus": {
+    "verified": "已验证",
+    "in_review": "审核中",
+    "unverified": "未验证"
+  },
+  "serviceStatus": {
+    "active": "进行中",
+    "awaiting_nomination": "等待推荐",
+    "not_started": "服务尚未开始"
+  },
+  "identitySlot": {
+    "id_front": "身份证（正面）",
+    "id_back": "身份证（背面）",
+    "photo_1": "个人照片 1",
+    "photo_2": "个人照片 2"
+  },
+  "photoVisibility": {
+    "shown": "照片可见",
+    "hidden": "照片已隐藏",
+    "unset": "未设置照片可见性"
+  }
+}

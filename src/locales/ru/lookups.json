@@ -1,0 +1,50 @@
+{
+  "gender": {
+    "female": "Женский",
+    "male": "Мужской"
+  },
+  "governorate": {
+    "cairo": "Каир",
+    "giza": "Гиза",
+    "alex": "Александрия",
+    "riyadh": "Эр-Рияд",
+    "jeddah": "Джидда"
+  },
+  "reviewStatus": {
+    "accepted": "Принято",
+    "pending": "Ожидает",
+    "rejected": "Отклонено"
+  },
+  "requestSource": {
+    "smart": "Умный брак",
+    "web": "Заявка на брак (сайт)",
+    "app": "Пользователь приложения"
+  },
+  "dateRange": {
+    "all": "Все",
+    "today": "Сегодня",
+    "week": "Последние 7 дней",
+    "month": "Последние 30 дней"
+  },
+  "identityStatus": {
+    "verified": "Подтверждена",
+    "in_review": "На проверке",
+    "unverified": "Не подтверждена"
+  },
+  "serviceStatus": {
+    "active": "Активна",
+    "awaiting_nomination": "Ожидает рекомендаций",
+    "not_started": "Услуга ещё не началась"
+  },
+  "identitySlot": {
+    "id_front": "Удостоверение личности (лицевая сторона)",
+    "id_back": "Удостоверение личности (оборотная сторона)",
+    "photo_1": "Личное фото 1",
+    "photo_2": "Личное фото 2"
+  },
+  "photoVisibility": {
+    "shown": "Фото видно",
+    "hidden": "Фото скрыто",
+    "unset": "Видимость фото не задана"
+  }
+}
