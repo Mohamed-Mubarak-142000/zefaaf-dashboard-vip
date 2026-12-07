@@ -19,13 +19,13 @@ export function ClientSearchBox() {
   }
 
   return (
-    <search className="w-full max-w-[22.0625rem]">
+    <search className="w-full max-w-72">
       <form onSubmit={onSubmit}>
         <SearchInput
           placeholder={t('placeholder')}
           value={value}
           onChange={(event) => setValue(event.target.value)}
-          className="p-4"
+          className="h-10 gap-2 px-4 py-0 text-body"
         />
       </form>
     </search>
