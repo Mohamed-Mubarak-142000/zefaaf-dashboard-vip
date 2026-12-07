@@ -1,0 +1,149 @@
+import { ArrowRight01Icon, Logout01Icon, SquareLock02Icon } from '@hugeicons/core-free-icons'
+import { NavLink, useNavigate } from 'react-router'
+
+import logoUrl from '@/assets/images/logo.svg'
+import { paths } from '@/app/router/paths'
+import { cn } from '@/shared/lib/cn'
+import { useSessionStore } from '@/shared/session/session-store'
+import { Avatar } from '@/shared/ui/avatar'
+import { Tag } from '@/shared/ui/badge'
+import { Icon } from '@/shared/ui/icon'
+
+import type { NavItem } from './nav-config'
+import { useUiStore } from './ui-store'
+
+interface SidebarProps {
+  items: readonly NavItem[]
+  counters?: Partial<Record<NonNullable<NavItem['counter']>, number>>
+  /** Member sidebar has no user card in Figma. */
+  showUser?: boolean
+}
+
+export function Sidebar({ items, counters, showUser = true }: SidebarProps) {
+  const collapsed = useUiStore((s) => s.sidebarCollapsed)
+  const toggle = useUiStore((s) => s.toggleSidebar)
+  const user = useSessionStore((s) => s.user)
+  const signOut = useSessionStore((s) => s.signOut)
+  const navigate = useNavigate()
+
+  return (
+    <aside
+      className={cn(
+        'sticky top-6 flex h-[calc(100dvh-3rem)] shrink-0 flex-col justify-between overflow-y-auto rounded-panel bg-surface px-4 py-6 transition-[width] duration-200',
+        collapsed ? 'w-[88px]' : 'w-sidebar',
+      )}
+    >
+      <div className="flex flex-col gap-6">
+        {/* Brand row */}
+        <div className={cn('flex items-center justify-between gap-4', collapsed && 'flex-col')}>
+          <div className="flex items-center gap-6">
+            <img src={logoUrl} alt="زفاف" width={33} height={43.56} />
+            {collapsed ? null : <p className="text-heading leading-normal text-ink">لوحة الدعم</p>}
+          </div>
+          <button
+            type="button"
+            onClick={toggle}
+            aria-label={collapsed ? 'توسيع القائمة' : 'طي القائمة'}
+            aria-expanded={!collapsed}
+            className="flex size-8 cursor-pointer items-center justify-center rounded-lg bg-brand-soft p-1 text-brand"
+          >
+            <Icon icon={ArrowRight01Icon} size={20} className={cn(!collapsed && 'rotate-180')} />
+          </button>
+        </div>
+
+        <hr className="border-line" />
+
+        <nav aria-label="القائمة" className="flex flex-col gap-3">
+          {collapsed ? null : <p className="text-body text-ink-label">القائمة</p>}
+          <ul className="flex flex-col gap-1.5">
+            {items.map((item) => (
+              <li key={item.to}>
+                <SidebarLink
+                  item={item}
+                  collapsed={collapsed}
+                  count={item.counter ? counters?.[item.counter] : undefined}
+                />
+              </li>
+            ))}
+          </ul>
+        </nav>
+      </div>
+
+      <div className="flex flex-col gap-6">
+        {showUser && user ? (
+          <>
+            <hr className="border-line" />
+            <div className="flex items-center gap-2">
+              <Avatar name={user.name} tone="gradient" />
+              {collapsed ? null : (
+                <div className="flex min-w-0 flex-col gap-1">
+                  <p className="truncate text-body text-ink">{user.name}</p>
+                  <p className="truncate text-caption text-ink-muted">{user.email}</p>
+                </div>
+              )}
+            </div>
+          </>
+        ) : (
+          <hr className="border-line" />
+        )}
+        <button
+          type="button"
+          onClick={() => {
+            signOut()
+            navigate(paths.root)
+          }}
+          className="flex cursor-pointer items-center gap-3 px-3 text-body text-ink-muted hover:text-ink"
+        >
+          <Icon icon={Logout01Icon} size={18} />
+          {collapsed ? <span className="sr-only">تسجيل الخروج</span> : 'تسجيل الخروج'}
+        </button>
+      </div>
+    </aside>
+  )
+}
+
+function SidebarLink({ item, collapsed, count }: { item: NavItem; collapsed: boolean; count?: number }) {
+  const label = collapsed ? <span className="sr-only">{item.label}</span> : <span>{item.label}</span>
+
+  if (item.locked) {
+    return (
+      <span
+        aria-disabled
+        title="سيتاح بعد التحقق من هويتك"
+        className="flex cursor-not-allowed items-center justify-between gap-3 p-3 text-body text-ink-muted"
+      >
+        <span className="flex items-center gap-3">
+          <Icon icon={item.icon} size={18} />
+          {label}
+        </span>
+        {collapsed ? null : <Icon icon={SquareLock02Icon} size={18} className="text-ink-lock" />}
+      </span>
+    )
+  }
+
+  return (
+    <NavLink
+      to={item.to}
+      end={item.end}
+      className={({ isActive }) =>
+        cn(
+          'flex items-center justify-between gap-3 rounded-full p-3 text-body leading-normal transition-colors outline-none focus-visible:ring-2 focus-visible:ring-brand/40',
+          isActive ? 'bg-inverse text-white' : 'text-ink-muted hover:bg-surface-muted hover:text-ink',
+          collapsed && 'justify-center',
+        )
+      }
+    >
+      <span className="flex items-center gap-3">
+        <Icon icon={item.icon} size={18} />
+        {label}
+      </span>
+      {collapsed ? null : count !== undefined ? (
+        <Tag tone="counter" size="md">
+          {count}
+        </Tag>
+      ) : item.attention ? (
+        <span aria-label="خطوة مطلوبة" className="size-4 rounded-full bg-brand" />
+      ) : null}
+    </NavLink>
+  )
+}

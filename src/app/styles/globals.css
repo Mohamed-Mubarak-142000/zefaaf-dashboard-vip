@@ -1,0 +1,133 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/alexandria';
+
+/*
+ * Design tokens — sourced from the "Zefaaf Balkan" Figma file variables.
+ * Every component reads these through Tailwind utilities (bg-brand, text-ink…);
+ * never hard-code a hex value in a component.
+ */
+@theme {
+  --font-sans: 'Alexandria Variable', 'Alexandria', system-ui, sans-serif;
+
+  /* Brand */
+  --color-brand: #b02898; /* Primary color New */
+  --color-brand-hover: #9a2185;
+  --color-brand-soft: #fbeef7; /* primary-3 */
+  --color-brand-tint: #f8e6f9; /* active pagination bg */
+  --color-brand-accent: #f668d1; /* active pagination fg/border */
+
+  /* Text */
+  --color-ink: #393a3b; /* Primary text color */
+  --color-ink-strong: #313131; /* Text/Primary */
+  --color-ink-muted: #636972; /* Dark grey */
+  --color-ink-label: #344054; /* button-secondary-fg */
+  --color-ink-subtle: #969696; /* sec-text-color */
+  --color-ink-placeholder: #9ca1a9; /* light-gray */
+  --color-ink-on-brand: #f5f5f5; /* text - buttons */
+
+  /* Surfaces */
+  --color-canvas: #faf9f7; /* BG color */
+  --color-surface: #ffffff;
+  --color-surface-muted: #f5f2f5; /* table header */
+  --color-inverse: #393a3b; /* active nav item */
+
+  /* Borders */
+  --color-line: #e3e3e3; /* Stroke color */
+  --color-line-input: #d0d5dd; /* button-secondary-border */
+  --color-line-table: #dce4e9; /* Border/Secondary */
+  --color-line-subtle: #dee2e7;
+  --color-line-strong: #c0c0c0; /* states/tertiary */
+  --color-line-divider: #d9d9d9; /* dialog footer, textarea */
+  --color-ink-faint: #b3b3b3; /* textarea placeholder */
+  --color-ink-lock: #b9b9b9; /* locked nav item icon */
+
+  --color-brand-muted: #ead6e4; /* primary-2 */
+  --color-brand-pill: #fad9ee; /* active segmented pill bg */
+  --color-brand-pill-ink: #c62092; /* active segmented pill fg */
+
+  /* Accent (purple) — active tabs & bulk actions */
+  --color-accent: #8f4fd9;
+  --color-accent-soft: #e9dcfa;
+  --color-accent-line: #a48ec0;
+
+  /* Neutral chips & controls */
+  --color-chip: #e3e3e3;
+  --color-tag: #f0f0f0;
+  --color-line-control: #c9d4db; /* checkbox, outline row buttons */
+
+  /* Feedback */
+  --color-counter: #407c0b; /* sidebar counter fg */
+  --color-counter-soft: #d6f1ac;
+  --color-success: #286751;
+  --color-success-soft: #c5eed0;
+  --color-warning: #e5c02e;
+  --color-warning-soft: #faf6d1;
+  --color-danger: #c7493d;
+  --color-danger-soft: #faddd9;
+  --color-positive: #34c759; /* solid accept button */
+  --color-negative: #ff383c; /* reject button fg */
+  --color-negative-soft: rgb(255 56 60 / 0.25);
+  --color-info: #014361;
+  --color-info-soft: #e5f6fd;
+  --color-decide-accept: rgb(31 144 0 / 0.7);
+  --color-decide-reject: #dc847e;
+  --color-decided-accept: #267635;
+  --color-decided-accept-soft: rgb(62 182 85 / 0.3);
+  --color-decided-reject: #cd4f46;
+  --color-decided-reject-soft: rgb(205 79 70 / 0.3);
+  --color-surface-subtle: #f4f4f4; /* detail table headers */
+  --color-navy: #224974;
+  --color-navy-soft: #d5e5fe;
+
+  /* Stat-card palette */
+  --color-tone-pink: #fbeef7;
+  --color-tone-blue: #cfdffd;
+  --color-tone-yellow: #f6f1da;
+  --color-tone-mauve: #ead6e4;
+  --color-tone-green: #cbefdf;
+  --color-tone-lavender: #ecebff; /* member hero banner */
+
+  /* Typography scale (Figma text styles) */
+  --text-label: 11px;
+  --text-label--line-height: 17.6px;
+  --text-label--letter-spacing: 0.3px;
+  --text-caption: 12px;
+  --text-caption--line-height: 19.2px;
+  --text-caption--letter-spacing: 0.2px;
+  --text-body: 14px;
+  --text-body--line-height: 22.4px;
+  --text-heading: 16px;
+  --text-heading--line-height: 25.6px;
+  --text-subtitle: 18px;
+  --text-subtitle--line-height: 28.8px;
+  --text-title: 24px;
+  --text-title--line-height: 38.4px;
+
+  /* Radii */
+  --radius-card: 24px;
+  --radius-panel: 12px;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px 0 rgb(16 24 40 / 0.05);
+
+  /* Layout */
+  --spacing-sidebar: 248px;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--color-ink);
+    background: var(--color-canvas);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    min-height: 100dvh;
+  }
+
+  /* Latin strings (emails, phone numbers) inside RTL cells keep their order. */
+  bdi {
+    unicode-bidi: isolate;
+  }
+}

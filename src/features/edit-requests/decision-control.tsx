@@ -1,0 +1,79 @@
+import { CancelCircleIcon, CheckmarkCircle02Icon } from '@hugeicons/core-free-icons'
+
+import { cn } from '@/shared/lib/cn'
+import { Icon } from '@/shared/ui/icon'
+
+import type { ChangeDecision } from './api'
+
+interface DecisionControlProps {
+  /** Decision already saved on the server — read-only. */
+  saved: ChangeDecision | null
+  /** Unsaved local decision. */
+  draft: ChangeDecision | undefined
+  onChange: (decision: ChangeDecision | undefined) => void
+  size?: 'sm' | 'md'
+  label: string
+}
+
+/** Accept / reject pair that collapses into a result chip ("تم القبول" / "تم الرفض"). */
+export function DecisionControl({ saved, draft, onChange, size = 'sm', label }: DecisionControlProps) {
+  const decision = saved ?? draft
+
+  if (decision) {
+    const accepted = decision === 'accepted'
+    const chip = (
+      <span
+        className={cn(
+          'inline-flex h-[22px] items-center gap-1.5 rounded-full px-2 text-caption',
+          accepted
+            ? 'bg-decided-accept-soft text-decided-accept'
+            : 'bg-decided-reject-soft text-decided-reject',
+        )}
+      >
+        {accepted ? 'تم القبول' : 'تم الرفض'}
+        <Icon icon={accepted ? CheckmarkCircle02Icon : CancelCircleIcon} size={18} />
+      </span>
+    )
+    // An unsaved decision can be undone by clicking its chip.
+    return saved ? (
+      chip
+    ) : (
+      <button
+        type="button"
+        onClick={() => onChange(undefined)}
+        aria-label={`تراجع عن قرار ${label}`}
+        className="cursor-pointer"
+      >
+        {chip}
+      </button>
+    )
+  }
+
+  const base = cn(
+    'inline-flex flex-1 cursor-pointer items-center justify-center gap-2 rounded-full text-caption text-white',
+    size === 'sm' ? 'px-2 py-1' : 'h-8 px-4',
+  )
+
+  return (
+    <div className={cn('flex gap-1', size === 'md' ? 'w-[184px] gap-3' : 'w-full')}>
+      <button
+        type="button"
+        aria-label={`قبول ${label}`}
+        onClick={() => onChange('accepted')}
+        className={cn(base, 'bg-decide-accept')}
+      >
+        قبول
+        <Icon icon={CheckmarkCircle02Icon} size={18} />
+      </button>
+      <button
+        type="button"
+        aria-label={`رفض ${label}`}
+        onClick={() => onChange('rejected')}
+        className={cn(base, 'bg-decide-reject')}
+      >
+        رفض
+        <Icon icon={CancelCircleIcon} size={18} />
+      </button>
+    </div>
+  )
+}
