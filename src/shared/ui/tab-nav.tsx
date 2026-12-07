@@ -10,7 +10,13 @@ export interface TabNavItem {
 /** Route-driven pill tabs — each tab is a URL so it can be linked to and survives reloads. */
 export function TabNav({ items, className }: { items: readonly TabNavItem[]; className?: string }) {
   return (
-    <nav className={cn('flex w-fit flex-wrap gap-2 rounded-full bg-surface p-2', className)}>
+    <nav
+      className={cn(
+        // One scrollable row on narrow screens instead of wrapping into a tall pill.
+        'flex w-fit max-w-full [scrollbar-width:none] gap-2 overflow-x-auto rounded-full bg-surface p-2',
+        className,
+      )}
+    >
       {items.map((item) => (
         <NavLink
           key={item.to}

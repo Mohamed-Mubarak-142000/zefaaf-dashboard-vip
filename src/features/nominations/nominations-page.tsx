@@ -108,8 +108,8 @@ function NominationGroupCard({ group }: { group: PendingNominationGroup }) {
   const t = useTranslations('nominations.card')
   const format = useFormat()
   return (
-    <article className="flex items-center justify-between gap-4 rounded-card border border-line px-4 py-2.5">
-      <div className="flex items-start gap-3">
+    <article className="flex flex-wrap items-center justify-between gap-4 rounded-card border border-line px-4 py-2.5">
+      <div className="flex min-w-0 items-start gap-3">
         <Avatar name={group.clientName} src={group.photoUrl} />
         <div className="flex flex-col gap-2 py-0.5">
           <h3 className="text-heading leading-normal text-ink">{group.clientName}</h3>
@@ -128,7 +128,7 @@ function NominationGroupCard({ group }: { group: PendingNominationGroup }) {
           </ul>
         </div>
       </div>
-      <div className="flex items-center gap-4">
+      <div className="ms-auto flex items-center gap-4">
         <Tag tone="navy">{t('bestMatch', { match: format.percent(group.bestMatch) })}</Tag>
         <ArrowLink
           to={paths.support.clientTab(group.clientId, 'matches')}
@@ -142,8 +142,8 @@ function NominationGroupCard({ group }: { group: PendingNominationGroup }) {
 /** Same box model as NominationGroupCard: avatar, name + two caption lines, match tag and arrow. */
 function NominationGroupCardSkeleton() {
   return (
-    <div className="flex items-center justify-between gap-4 rounded-card border border-line px-4 py-2.5">
-      <div className="flex items-start gap-3">
+    <div className="flex flex-wrap items-center justify-between gap-4 rounded-card border border-line px-4 py-2.5">
+      <div className="flex min-w-0 items-start gap-3">
         <Skeleton className="size-14 shrink-0 rounded-full" />
         <div className="flex flex-col gap-2 py-0.5">
           <Skeleton className="my-1 h-4 w-32" />
@@ -157,7 +157,7 @@ function NominationGroupCardSkeleton() {
           </div>
         </div>
       </div>
-      <div className="flex items-center gap-4">
+      <div className="ms-auto flex items-center gap-4">
         <Skeleton className="h-[2.0625rem] w-28 rounded-full" />
         <Skeleton className="size-10 shrink-0 rounded-full" />
       </div>

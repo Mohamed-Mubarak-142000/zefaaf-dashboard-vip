@@ -26,7 +26,7 @@ export function ClientHeaderCard({ client }: { client: ClientProfile }) {
 
   return (
     <Panel className="flex flex-col gap-4 p-4">
-      <div className="flex items-center justify-between gap-4">
+      <div className="flex flex-wrap items-center justify-between gap-4">
         <div className="flex items-center gap-2">
           <Avatar name={client.name} size="xs" tone="gradient" />
           <p className="text-body text-ink">{client.name}</p>

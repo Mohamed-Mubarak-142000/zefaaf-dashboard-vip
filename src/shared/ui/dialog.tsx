@@ -84,7 +84,7 @@ export function DialogFooter({ className, ...props }: ComponentProps<'footer'>) 
   return (
     <footer
       className={cn(
-        'flex shrink-0 items-center justify-end gap-6 border-t border-line-divider p-3',
+        'flex shrink-0 flex-wrap items-center justify-end gap-3 border-t border-line-divider p-3 sm:gap-6',
         className,
       )}
       {...props}

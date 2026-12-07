@@ -51,7 +51,7 @@ export function SegmentedControl<T extends string>({
       // Radix emits '' when the active item is clicked again — keep the current value.
       onValueChange={(next) => next && onValueChange(next as T)}
       className={cn(
-        'inline-flex w-fit items-center gap-2 rounded-full bg-surface p-2',
+        'inline-flex w-fit max-w-full [scrollbar-width:none] items-center gap-2 overflow-x-auto rounded-full bg-surface p-2',
         bordered && 'border border-line',
         className,
       )}

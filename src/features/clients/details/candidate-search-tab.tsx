@@ -73,7 +73,7 @@ export function CandidateSearchTab() {
 
       <div className="flex flex-wrap items-center gap-6">
         <Alert className="min-w-[20rem] flex-1">{t('systemHint')}</Alert>
-        <div className="flex gap-4">
+        <div className="flex flex-wrap gap-4">
           <Button
             onClick={() => start.mutate('ai')}
             disabled={running || isPending}

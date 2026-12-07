@@ -32,3 +32,6 @@ e2e/.results
 e2e/__screens__
 playwright-report
 dist-e2e
+
+# Vercel
+.vercel

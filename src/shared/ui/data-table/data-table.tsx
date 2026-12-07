@@ -78,7 +78,8 @@ export function DataTable<T extends RowData>({
   return (
     <div className={cn('overflow-hidden rounded-lg border border-line-table bg-surface', className)}>
       <div className="overflow-x-auto">
-        <table aria-busy={isLoading || undefined} className="w-full border-collapse text-start">
+        {/* Below ~44rem the table scrolls sideways instead of squeezing its columns. */}
+        <table aria-busy={isLoading || undefined} className="w-full min-w-[44rem] border-collapse text-start">
           <thead>
             {table.getHeaderGroups().map((group) => (
               <tr key={group.id}>
@@ -132,7 +133,8 @@ export function DataTable<T extends RowData>({
                           <td
                             key={cell.id}
                             className={cn(
-                              'h-[3.125rem] border-s border-b border-line-table px-4 py-2 text-body text-ink-strong group-data-highlighted:bg-brand-soft first:border-s-0',
+                              // Cells keep their text on one line; narrow screens scroll the table instead of wrapping.
+                              'h-[3.125rem] border-s border-b border-line-table px-4 py-2 text-body whitespace-nowrap text-ink-strong group-data-highlighted:bg-brand-soft first:border-s-0',
                               cell.column.columnDef.meta?.cellClassName,
                             )}
                           >

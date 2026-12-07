@@ -19,12 +19,18 @@ interface SidebarProps {
   counters?: Partial<Record<NonNullable<NavItem['counter']>, number>>
   /** Member sidebar has no user card in Figma. */
   showUser?: boolean
+  /**
+   * `rail`: the sticky, collapsible desktop column. `drawer`: full-height content of the mobile
+   * navigation drawer (never collapsed, no collapse toggle).
+   */
+  variant?: 'rail' | 'drawer'
 }
 
-export function Sidebar({ items, counters, showUser = true }: SidebarProps) {
+export function Sidebar({ items, counters, showUser = true, variant = 'rail' }: SidebarProps) {
   const t = useTranslations()
   const { locale } = useLocaleSwitch()
-  const collapsed = useUiStore((s) => s.sidebarCollapsed)
+  const drawer = variant === 'drawer'
+  const collapsed = useUiStore((s) => s.sidebarCollapsed) && !drawer
   const toggle = useUiStore((s) => s.toggleSidebar)
   const user = useSessionStore((s) => s.user)
   const signOut = useSessionStore((s) => s.signOut)
@@ -33,14 +39,20 @@ export function Sidebar({ items, counters, showUser = true }: SidebarProps) {
   return (
     <aside
       className={cn(
-        'sticky top-6 flex h-[calc(100dvh-3rem)] shrink-0 flex-col justify-between overflow-y-auto rounded-panel bg-surface px-4 py-6 transition-[width] duration-200',
-        collapsed ? 'w-[5.5rem]' : 'w-sidebar',
+        'flex shrink-0 flex-col justify-between overflow-y-auto bg-surface px-4 py-6',
+        drawer
+          ? 'h-full w-full'
+          : cn(
+              'sticky top-6 h-[calc(100dvh-3rem)] rounded-panel transition-[width] duration-200',
+              // Expanded: Figma's 248px, growing to fit longer labels (other languages) up to 20rem.
+              collapsed ? 'w-[5.5rem]' : 'w-max max-w-[20rem] min-w-sidebar',
+            ),
       )}
     >
       <div className="flex flex-col gap-6">
         {/* Brand row */}
         <div className={cn('flex items-center justify-between gap-4', collapsed && 'flex-col')}>
-          <div className="flex items-center gap-6">
+          <div className="flex min-w-0 items-center gap-4">
             <img
               src={logoUrl}
               alt={t('common.brand')}
@@ -49,18 +61,22 @@ export function Sidebar({ items, counters, showUser = true }: SidebarProps) {
               className="h-auto w-[2.0625rem]"
             />
             {collapsed ? null : (
-              <p className="text-heading leading-normal text-ink">{t('common.supportPanel')}</p>
+              <p className="truncate text-heading leading-normal whitespace-nowrap text-ink">
+                {t('common.supportPanel')}
+              </p>
             )}
           </div>
-          <button
-            type="button"
-            onClick={toggle}
-            aria-label={collapsed ? t('nav.expand') : t('nav.collapse')}
-            aria-expanded={!collapsed}
-            className="flex size-8 cursor-pointer items-center justify-center rounded-lg bg-brand-soft p-1 text-brand"
-          >
-            <Icon icon={ArrowRight01Icon} size={20} mirrored className={cn(!collapsed && 'rotate-180')} />
-          </button>
+          {drawer ? null : (
+            <button
+              type="button"
+              onClick={toggle}
+              aria-label={collapsed ? t('nav.expand') : t('nav.collapse')}
+              aria-expanded={!collapsed}
+              className="flex size-8 cursor-pointer items-center justify-center rounded-lg bg-brand-soft p-1 text-brand"
+            >
+              <Icon icon={ArrowRight01Icon} size={20} mirrored className={cn(!collapsed && 'rotate-180')} />
+            </button>
+          )}
         </div>
 
         <hr className="border-line" />
@@ -127,7 +143,11 @@ export function Sidebar({ items, counters, showUser = true }: SidebarProps) {
 function SidebarLink({ item, collapsed, count }: { item: NavItem; collapsed: boolean; count?: number }) {
   const t = useTranslations('nav')
   const text = t(item.labelKey)
-  const label = collapsed ? <span className="sr-only">{text}</span> : <span>{text}</span>
+  const label = collapsed ? (
+    <span className="sr-only">{text}</span>
+  ) : (
+    <span className="truncate whitespace-nowrap">{text}</span>
+  )
 
   if (item.locked) {
     return (
@@ -136,7 +156,7 @@ function SidebarLink({ item, collapsed, count }: { item: NavItem; collapsed: boo
         title={t('lockedHint')}
         className="flex cursor-not-allowed items-center justify-between gap-3 p-3 text-body text-ink-muted"
       >
-        <span className="flex items-center gap-3">
+        <span className="flex min-w-0 items-center gap-3">
           <Icon icon={item.icon} size={18} />
           {label}
         </span>
@@ -157,7 +177,7 @@ function SidebarLink({ item, collapsed, count }: { item: NavItem; collapsed: boo
         )
       }
     >
-      <span className="flex items-center gap-3">
+      <span className="flex min-w-0 items-center gap-3">
         <Icon icon={item.icon} size={18} />
         {label}
       </span>

@@ -19,7 +19,7 @@ export function ClientSearchBox() {
   }
 
   return (
-    <search className="w-full max-w-72">
+    <search className="w-full max-w-72 max-sm:max-w-none">
       <form onSubmit={onSubmit}>
         <SearchInput
           placeholder={t('placeholder')}

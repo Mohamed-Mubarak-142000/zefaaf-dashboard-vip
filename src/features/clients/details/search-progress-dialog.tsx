@@ -36,7 +36,7 @@ export function SearchProgressDialog({ open, search, stopping, onStop, onClose }
   return (
     <Dialog open={open} onOpenChange={(next) => !next && onClose()}>
       <DialogContent size="md" title={t('title')} hideTitle>
-        <DialogBody className="items-center gap-4 px-20 pt-0 pb-10 text-center">
+        <DialogBody className="items-center gap-4 px-6 pt-0 pb-10 text-center sm:px-20">
           <img
             src={hourglassUrl}
             alt=""

@@ -11,7 +11,7 @@ interface FilterSelectProps<T extends string> {
 /** Labelled compact select used in list toolbars ("حالة الهوية", "نوع الطلب"…). */
 export function FilterSelect<T extends string>({ label, className, ...props }: FilterSelectProps<T>) {
   return (
-    <Field label={label} size="sm" className={className ?? 'w-[16.6875rem]'}>
+    <Field label={label} size="sm" className={className ?? 'w-full sm:w-[16.6875rem]'}>
       <Select {...props} />
     </Field>
   )

@@ -148,7 +148,8 @@ export function StatGrid({ children, className }: { children: ReactNode; classNa
   return (
     <div
       className={cn(
-        'grid auto-cols-fr grid-flow-col gap-6 rounded-card bg-surface p-6 max-lg:grid-flow-row max-lg:grid-cols-2',
+        // 1 column on phones, 2 on tablets, 3 on small laptops, one row from xl (Figma).
+        'grid grid-cols-1 gap-3 rounded-card bg-surface p-3 sm:grid-cols-2 sm:gap-4 sm:p-4 lg:grid-cols-3 lg:p-6 xl:auto-cols-fr xl:grid-flow-col xl:grid-cols-none xl:gap-6',
         className,
       )}
     >

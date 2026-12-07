@@ -149,14 +149,14 @@ export function MatchesTab() {
           >
             <SearchInput
               placeholder={t('searchPlaceholder')}
-              className="w-[17.375rem]"
+              className="w-full sm:w-[17.375rem]"
               value={draft.q}
               onChange={(event) => setDraft((d) => ({ ...d, q: event.target.value }))}
             />
             <Select
               aria-label={t('source')}
               size="sm"
-              className="w-[12.375rem]"
+              className="w-full sm:w-[12.375rem]"
               options={sourceFilter}
               value={draft.source}
               onValueChange={(source) => setDraft((d) => ({ ...d, source }))}

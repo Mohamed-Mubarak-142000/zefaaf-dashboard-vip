@@ -43,7 +43,7 @@ export function Pagination({ page, pageCount, onPageChange, zoom }: PaginationPr
   const items = getPageItems(page, pageCount)
 
   return (
-    <div className="flex items-center justify-between bg-surface px-4 py-3">
+    <div className="flex flex-wrap items-center justify-between gap-3 bg-surface px-4 py-3">
       <nav aria-label={t('label')} className="flex items-center gap-0.5">
         {/* Figma shows only the "next" chevron; "previous" appears once there is somewhere to go back to. */}
         {page > 1 ? (
