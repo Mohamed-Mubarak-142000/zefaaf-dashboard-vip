@@ -48,7 +48,7 @@ export function DashboardPage() {
     <>
       <PageHeader title={t('title')} actions={<ClientSearchBox />} />
 
-      <StatGrid className="xl:grid-cols-5">
+      <StatGrid>
         {statCards.map(({ key, tone, to }) => (
           <StatCard
             key={key}

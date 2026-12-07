@@ -148,8 +148,8 @@ export function StatGrid({ children, className }: { children: ReactNode; classNa
   return (
     <div
       className={cn(
-        // 1 column on phones, 2 on tablets, 3 up to 1536px, one row from 2xl (Figma) so long titles never wrap.
-        'grid grid-cols-1 gap-3 rounded-card bg-surface p-3 sm:grid-cols-2 sm:gap-4 sm:p-4 lg:grid-cols-3 lg:p-6 2xl:auto-cols-fr 2xl:grid-flow-col 2xl:grid-cols-none 2xl:gap-6',
+        // Use a single row of equal-width cards from xl, regardless of the card count.
+        'grid grid-cols-1 gap-3 rounded-card bg-surface p-3 sm:grid-cols-2 sm:gap-4 sm:p-4 lg:grid-cols-3 lg:p-6 xl:auto-cols-fr xl:grid-flow-col xl:grid-cols-none 2xl:gap-6',
         className,
       )}
     >
