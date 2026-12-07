@@ -72,7 +72,7 @@ export function CandidateSearchTab() {
       </LoadingRegion>
 
       <div className="flex flex-wrap items-center gap-6">
-        <Alert className="min-w-[320px] flex-1">{t('systemHint')}</Alert>
+        <Alert className="min-w-[20rem] flex-1">{t('systemHint')}</Alert>
         <div className="flex gap-4">
           <Button
             onClick={() => start.mutate('ai')}

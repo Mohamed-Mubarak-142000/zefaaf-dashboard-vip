@@ -29,25 +29,30 @@ const toneBg: Record<StatTone, string> = {
 /**
  * The card silhouette from Figma ("Subtract"): a rounded rectangle whose bottom-left corner
  * holds a 60×60 pocket for the arrow button, joined by 30px concave/convex curves.
- * Generated per size so the curves never distort when the card stretches.
+ * Generated per size so the curves never distort when the card stretches. Figma's px geometry is
+ * multiplied by `unit` (root font size / 16) so the pocket scales with the rem-based arrow button.
  */
-function notchedPath(w: number, h: number, r = 40) {
-  const radius = Math.max(0, Math.min(r, h - 90, w / 4))
+function notchedPath(w: number, h: number, unit = 1) {
+  const [p30, p60, p90] = [30 * unit, 60 * unit, 90 * unit]
+  const radius = Math.max(0, Math.min(40 * unit, h - p90, w / 4))
   return [
     `M${radius},0`,
     `H${w - radius}`,
     `A${radius},${radius} 0 0 1 ${w},${radius}`,
     `V${h - radius}`,
     `A${radius},${radius} 0 0 1 ${w - radius},${h}`,
-    'H90',
-    `A30,30 0 0 1 60,${h - 30}`,
-    `A30,30 0 0 0 30,${h - 60}`,
-    `A30,30 0 0 1 0,${h - 90}`,
+    `H${p90}`,
+    `A${p30},${p30} 0 0 1 ${p60},${h - p30}`,
+    `A${p30},${p30} 0 0 0 ${p30},${h - p60}`,
+    `A${p30},${p30} 0 0 1 0,${h - p90}`,
     `V${radius}`,
     `A${radius},${radius} 0 0 1 ${radius},0`,
     'Z',
   ].join(' ')
 }
+
+/** Current rem size relative to the 16px the Figma geometry was drawn at. */
+const remUnit = () => parseFloat(getComputedStyle(document.documentElement).fontSize) / 16 || 1
 
 interface StatCardProps {
   title: string
@@ -70,7 +75,7 @@ export function StatCard({ title, subtitle, value, loading, tone, to, className 
     <div
       ref={ref}
       className={cn(
-        'relative isolate flex min-h-[142px] flex-col justify-between p-6',
+        'relative isolate flex min-h-[8.875rem] flex-col justify-between p-6',
         notched ? '' : cn('rounded-card', toneBg[tone]),
         className,
       )}
@@ -85,7 +90,7 @@ export function StatCard({ title, subtitle, value, loading, tone, to, className 
           height={height}
           viewBox={`0 0 ${width} ${height}`}
         >
-          <path d={notchedPath(width, height)} className={toneFill[tone]} />
+          <path d={notchedPath(width, height, remUnit())} className={toneFill[tone]} />
         </svg>
       ) : null}
 
@@ -95,7 +100,7 @@ export function StatCard({ title, subtitle, value, loading, tone, to, className 
       </div>
 
       {loading ? (
-        <Skeleton className="my-1.5 h-[26px] w-16 bg-white/60" />
+        <Skeleton className="my-1.5 h-[1.625rem] w-16 bg-white/60" />
       ) : (
         <p className="text-title text-ink">{value}</p>
       )}
@@ -127,7 +132,7 @@ export function InfoTile({
 }) {
   const numeric = typeof value === 'number'
   return (
-    <div className={cn('flex h-[116px] flex-col justify-between rounded-card p-6 pb-3', toneBg[tone])}>
+    <div className={cn('flex h-[7.25rem] flex-col justify-between rounded-card p-6 pb-3', toneBg[tone])}>
       <p className="text-heading text-ink">{title}</p>
       {loading ? (
         <Skeleton className="mb-2 h-5 w-24 bg-white/60" />

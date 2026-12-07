@@ -58,7 +58,7 @@ function buildClientColumns(t: Translator, format: Formatters, lookups: Lookups)
     col.display({
       id: 'actions',
       header: t('clients.list.columns.actions'),
-      meta: { headerClassName: 'w-[138px]' },
+      meta: { headerClassName: 'w-[8.625rem]' },
       cell: ({ row }) => <ViewLink to={paths.support.client(row.original.id)} />,
     }),
   ])

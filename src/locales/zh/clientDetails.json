@@ -87,7 +87,7 @@
   },
   "matches": {
     "title": "匹配结果",
-    "summary": "{count, plural, other {{countLabel} 位候选人，按匹配度排序——每页显示前 20 位。}}",
+    "summary": "{count, plural, other {{countLabel} 位候选人，按匹配度排序——每页显示前 {pageSize} 位。}}",
     "cannotSend": {
       "title": "暂时无法向该客户发送推荐邮件",
       "description": "需等待客户选择是否显示照片后才能启用发送。"

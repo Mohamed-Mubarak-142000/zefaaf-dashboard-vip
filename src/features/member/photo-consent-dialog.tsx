@@ -21,11 +21,17 @@ export function PhotoConsentDialog({ open, onOpenChange }: PhotoConsentDialogPro
 
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
-      <DialogContent size="lg" hideTitle title={t('question')} className="max-w-[687px] rounded-lg">
+      <DialogContent size="lg" hideTitle title={t('question')} className="max-w-[42.9375rem] rounded-lg">
         <DialogBody className="items-center gap-6 px-6 pt-0 pb-8 text-center">
-          <img src={consentArt} alt="" width={341} height={341} className="max-h-[40dvh] w-auto" />
+          <img
+            src={consentArt}
+            alt=""
+            width={341}
+            height={341}
+            className="h-auto max-h-[40dvh] w-[21.3125rem] object-contain"
+          />
           <p className="text-subtitle text-ink">{t('question')}</p>
-          <p className="max-w-[501px] text-heading text-ink-muted">{t('body')}</p>
+          <p className="max-w-[31.3125rem] text-heading text-ink-muted">{t('body')}</p>
         </DialogBody>
         <DialogFooter className="px-6">
           <Button

@@ -43,7 +43,7 @@ export function RejectReasonDialog({ open, onOpenChange, onSubmit, submitting }:
             </Field>
           </DialogBody>
           <DialogFooter>
-            <Button type="submit" size="md" className="w-[104px]" loading={submitting}>
+            <Button type="submit" size="md" className="w-[6.5rem]" loading={submitting}>
               {t('submit')}
             </Button>
           </DialogFooter>

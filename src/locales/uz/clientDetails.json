@@ -87,7 +87,7 @@
   },
   "matches": {
     "title": "Moslik natijalari",
-    "summary": "{count, plural, one {{countLabel} ta nomzod, moslik darajasi boʻyicha saralangan — har sahifada eng yaxshi 20 ta.} other {{countLabel} ta nomzod, moslik darajasi boʻyicha saralangan — har sahifada eng yaxshi 20 ta.}}",
+    "summary": "{count, plural, one {{countLabel} ta nomzod, moslik darajasi boʻyicha saralangan — har sahifada eng yaxshi {pageSize} ta.} other {{countLabel} ta nomzod, moslik darajasi boʻyicha saralangan — har sahifada eng yaxshi {pageSize} ta.}}",
     "cannotSend": {
       "title": "Bu mijozga hozircha tavsiya xatlarini yuborib boʻlmaydi",
       "description": "Yuborishni yoqish uchun mijoz suratini koʻrsatish yoki koʻrsatmaslikni tanlashi kutilmoqda."

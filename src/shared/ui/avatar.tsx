@@ -8,9 +8,9 @@ const avatarVariants = cva(
   {
     variants: {
       size: {
-        xs: 'size-[29px] text-subtitle',
+        xs: 'size-[1.8125rem] text-subtitle',
         md: 'size-14 text-subtitle',
-        lg: 'size-[60px] text-subtitle',
+        lg: 'size-[3.75rem] text-subtitle',
       },
       tone: {
         soft: 'bg-brand-soft',

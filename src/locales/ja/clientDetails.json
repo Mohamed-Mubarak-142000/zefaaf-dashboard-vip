@@ -87,7 +87,7 @@
   },
   "matches": {
     "title": "マッチング結果",
-    "summary": "{count, plural, other {{countLabel} 人の候補者（マッチ度順、1 ページあたり上位 20 人）}}",
+    "summary": "{count, plural, other {{countLabel} 人の候補者（マッチ度順、1 ページあたり上位 {pageSize} 人）}}",
     "cannotSend": {
       "title": "このクライアントにはまだ推薦メールを送信できません",
       "description": "送信を有効にするには、クライアントが写真の表示設定を選択する必要があります。"

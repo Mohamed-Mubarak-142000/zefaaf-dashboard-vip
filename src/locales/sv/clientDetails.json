@@ -87,7 +87,7 @@
   },
   "matches": {
     "title": "Matchningsresultat",
-    "summary": "{count, plural, one {{countLabel} kandidat, sorterad efter matchningsgrad — topp 20 per sida.} other {{countLabel} kandidater, sorterade efter matchningsgrad — topp 20 per sida.}}",
+    "summary": "{count, plural, one {{countLabel} kandidat, sorterad efter matchningsgrad — topp {pageSize} per sida.} other {{countLabel} kandidater, sorterade efter matchningsgrad — topp {pageSize} per sida.}}",
     "cannotSend": {
       "title": "Nomineringsmejl kan inte skickas till den här kunden än",
       "description": "Inväntar att kunden väljer om fotot ska visas innan utskick aktiveras."

@@ -106,7 +106,7 @@ export function DataTable<T extends RowData>({
                         key={column.id}
                         aria-hidden
                         className={cn(
-                          'h-[50px] border-s border-b border-line-table px-4 py-2 first:border-s-0',
+                          'h-[3.125rem] border-s border-b border-line-table px-4 py-2 first:border-s-0',
                           column.columnDef.meta?.cellClassName,
                         )}
                       >
@@ -132,7 +132,7 @@ export function DataTable<T extends RowData>({
                           <td
                             key={cell.id}
                             className={cn(
-                              'h-[50px] border-s border-b border-line-table px-4 py-2 text-body text-ink-strong group-data-highlighted:bg-brand-soft first:border-s-0',
+                              'h-[3.125rem] border-s border-b border-line-table px-4 py-2 text-body text-ink-strong group-data-highlighted:bg-brand-soft first:border-s-0',
                               cell.column.columnDef.meta?.cellClassName,
                             )}
                           >

@@ -87,7 +87,7 @@
   },
   "matches": {
     "title": "Uyğunluq nəticələri",
-    "summary": "{count, plural, one {{countLabel} namizəd, uyğunluq faizinə görə sıralanıb — hər səhifədə ən yaxşı 20.} other {{countLabel} namizəd, uyğunluq faizinə görə sıralanıb — hər səhifədə ən yaxşı 20.}}",
+    "summary": "{count, plural, one {{countLabel} namizəd, uyğunluq faizinə görə sıralanıb — hər səhifədə ən yaxşı {pageSize}.} other {{countLabel} namizəd, uyğunluq faizinə görə sıralanıb — hər səhifədə ən yaxşı {pageSize}.}}",
     "cannotSend": {
       "title": "Bu müştəriyə hələ təklif e-poçtları göndərmək mümkün deyil",
       "description": "Göndərişin aktivləşməsi üçün müştərinin fotosunu göstərib-göstərməmək seçimini etməsi gözlənilir."

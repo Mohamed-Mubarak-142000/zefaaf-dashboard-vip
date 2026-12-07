@@ -87,7 +87,7 @@
   },
   "matches": {
     "title": "매칭 결과",
-    "summary": "{count, plural, other {후보자 {countLabel}명, 일치도순 정렬 — 페이지당 상위 20명.}}",
+    "summary": "{count, plural, other {후보자 {countLabel}명, 일치도순 정렬 — 페이지당 상위 {pageSize}명.}}",
     "cannotSend": {
       "title": "아직 이 고객에게 추천 이메일을 보낼 수 없습니다",
       "description": "고객이 사진 공개 여부를 선택해야 발송이 활성화됩니다."

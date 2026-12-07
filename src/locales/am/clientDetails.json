@@ -87,7 +87,7 @@
   },
   "matches": {
     "title": "የተዛማጅነት ውጤቶች",
-    "summary": "{count, plural, one {{countLabel} እጩ፣ በተዛማጅነት ነጥብ የተደረደረ — በአንድ ገጽ ምርጥ 20።} other {{countLabel} እጩዎች፣ በተዛማጅነት ነጥብ የተደረደሩ — በአንድ ገጽ ምርጥ 20።}}",
+    "summary": "{count, plural, one {{countLabel} እጩ፣ በተዛማጅነት ነጥብ የተደረደረ — በአንድ ገጽ ምርጥ {pageSize}።} other {{countLabel} እጩዎች፣ በተዛማጅነት ነጥብ የተደረደሩ — በአንድ ገጽ ምርጥ {pageSize}።}}",
     "cannotSend": {
       "title": "ለዚህ ደንበኛ የጥቆማ ኢሜይሎች ገና መላክ አይቻልም",
       "description": "መላክ ከመፈቀዱ በፊት ደንበኛው ፎቶውን ለማሳየት መምረጡን በመጠባበቅ ላይ።"

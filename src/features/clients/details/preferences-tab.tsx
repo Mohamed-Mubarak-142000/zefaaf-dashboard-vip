@@ -34,7 +34,7 @@ export function PreferencesTab() {
         <div className="flex flex-col gap-4">
           <PreferenceCardSkeleton fieldCount={accountFields.length} />
           <PreferenceCardSkeleton fieldCount={partnerFields.length} />
-          <Skeleton className="mt-2 h-9 w-[267px] max-w-full rounded-full" />
+          <Skeleton className="mt-2 h-9 w-[16.6875rem] max-w-full rounded-full" />
         </div>
       }
     >
@@ -57,7 +57,7 @@ export function PreferencesTab() {
         />
         <Button
           type="submit"
-          className="mt-2 w-[267px] max-w-full"
+          className="mt-2 w-[16.6875rem] max-w-full"
           loading={update.isPending}
           disabled={!form.formState.isDirty}
         >

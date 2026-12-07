@@ -87,7 +87,7 @@
   },
   "matches": {
     "title": "Übereinstimmungen",
-    "summary": "{count, plural, one {{countLabel} Kandidat, sortiert nach Übereinstimmung — die besten 20 pro Seite.} other {{countLabel} Kandidaten, sortiert nach Übereinstimmung — die besten 20 pro Seite.}}",
+    "summary": "{count, plural, one {{countLabel} Kandidat, sortiert nach Übereinstimmung — die besten {pageSize} pro Seite.} other {{countLabel} Kandidaten, sortiert nach Übereinstimmung — die besten {pageSize} pro Seite.}}",
     "cannotSend": {
       "title": "An diesen Kunden können noch keine Vorschlags-E-Mails gesendet werden",
       "description": "Der Versand wird aktiviert, sobald der Kunde festgelegt hat, ob sein Foto angezeigt wird."

@@ -87,7 +87,7 @@
   },
   "matches": {
     "title": "Matchresultater",
-    "summary": "{count, plural, one {{countLabel} kandidat, sorteret efter matchscore — top 20 pr. side.} other {{countLabel} kandidater, sorteret efter matchscore — top 20 pr. side.}}",
+    "summary": "{count, plural, one {{countLabel} kandidat, sorteret efter matchscore — top {pageSize} pr. side.} other {{countLabel} kandidater, sorteret efter matchscore — top {pageSize} pr. side.}}",
     "cannotSend": {
       "title": "Der kan endnu ikke sendes nomineringsmails til denne kunde",
       "description": "Afventer, at kunden vælger, om fotoet skal vises, før afsendelse aktiveres."

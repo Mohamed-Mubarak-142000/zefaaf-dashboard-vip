@@ -87,7 +87,7 @@
   },
   "matches": {
     "title": "Correspondances",
-    "summary": "{count, plural, one {{countLabel} candidat, trié par taux de correspondance — les 20 meilleurs par page.} other {{countLabel} candidats, triés par taux de correspondance — les 20 meilleurs par page.}}",
+    "summary": "{count, plural, one {{countLabel} candidat, trié par taux de correspondance — les {pageSize} meilleurs par page.} other {{countLabel} candidats, triés par taux de correspondance — les {pageSize} meilleurs par page.}}",
     "cannotSend": {
       "title": "Les e-mails de proposition ne peuvent pas encore être envoyés à ce client",
       "description": "L'envoi sera activé dès que le client aura choisi d'afficher ou non sa photo."

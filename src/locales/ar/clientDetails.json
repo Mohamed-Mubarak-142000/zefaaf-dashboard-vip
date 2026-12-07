@@ -87,7 +87,7 @@
   },
   "matches": {
     "title": "نتائج المطابقة",
-    "summary": "{count, plural, other {{countLabel} مرشح، مرتّبون حسب نسبة التطابق — أفضل 20 في كل صفحة.}}",
+    "summary": "{count, plural, other {{countLabel} مرشح، مرتّبون حسب نسبة التطابق — أفضل {pageSize} في كل صفحة.}}",
     "cannotSend": {
       "title": "لا يمكن إرسال إيميلات الترشيح لهذا العميل بعد",
       "description": "بانتظار تحديد العميل خيار إظهار صورته لتفعيل الإرسال."

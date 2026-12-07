@@ -87,7 +87,7 @@
   },
   "matches": {
     "title": "Rezultatet e përputhjes",
-    "summary": "{count, plural, one {{countLabel} kandidat, i renditur sipas shkallës së përputhjes — 20 më të mirët në çdo faqe.} other {{countLabel} kandidatë, të renditur sipas shkallës së përputhjes — 20 më të mirët në çdo faqe.}}",
+    "summary": "{count, plural, one {{countLabel} kandidat, i renditur sipas shkallës së përputhjes — {pageSize} më të mirët në çdo faqe.} other {{countLabel} kandidatë, të renditur sipas shkallës së përputhjes — {pageSize} më të mirët në çdo faqe.}}",
     "cannotSend": {
       "title": "Ende nuk mund të dërgohen e-maile propozimi te ky klient",
       "description": "Në pritje që klienti të zgjedhë nëse do ta shfaqë foton, për të aktivizuar dërgimin."

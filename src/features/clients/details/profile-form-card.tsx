@@ -99,7 +99,7 @@ export function ProfileFormCard() {
               <FormSectionTitle>{t('sections.service')}</FormSectionTitle>
             </legend>
             <div className="flex flex-wrap items-end justify-between gap-3">
-              <div className="grid w-full max-w-[540px] gap-3 sm:grid-cols-2">
+              <div className="grid w-full max-w-[33.75rem] gap-3 sm:grid-cols-2">
                 <Field label={t('fields.serviceStartAt')}>
                   <Controller
                     control={form.control}
@@ -153,7 +153,7 @@ function ProfileFormSkeleton() {
       <div className="flex flex-col gap-3">
         <Skeleton className="my-1 h-5 w-28" />
         <div className="flex flex-wrap items-end justify-between gap-3">
-          <div className="grid w-full max-w-[540px] gap-3 sm:grid-cols-2">
+          <div className="grid w-full max-w-[33.75rem] gap-3 sm:grid-cols-2">
             <FieldSkeleton />
             <FieldSkeleton />
           </div>

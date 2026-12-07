@@ -87,7 +87,7 @@
   },
   "matches": {
     "title": "Rezultati podudaranja",
-    "summary": "{count, plural, one {{countLabel} kandidat, poredan po stepenu podudaranja — najboljih 20 po stranici.} few {{countLabel} kandidata, poredana po stepenu podudaranja — najboljih 20 po stranici.} other {{countLabel} kandidata, poredanih po stepenu podudaranja — najboljih 20 po stranici.}}",
+    "summary": "{count, plural, one {{countLabel} kandidat, poredan po stepenu podudaranja — najboljih {pageSize} po stranici.} few {{countLabel} kandidata, poredana po stepenu podudaranja — najboljih {pageSize} po stranici.} other {{countLabel} kandidata, poredanih po stepenu podudaranja — najboljih {pageSize} po stranici.}}",
     "cannotSend": {
       "title": "Ovom klijentu još nije moguće slati e-poruke s prijedlozima",
       "description": "Čeka se da klijent odabere hoće li prikazati svoju fotografiju kako bi slanje bilo omogućeno."

@@ -87,7 +87,7 @@
   },
   "matches": {
     "title": "Corrispondenze",
-    "summary": "{count, plural, one {{countLabel} candidato, ordinato per compatibilità — i migliori 20 per pagina.} other {{countLabel} candidati, ordinati per compatibilità — i migliori 20 per pagina.}}",
+    "summary": "{count, plural, one {{countLabel} candidato, ordinato per compatibilità — i migliori {pageSize} per pagina.} other {{countLabel} candidati, ordinati per compatibilità — i migliori {pageSize} per pagina.}}",
     "cannotSend": {
       "title": "Non è ancora possibile inviare e-mail di proposta a questo cliente",
       "description": "L'invio sarà attivato quando il cliente avrà scelto se mostrare la propria foto."

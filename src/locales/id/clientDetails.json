@@ -87,7 +87,7 @@
   },
   "matches": {
     "title": "Hasil kecocokan",
-    "summary": "{count, plural, other {{countLabel} kandidat, diurutkan menurut skor kecocokan — 20 teratas per halaman.}}",
+    "summary": "{count, plural, other {{countLabel} kandidat, diurutkan menurut skor kecocokan — {pageSize} teratas per halaman.}}",
     "cannotSend": {
       "title": "Email nominasi belum dapat dikirim ke klien ini",
       "description": "Menunggu klien memilih apakah fotonya ditampilkan sebelum pengiriman diaktifkan."

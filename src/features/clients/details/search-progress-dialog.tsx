@@ -2,6 +2,7 @@ import { useTranslations } from 'use-intl'
 
 import hourglassUrl from '@/assets/images/search-hourglass.png'
 import { useFormat } from '@/shared/i18n'
+import { cn } from '@/shared/lib/cn'
 import { Button } from '@/shared/ui/button'
 import { Dialog, DialogBody, DialogContent } from '@/shared/ui/dialog'
 import { Progress } from '@/shared/ui/progress'
@@ -36,7 +37,13 @@ export function SearchProgressDialog({ open, search, stopping, onStop, onClose }
     <Dialog open={open} onOpenChange={(next) => !next && onClose()}>
       <DialogContent size="md" title={t('title')} hideTitle>
         <DialogBody className="items-center gap-4 px-20 pt-0 pb-10 text-center">
-          <img src={hourglassUrl} alt="" width={90} height={86} className={done ? '' : 'animate-pulse'} />
+          <img
+            src={hourglassUrl}
+            alt=""
+            width={90}
+            height={86}
+            className={cn('h-auto w-[5.625rem]', !done && 'animate-pulse')}
+          />
           <p className="text-subtitle text-ink" aria-live="polite">
             {done ? t('doneTitle') : t('title')}
           </p>

@@ -4,8 +4,8 @@ import heroArt from '@/assets/images/member-hero.svg'
 import { Skeleton } from '@/shared/ui/skeleton'
 
 const sectionClass =
-  'relative flex min-h-[200px] items-center overflow-hidden rounded-card bg-tone-lavender px-6 py-8 lg:ps-6 lg:pe-[385px]'
-const contentClass = 'relative z-10 flex max-w-[700px] flex-col items-start gap-4'
+  'relative flex min-h-[12.5rem] items-center overflow-hidden rounded-card bg-tone-lavender px-6 py-8 lg:ps-6 lg:pe-[24.0625rem]'
+const contentClass = 'relative z-10 flex max-w-[43.75rem] flex-col items-start gap-4'
 
 interface MemberHeroProps {
   title: string
@@ -19,7 +19,7 @@ export function MemberHero({ title, children, action }: MemberHeroProps) {
     <section className={sectionClass}>
       <div className={contentClass}>
         <h2 className="text-subtitle leading-normal font-medium text-ink">{title}</h2>
-        <div className="flex flex-col gap-4 text-subtitle leading-[30px] text-ink-muted">{children}</div>
+        <div className="flex flex-col gap-4 text-subtitle leading-[1.875rem] text-ink-muted">{children}</div>
         {action}
       </div>
       <img
@@ -27,7 +27,7 @@ export function MemberHero({ title, children, action }: MemberHeroProps) {
         alt=""
         width={238}
         height={237}
-        className="pointer-events-none absolute end-10 bottom-0 hidden lg:block"
+        className="pointer-events-none absolute end-10 bottom-0 hidden h-auto w-[14.875rem] lg:block"
       />
     </section>
   )

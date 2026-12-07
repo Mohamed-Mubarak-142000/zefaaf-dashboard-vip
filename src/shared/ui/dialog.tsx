@@ -17,10 +17,10 @@ const contentVariants = cva(
   {
     variants: {
       size: {
-        sm: 'max-w-[498px] rounded-lg',
-        md: 'max-w-[578px] rounded-[33px]',
-        lg: 'max-w-[714px] rounded-panel',
-        xl: 'max-w-[865px] rounded-card',
+        sm: 'max-w-[31.125rem] rounded-lg',
+        md: 'max-w-[36.125rem] rounded-[2.0625rem]',
+        lg: 'max-w-[44.625rem] rounded-panel',
+        xl: 'max-w-[54.0625rem] rounded-card',
       },
     },
     defaultVariants: { size: 'lg' },
@@ -52,7 +52,7 @@ export function DialogContent({
         <header
           className={cn(
             'flex shrink-0 items-center justify-between px-4',
-            hideTitle ? 'h-15' : 'border-b border-line-subtle py-[17px]',
+            hideTitle ? 'h-15' : 'border-b border-line-subtle py-[1.0625rem]',
           )}
         >
           <DialogPrimitive.Title className={cn('text-heading text-ink', hideTitle && 'sr-only')}>

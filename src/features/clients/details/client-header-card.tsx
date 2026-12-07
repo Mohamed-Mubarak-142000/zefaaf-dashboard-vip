@@ -92,7 +92,7 @@ export function ClientHeaderCardSkeleton() {
         <Panel className="flex flex-col gap-4 p-4">
           <div className="flex items-center justify-between gap-4">
             <div className="flex items-center gap-2">
-              <Skeleton className="size-[29px] rounded-full" />
+              <Skeleton className="size-[1.8125rem] rounded-full" />
               <Skeleton className="h-4 w-36" />
             </div>
             <Skeleton className="h-8 w-32 rounded-full" />

@@ -34,14 +34,20 @@ export function Sidebar({ items, counters, showUser = true }: SidebarProps) {
     <aside
       className={cn(
         'sticky top-6 flex h-[calc(100dvh-3rem)] shrink-0 flex-col justify-between overflow-y-auto rounded-panel bg-surface px-4 py-6 transition-[width] duration-200',
-        collapsed ? 'w-[88px]' : 'w-sidebar',
+        collapsed ? 'w-[5.5rem]' : 'w-sidebar',
       )}
     >
       <div className="flex flex-col gap-6">
         {/* Brand row */}
         <div className={cn('flex items-center justify-between gap-4', collapsed && 'flex-col')}>
           <div className="flex items-center gap-6">
-            <img src={logoUrl} alt={t('common.brand')} width={33} height={43.56} />
+            <img
+              src={logoUrl}
+              alt={t('common.brand')}
+              width={33}
+              height={43.56}
+              className="h-auto w-[2.0625rem]"
+            />
             {collapsed ? null : (
               <p className="text-heading leading-normal text-ink">{t('common.supportPanel')}</p>
             )}

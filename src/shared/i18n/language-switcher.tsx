@@ -30,7 +30,7 @@ export function LanguageSwitcher({ children, side = 'bottom', align = 'end' }: L
           align={align}
           sideOffset={8}
           collisionPadding={16}
-          className="z-50 max-h-[min(420px,var(--radix-dropdown-menu-content-available-height))] w-56 overflow-y-auto rounded-panel border border-line bg-surface p-1.5 shadow-xs"
+          className="z-50 max-h-[min(26.25rem,var(--radix-dropdown-menu-content-available-height))] w-56 overflow-y-auto rounded-panel border border-line bg-surface p-1.5 shadow-xs"
         >
           <DropdownMenu.Label className="px-3 py-2 text-caption text-ink-muted">
             {t('label')}

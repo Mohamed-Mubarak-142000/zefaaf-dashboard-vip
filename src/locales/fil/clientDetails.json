@@ -87,7 +87,7 @@
   },
   "matches": {
     "title": "Mga resulta ng pagtutugma",
-    "summary": "{count, plural, one {{countLabel} kandidato, nakaayos ayon sa match score — nangungunang 20 bawat pahina.} other {{countLabel} na kandidato, nakaayos ayon sa match score — nangungunang 20 bawat pahina.}}",
+    "summary": "{count, plural, one {{countLabel} kandidato, nakaayos ayon sa match score — nangungunang {pageSize} bawat pahina.} other {{countLabel} na kandidato, nakaayos ayon sa match score — nangungunang {pageSize} bawat pahina.}}",
     "cannotSend": {
       "title": "Hindi pa maaaring magpadala ng mga email ng nominasyon sa kliyenteng ito",
       "description": "Naghihintay na pumili ang kliyente kung ipapakita ang kanyang larawan bago paganahin ang pagpapadala."

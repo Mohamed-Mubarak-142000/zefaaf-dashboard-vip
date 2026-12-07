@@ -87,7 +87,7 @@
   },
   "matches": {
     "title": "Resultados de compatibilidade",
-    "summary": "{count, plural, one {{countLabel} candidato, ordenado por compatibilidade — os 20 melhores por página.} other {{countLabel} candidatos, ordenados por compatibilidade — os 20 melhores por página.}}",
+    "summary": "{count, plural, one {{countLabel} candidato, ordenado por compatibilidade — os {pageSize} melhores por página.} other {{countLabel} candidatos, ordenados por compatibilidade — os {pageSize} melhores por página.}}",
     "cannotSend": {
       "title": "Ainda não é possível enviar e-mails de indicação a este cliente",
       "description": "Aguardando o cliente escolher se deseja mostrar a foto para habilitar o envio."

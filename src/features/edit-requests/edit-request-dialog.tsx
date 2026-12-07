@@ -39,7 +39,7 @@ export function EditRequestDialog({ requestId, onOpenChange }: EditRequestDialog
   return (
     <Dialog open={requestId !== null} onOpenChange={onOpenChange}>
       {requestId ? (
-        <DialogContent size="lg" title={t('title')} className="max-h-[min(748px,calc(100dvh-2rem))]">
+        <DialogContent size="lg" title={t('title')} className="max-h-[min(46.75rem,calc(100dvh-2rem))]">
           <EditRequestDetails requestId={requestId} onDone={() => onOpenChange(false)} />
         </DialogContent>
       ) : null}
@@ -98,8 +98,8 @@ function EditRequestDetails({ requestId, onDone }: { requestId: string; onDone: 
         </div>
 
         <InfoCard>
-          <div className="overflow-hidden rounded-t-[15px] rounded-b-[15px] border border-line-table">
-            <p className="flex h-[50px] items-center bg-surface-subtle px-4 text-body text-ink-strong">
+          <div className="overflow-hidden rounded-t-[0.9375rem] rounded-b-[0.9375rem] border border-line-table">
+            <p className="flex h-[3.125rem] items-center bg-surface-subtle px-4 text-body text-ink-strong">
               {t(`dialog.kindTitle.${request.kind}`)}
             </p>
             <dl className="grid grid-cols-2 text-body">
@@ -149,7 +149,7 @@ function EditRequestDetails({ requestId, onDone }: { requestId: string; onDone: 
         <DialogFooter>
           <Button
             size="md"
-            className="w-[104px]"
+            className="w-[6.5rem]"
             disabled={!hasDrafts}
             loading={review.isPending && !askReason}
             onClick={() => (hasRejection ? setAskReason(true) : save())}
@@ -174,15 +174,15 @@ function DetailsSkeleton() {
   return (
     <div className="flex flex-col gap-3">
       <div className="flex items-center gap-3 rounded-panel border border-ink-placeholder/30 p-4">
-        <Skeleton className="size-[60px] rounded-full" />
+        <Skeleton className="size-[3.75rem] rounded-full" />
         <Skeleton className="h-5 w-40" />
       </div>
       <section className="rounded-lg border border-ink-placeholder/30 bg-surface p-4">
-        <Skeleton className="h-[150px] rounded-[15px]" />
+        <Skeleton className="h-[9.375rem] rounded-[0.9375rem]" />
       </section>
       <section className="flex flex-col gap-3 rounded-lg border border-ink-placeholder/30 bg-surface p-4">
         <Skeleton className="h-6 w-24" />
-        <Skeleton className="h-[150px] rounded-panel" />
+        <Skeleton className="h-[9.375rem] rounded-panel" />
       </section>
     </div>
   )
@@ -206,7 +206,7 @@ function InfoCell({ label, children, last }: { label: string; children: ReactNod
   return (
     <div
       className={cn(
-        'flex h-[50px] items-center justify-between gap-2 border-s border-line-table px-4 first:border-s-0 odd:border-s-0',
+        'flex h-[3.125rem] items-center justify-between gap-2 border-s border-line-table px-4 first:border-s-0 odd:border-s-0',
         !last && 'border-b',
       )}
     >
@@ -247,7 +247,7 @@ function FieldChangesTable({
               <th
                 key={title}
                 scope="col"
-                className="h-[50px] border-s border-line-table px-4 text-start font-normal first:border-s-0"
+                className="h-[3.125rem] border-s border-line-table px-4 text-start font-normal first:border-s-0"
               >
                 {title}
               </th>
@@ -259,7 +259,7 @@ function FieldChangesTable({
             const label = fieldLabel(change)
             return (
               <tr key={change.id} className="border-t border-line-table">
-                <td className="h-[50px] px-4">{label}</td>
+                <td className="h-[3.125rem] px-4">{label}</td>
                 <td className="border-s border-line-table px-4 text-center">{change.previous}</td>
                 <td className="border-s border-line-table px-4 text-center">{change.next}</td>
                 <td className="border-s border-line-table px-3 py-1 text-center">
@@ -283,7 +283,7 @@ function ImageBox({ label, src }: { label: string; src: string }) {
   return (
     <figure className="flex flex-col gap-2">
       <figcaption className="text-caption text-ink-strong">{label}</figcaption>
-      <div className="flex h-[171px] items-center justify-center overflow-hidden rounded-2xl border border-dashed border-ink-placeholder px-4 py-2">
+      <div className="flex h-[10.6875rem] items-center justify-center overflow-hidden rounded-2xl border border-dashed border-ink-placeholder px-4 py-2">
         <img src={src} alt={label} className="max-h-full max-w-full object-contain" />
       </div>
     </figure>

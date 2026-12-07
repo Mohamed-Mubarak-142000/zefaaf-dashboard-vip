@@ -87,7 +87,7 @@
   },
   "matches": {
     "title": "Matchresultaten",
-    "summary": "{count, plural, one {{countLabel} kandidaat, gesorteerd op matchscore — top 20 per pagina.} other {{countLabel} kandidaten, gesorteerd op matchscore — top 20 per pagina.}}",
+    "summary": "{count, plural, one {{countLabel} kandidaat, gesorteerd op matchscore — top {pageSize} per pagina.} other {{countLabel} kandidaten, gesorteerd op matchscore — top {pageSize} per pagina.}}",
     "cannotSend": {
       "title": "Voordrachtmails kunnen nog niet naar deze klant worden verstuurd",
       "description": "Versturen wordt ingeschakeld zodra de klant heeft gekozen of de eigen foto wordt getoond."

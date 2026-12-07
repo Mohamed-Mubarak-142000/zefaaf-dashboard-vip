@@ -87,7 +87,7 @@
   },
   "matches": {
     "title": "Hasil padanan",
-    "summary": "{count, plural, other {{countLabel} calon, disusun mengikut skor padanan — 20 teratas setiap halaman.}}",
+    "summary": "{count, plural, other {{countLabel} calon, disusun mengikut skor padanan — {pageSize} teratas setiap halaman.}}",
     "cannotSend": {
       "title": "E-mel pencalonan belum boleh dihantar kepada pelanggan ini",
       "description": "Menunggu pelanggan memilih sama ada untuk memaparkan fotonya sebelum penghantaran diaktifkan."

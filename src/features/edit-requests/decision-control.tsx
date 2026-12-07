@@ -29,7 +29,7 @@ export function DecisionControl({ saved, draft, onChange, size = 'sm', label }: 
     const chip = (
       <span
         className={cn(
-          'inline-flex h-[22px] items-center gap-1.5 rounded-full px-2 text-caption',
+          'inline-flex h-[1.375rem] items-center gap-1.5 rounded-full px-2 text-caption',
           accepted
             ? 'bg-decided-accept-soft text-decided-accept'
             : 'bg-decided-reject-soft text-decided-reject',
@@ -60,7 +60,7 @@ export function DecisionControl({ saved, draft, onChange, size = 'sm', label }: 
   )
 
   return (
-    <div className={cn('flex gap-1', size === 'md' ? 'w-[184px] gap-3' : 'w-full')}>
+    <div className={cn('flex gap-1', size === 'md' ? 'w-[11.5rem] gap-3' : 'w-full')}>
       <button
         type="button"
         aria-label={t('acceptItem', { label })}

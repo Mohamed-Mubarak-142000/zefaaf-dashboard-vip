@@ -21,6 +21,8 @@ export function Icon({ size = 24, strokeWidth = 1.5, mirrored, className, ...pro
     <HugeiconsIcon
       aria-hidden
       size={size}
+      // Sized in rem so icons scale with the UI's root font size (Figma px / 16).
+      style={{ width: `${size / 16}rem`, height: `${size / 16}rem`, ...props.style }}
       strokeWidth={strokeWidth}
       className={cn('shrink-0', mirrored && 'rtl:-scale-x-100', className)}
       {...props}

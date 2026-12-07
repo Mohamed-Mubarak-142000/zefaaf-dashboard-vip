@@ -87,7 +87,7 @@
   },
   "matches": {
     "title": "Coincidencias",
-    "summary": "{count, plural, one {{countLabel} candidato, ordenado por porcentaje de coincidencia — los 20 mejores por página.} other {{countLabel} candidatos, ordenados por porcentaje de coincidencia — los 20 mejores por página.}}",
+    "summary": "{count, plural, one {{countLabel} candidato, ordenado por porcentaje de coincidencia — los {pageSize} mejores por página.} other {{countLabel} candidatos, ordenados por porcentaje de coincidencia — los {pageSize} mejores por página.}}",
     "cannotSend": {
       "title": "Aún no se pueden enviar correos de propuesta a este cliente",
       "description": "El envío se activará cuando el cliente elija si se muestra su foto."

@@ -59,7 +59,7 @@ export function IdentityVerificationCard() {
         skeleton={
           <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
             {Array.from({ length: SLOT_COUNT }, (_, index) => (
-              <Skeleton key={index} className="h-[212px] rounded-panel" />
+              <Skeleton key={index} className="h-[13.25rem] rounded-panel" />
             ))}
           </div>
         }

@@ -41,7 +41,7 @@ export function ImageUploadSlot({ label, src, onSelect, disabled, className }: I
   return (
     <div
       className={cn(
-        'relative flex h-[212px] items-center justify-center overflow-hidden rounded-panel',
+        'relative flex h-[13.25rem] items-center justify-center overflow-hidden rounded-panel',
         src ? 'border-2 border-brand' : 'border border-dashed border-brand',
         className,
       )}

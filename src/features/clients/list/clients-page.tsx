@@ -99,7 +99,7 @@ export function ClientsPage() {
           value={params.range}
           onValueChange={(range) => setParams({ range })}
         />
-        <Button className="min-w-[200px] flex-1 gap-3" onClick={() => setAddOpen(true)}>
+        <Button className="min-w-[12.5rem] flex-1 gap-3" onClick={() => setAddOpen(true)}>
           <Icon icon={Add01Icon} size={24} />
           {t('addClient')}
         </Button>

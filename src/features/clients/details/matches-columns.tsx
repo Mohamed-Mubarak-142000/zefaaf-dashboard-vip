@@ -58,7 +58,7 @@ export const buildMatchColumns = ({
     col.display({
       id: 'actions',
       header: t('columns.actions'),
-      meta: { headerClassName: 'w-[314px]' },
+      meta: { headerClassName: 'w-[19.625rem]' },
       cell: ({ row }) => {
         const match = row.original
         return (
@@ -68,7 +68,7 @@ export const buildMatchColumns = ({
               checked={isSelected(match.id)}
               onCheckedChange={(on) => onToggle(match.id, on === true)}
             />
-            <Button variant="secondary" size="sm" className="w-[88px]" onClick={() => onView(match)}>
+            <Button variant="secondary" size="sm" className="w-[5.5rem]" onClick={() => onView(match)}>
               {t('viewProfile')}
             </Button>
             <Button

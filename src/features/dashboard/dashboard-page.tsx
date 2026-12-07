@@ -58,13 +58,13 @@ export function DashboardPage() {
             value={data?.stats[key] ?? '—'}
             loading={isPending}
             to={to}
-            className="min-h-[187px]"
+            className="min-h-[11.6875rem]"
           />
         ))}
       </StatGrid>
 
       <div className="grid flex-1 gap-6 lg:grid-cols-[597fr_503fr]">
-        <Panel className="flex min-h-[641px] flex-col gap-6">
+        <Panel className="flex min-h-[40.0625rem] flex-col gap-6">
           <h2 className="text-heading text-ink">{t('awaitingReview.title')}</h2>
           <LoadingRegion loading={isPending} skeleton={<PersonListSkeleton />}>
             {data?.awaitingReview.length ? (
@@ -85,7 +85,7 @@ export function DashboardPage() {
           </LoadingRegion>
         </Panel>
 
-        <Panel className="flex min-h-[641px] flex-col gap-6">
+        <Panel className="flex min-h-[40.0625rem] flex-col gap-6">
           <h2 className="text-heading text-ink">{t('pendingIntroductions.title')}</h2>
           <LoadingRegion loading={isPending} skeleton={<PersonListSkeleton />}>
             {data?.pendingIntroductions.length ? (

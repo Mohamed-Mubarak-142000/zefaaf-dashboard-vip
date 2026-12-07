@@ -87,7 +87,7 @@
   },
   "matches": {
     "title": "Matokeo ya ulinganifu",
-    "summary": "{count, plural, one {Mgombea {countLabel}, wamepangwa kwa alama ya ulinganifu — 20 bora kwa kila ukurasa.} other {Wagombea {countLabel}, wamepangwa kwa alama ya ulinganifu — 20 bora kwa kila ukurasa.}}",
+    "summary": "{count, plural, one {Mgombea {countLabel}, wamepangwa kwa alama ya ulinganifu — {pageSize} bora kwa kila ukurasa.} other {Wagombea {countLabel}, wamepangwa kwa alama ya ulinganifu — {pageSize} bora kwa kila ukurasa.}}",
     "cannotSend": {
       "title": "Barua pepe za mapendekezo haziwezi kutumwa kwa mteja huyu bado",
       "description": "Inasubiri mteja achague kama picha yake ionyeshwe kabla ya kuwezesha utumaji."

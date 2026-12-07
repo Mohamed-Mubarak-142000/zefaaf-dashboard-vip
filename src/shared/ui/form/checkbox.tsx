@@ -16,7 +16,7 @@ export function Checkbox({ className, ...props }: ComponentProps<typeof Checkbox
       )}
       {...props}
     >
-      <CheckboxPrimitive.Indicator className="flex size-[18px] items-center justify-center rounded-[3px] bg-brand text-white">
+      <CheckboxPrimitive.Indicator className="flex size-[1.125rem] items-center justify-center rounded-[0.1875rem] bg-brand text-white">
         <Icon icon={Tick02Icon} size={14} strokeWidth={2.5} />
       </CheckboxPrimitive.Indicator>
     </CheckboxPrimitive.Root>

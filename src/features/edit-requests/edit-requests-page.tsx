@@ -115,8 +115,8 @@ export function EditRequestsPage() {
 function StatusTabsSkeleton() {
   return (
     <div className="inline-flex items-center gap-2 rounded-full bg-surface p-2">
-      {['w-[84px]', 'w-[92px]', 'w-[88px]'].map((width) => (
-        <Skeleton key={width} className={`h-[33px] rounded-full ${width}`} />
+      {['w-[5.25rem]', 'w-[5.75rem]', 'w-[5.5rem]'].map((width) => (
+        <Skeleton key={width} className={`h-[2.0625rem] rounded-full ${width}`} />
       ))}
     </div>
   )

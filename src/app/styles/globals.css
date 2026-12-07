@@ -100,34 +100,40 @@
   --color-tone-lavender: #ecebff; /* member hero banner */
 
   /* Typography scale (Figma text styles) */
-  --text-label: 11px;
-  --text-label--line-height: 17.6px;
+  --text-label: 0.6875rem; /* 11px */
+  --text-label--line-height: 1.1rem; /* 17.6px */
   --text-label--letter-spacing: 0.3px;
-  --text-caption: 12px;
-  --text-caption--line-height: 19.2px;
+  --text-caption: 0.75rem; /* 12px */
+  --text-caption--line-height: 1.2rem; /* 19.2px */
   --text-caption--letter-spacing: 0.2px;
-  --text-body: 14px;
-  --text-body--line-height: 22.4px;
-  --text-heading: 16px;
-  --text-heading--line-height: 25.6px;
-  --text-subtitle: 18px;
-  --text-subtitle--line-height: 28.8px;
-  --text-title: 24px;
-  --text-title--line-height: 38.4px;
+  --text-body: 0.875rem; /* 14px */
+  --text-body--line-height: 1.4rem; /* 22.4px */
+  --text-heading: 1rem; /* 16px */
+  --text-heading--line-height: 1.6rem; /* 25.6px */
+  --text-subtitle: 1.125rem; /* 18px */
+  --text-subtitle--line-height: 1.8rem; /* 28.8px */
+  --text-title: 1.5rem; /* 24px */
+  --text-title--line-height: 2.4rem; /* 38.4px */
 
   /* Radii */
-  --radius-card: 24px;
-  --radius-panel: 12px;
+  --radius-card: 1.5rem; /* 24px */
+  --radius-panel: 0.75rem; /* 12px */
 
   /* Shadows */
   --shadow-xs: 0 1px 2px 0 rgb(16 24 40 / 0.05);
 
   /* Layout */
-  --spacing-sidebar: 248px;
+  --spacing-sidebar: 15.5rem; /* 248px */
 }
 
 @layer base {
   html {
+    /*
+     * UI scale. Every size (text, spacing, radii, icons, component dimensions, artwork) is in rem,
+     * drawn from Figma at 16px = 1rem. 87.5% renders the dashboard one step denser than the
+     * design (14px base) — change this single value to scale the whole UI.
+     */
+    font-size: 87.5%;
     font-family: var(--font-sans);
     color: var(--color-ink);
     background: var(--color-canvas);

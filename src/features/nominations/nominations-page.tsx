@@ -149,7 +149,7 @@ function NominationGroupCardSkeleton() {
           <Skeleton className="my-1 h-4 w-32" />
           <div className="flex flex-col gap-3">
             {['w-36', 'w-44'].map((width) => (
-              <div key={width} className="flex h-[19.2px] items-center gap-2">
+              <div key={width} className="flex h-[1.2rem] items-center gap-2">
                 <Skeleton className="size-4 rounded-full" />
                 <Skeleton className={`h-3 ${width}`} />
               </div>
@@ -158,7 +158,7 @@ function NominationGroupCardSkeleton() {
         </div>
       </div>
       <div className="flex items-center gap-4">
-        <Skeleton className="h-[33px] w-28 rounded-full" />
+        <Skeleton className="h-[2.0625rem] w-28 rounded-full" />
         <Skeleton className="size-10 shrink-0 rounded-full" />
       </div>
     </div>

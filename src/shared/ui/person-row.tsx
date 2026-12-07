@@ -18,7 +18,7 @@ interface PersonRowProps {
 export function PersonRow({ name, meta, to, photoUrl }: PersonRowProps) {
   const t = useTranslations('common.actions')
   return (
-    <div className="flex items-center justify-between rounded-[61px] border border-line px-4 py-2.5">
+    <div className="flex items-center justify-between rounded-[3.8125rem] border border-line px-4 py-2.5">
       <div className="flex items-center gap-4">
         <Avatar name={name} src={photoUrl} />
         <div className="flex flex-col gap-2">
@@ -47,7 +47,7 @@ export function ArrowLink({ to, label }: { to: string; label: string }) {
 /** Placeholder with the exact footprint of a PersonRow. */
 export function PersonRowSkeleton() {
   return (
-    <div className="flex items-center justify-between rounded-[61px] border border-line px-4 py-2.5">
+    <div className="flex items-center justify-between rounded-[3.8125rem] border border-line px-4 py-2.5">
       <div className="flex items-center gap-4">
         <Skeleton className="size-14 rounded-full" />
         <div className="flex flex-col gap-2">

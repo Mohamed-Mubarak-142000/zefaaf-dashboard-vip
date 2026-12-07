@@ -87,7 +87,7 @@
   },
   "matches": {
     "title": "Eşleşme sonuçları",
-    "summary": "{count, plural, one {{countLabel} aday, eşleşme oranına göre sıralı — sayfa başına en iyi 20.} other {{countLabel} aday, eşleşme oranına göre sıralı — sayfa başına en iyi 20.}}",
+    "summary": "{count, plural, one {{countLabel} aday, eşleşme oranına göre sıralı — sayfa başına en iyi {pageSize}.} other {{countLabel} aday, eşleşme oranına göre sıralı — sayfa başına en iyi {pageSize}.}}",
     "cannotSend": {
       "title": "Bu müşteriye henüz öneri e-postası gönderilemez",
       "description": "Gönderimin etkinleşmesi için müşterinin fotoğrafını gösterip göstermeyeceğini seçmesi bekleniyor."

@@ -87,7 +87,7 @@
   },
   "matches": {
     "title": "Match results",
-    "summary": "{count, plural, one {{countLabel} candidate, sorted by match score — top 20 per page.} other {{countLabel} candidates, sorted by match score — top 20 per page.}}",
+    "summary": "{count, plural, one {{countLabel} candidate, sorted by match score — top {pageSize} per page.} other {{countLabel} candidates, sorted by match score — top {pageSize} per page.}}",
     "cannotSend": {
       "title": "Nomination emails can't be sent to this client yet",
       "description": "Waiting for the client to choose whether to show their photo before sending is enabled."

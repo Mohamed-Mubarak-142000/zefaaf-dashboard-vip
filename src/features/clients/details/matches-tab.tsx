@@ -4,6 +4,7 @@ import { useCallback, useMemo, useState } from 'react'
 import { useTranslations } from 'use-intl'
 import { z } from 'zod'
 
+import { DEFAULT_PAGE_SIZE } from '@/shared/api/types'
 import { useSearchParamsState } from '@/shared/hooks/use-search-params-state'
 import { useLookups } from '@/shared/config/lookups'
 import { useFormat } from '@/shared/i18n'
@@ -99,7 +100,7 @@ export function MatchesTab() {
 
   return (
     <div className="flex flex-col gap-4">
-      <div className="grid gap-4 rounded-[160px] bg-surface p-2 max-lg:rounded-card lg:grid-cols-2">
+      <div className="grid gap-4 rounded-[10rem] bg-surface p-2 max-lg:rounded-card lg:grid-cols-2">
         <div className="flex items-center gap-3 rounded-full bg-brand-soft px-4 py-2">
           <Icon icon={UserMultiple02Icon} size={24} className="text-ink" />
           <div className="flex flex-col gap-2">
@@ -109,7 +110,11 @@ export function MatchesTab() {
               skeleton={<Skeleton className="my-0.5 h-3 w-72 max-w-full" />}
             >
               <p className="text-caption text-ink-subtle">
-                {t('summary', { count: total, countLabel: format.number(total) })}
+                {t('summary', {
+                  count: total,
+                  countLabel: format.number(total),
+                  pageSize: format.number(DEFAULT_PAGE_SIZE),
+                })}
               </p>
             </LoadingRegion>
           </div>
@@ -144,14 +149,14 @@ export function MatchesTab() {
           >
             <SearchInput
               placeholder={t('searchPlaceholder')}
-              className="w-[278px]"
+              className="w-[17.375rem]"
               value={draft.q}
               onChange={(event) => setDraft((d) => ({ ...d, q: event.target.value }))}
             />
             <Select
               aria-label={t('source')}
               size="sm"
-              className="w-[198px]"
+              className="w-[12.375rem]"
               options={sourceFilter}
               value={draft.source}
               onValueChange={(source) => setDraft((d) => ({ ...d, source }))}
