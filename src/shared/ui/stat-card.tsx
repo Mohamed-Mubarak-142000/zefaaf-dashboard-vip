@@ -75,7 +75,8 @@ export function StatCard({ title, subtitle, value, loading, tone, to, className 
     <div
       ref={ref}
       className={cn(
-        'relative isolate flex min-h-[8.875rem] flex-col justify-between p-6',
+        // min-w-0 + wrap-break-word let five cards share a narrow row without overflowing.
+        'relative isolate flex min-h-[8.875rem] min-w-0 flex-col justify-between p-6 wrap-break-word lg:p-5 xl:p-6',
         notched ? '' : cn('rounded-card', toneBg[tone]),
         className,
       )}
@@ -148,8 +149,8 @@ export function StatGrid({ children, className }: { children: ReactNode; classNa
   return (
     <div
       className={cn(
-        // Use a single row of equal-width cards from xl, regardless of the card count.
-        'grid grid-cols-1 gap-3 rounded-card bg-surface p-3 sm:grid-cols-2 sm:gap-4 sm:p-4 lg:grid-cols-3 lg:p-6 xl:auto-cols-fr xl:grid-flow-col xl:grid-cols-none 2xl:gap-6',
+        // Use a single row of equal-width cards from lg, regardless of the card count.
+        'grid grid-cols-1 gap-3 rounded-card bg-surface p-3 sm:grid-cols-2 sm:gap-4 sm:p-4 lg:auto-cols-fr lg:grid-flow-col lg:grid-cols-none lg:p-6 2xl:gap-6',
         className,
       )}
     >
